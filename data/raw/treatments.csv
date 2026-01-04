@@ -1,0 +1,3001 @@
+treatment_id,appointment_id,patient_id,doctor_id,treatment_date,treatment_type,treatment_success,recovery_time_days,complications,cost
+1,2,322,12,2024-11-22,Medication,False,,False,4634.34
+2,3,363,44,2023-02-03,Physical Therapy,True,9.0,False,4964.75
+3,4,823,45,2023-04-29,Medication,True,10.0,False,3476.73
+4,5,253,18,2023-02-10,Diagnostic Test,True,4.0,False,213.48
+5,6,305,50,2024-04-26,Surgery,True,24.0,False,1782.75
+6,7,501,21,2024-12-01,Physical Therapy,False,,False,3023.46
+7,8,815,47,2024-01-29,Counseling,True,8.0,False,3777.92
+8,11,979,46,2024-06-29,Injection,True,9.0,False,4007.69
+9,12,766,31,2023-08-27,Surgery,True,10.0,False,1271.1
+10,13,576,45,2023-12-05,Medication,True,4.0,False,4357.79
+11,14,601,16,2024-04-25,Physical Therapy,True,13.0,False,4103.86
+12,15,232,41,2024-01-26,IV Therapy,True,2.0,False,1963.49
+13,16,735,31,2024-02-03,Injection,True,3.0,False,350.45
+14,17,564,11,2024-02-09,Counseling,True,4.0,False,2814.64
+15,19,61,50,2023-11-10,Injection,True,8.0,False,4777.34
+16,22,38,26,2023-08-19,IV Therapy,True,3.0,False,4011.11
+17,25,657,35,2024-06-20,Surgery,True,3.0,False,1688.48
+18,26,480,18,2024-02-26,Diagnostic Test,True,17.0,False,1851.65
+19,27,749,30,2023-04-25,Counseling,True,15.0,False,3522.83
+20,28,755,22,2023-12-26,IV Therapy,False,,False,1013.74
+21,29,198,12,2023-05-25,IV Therapy,True,3.0,False,1312.51
+22,30,847,28,2024-12-30,Surgery,True,4.0,False,787.95
+23,32,255,1,2024-04-10,Injection,True,7.0,False,1935.3
+24,33,274,22,2023-04-07,Physical Therapy,True,11.0,False,1360.91
+25,34,268,42,2023-07-12,IV Therapy,True,5.0,True,1361.94
+26,35,122,30,2024-05-29,Monitoring,True,5.0,False,169.17
+27,36,946,46,2023-10-27,Medication,True,14.0,False,1246.8
+28,37,939,19,2023-12-22,IV Therapy,True,4.0,False,3971.49
+29,38,137,31,2024-11-19,Injection,True,6.0,False,2235.55
+30,39,383,27,2024-06-02,Medication,True,10.0,False,259.18
+31,41,611,6,2024-04-16,Physical Therapy,True,10.0,False,712.71
+32,42,80,37,2023-03-21,IV Therapy,True,10.0,False,3415.82
+33,43,208,37,2024-12-10,Physical Therapy,True,9.0,False,1155.03
+34,44,533,29,2023-11-20,Medication,True,9.0,False,1786.37
+35,46,465,9,2023-08-01,Diagnostic Test,False,,False,380.2
+36,47,573,30,2024-06-22,Counseling,True,6.0,False,1894.71
+37,49,75,3,2024-03-23,Physical Therapy,False,,False,3948.62
+38,51,419,12,2024-12-06,Counseling,True,13.0,False,2409.77
+39,52,662,27,2023-09-01,Monitoring,True,11.0,False,1005.55
+40,53,940,25,2023-05-29,Surgery,True,5.0,False,1534.74
+41,54,896,35,2024-09-10,Diagnostic Test,True,6.0,False,1051.0
+42,55,551,26,2023-04-27,Counseling,True,3.0,False,1318.78
+43,56,855,1,2024-07-12,Injection,False,,False,3998.17
+44,57,737,35,2023-03-30,Physical Therapy,False,,False,2967.75
+45,58,254,30,2024-03-10,Surgery,True,5.0,False,2099.2
+46,59,897,47,2024-05-23,Surgery,True,3.0,False,4687.03
+47,60,430,40,2023-01-20,IV Therapy,True,13.0,False,4803.73
+48,61,69,7,2024-11-24,Monitoring,True,27.0,False,892.45
+49,62,721,4,2023-03-15,IV Therapy,True,3.0,False,3110.48
+50,63,240,35,2023-03-18,Monitoring,True,7.0,False,3130.91
+51,65,592,39,2023-02-17,Counseling,True,6.0,False,4509.47
+52,67,308,18,2023-09-02,Monitoring,True,1.0,False,2356.5
+53,68,934,12,2024-11-16,Surgery,True,5.0,False,1859.03
+54,70,538,21,2023-06-19,Monitoring,True,20.0,False,2266.15
+55,71,386,12,2023-03-21,Surgery,True,8.0,False,1062.83
+56,73,937,4,2023-11-09,Injection,True,7.0,True,4063.44
+57,74,138,25,2024-10-05,Physical Therapy,True,3.0,False,1948.69
+58,76,850,13,2024-02-19,Counseling,True,12.0,False,2819.26
+59,78,602,47,2023-05-13,Counseling,True,5.0,False,1617.43
+60,79,891,22,2024-11-20,Medication,True,4.0,False,1649.42
+61,80,195,48,2023-07-03,IV Therapy,True,11.0,True,3278.01
+62,81,713,39,2023-08-14,Medication,True,7.0,False,3622.25
+63,82,566,21,2023-05-23,IV Therapy,True,4.0,False,2350.27
+64,83,665,23,2024-02-26,Surgery,True,12.0,False,3645.65
+65,84,510,30,2023-07-14,IV Therapy,True,8.0,False,571.67
+66,88,303,10,2024-07-18,Counseling,True,12.0,False,3358.65
+67,89,854,16,2023-04-08,Surgery,True,7.0,True,3776.68
+68,90,346,17,2023-04-25,Counseling,True,28.0,False,394.52
+69,91,658,48,2024-11-15,Physical Therapy,True,2.0,False,582.85
+70,92,361,11,2024-07-18,Physical Therapy,True,26.0,False,1256.62
+71,95,7,27,2024-12-16,Counseling,True,5.0,False,476.31
+72,96,725,10,2023-07-15,IV Therapy,True,2.0,False,3645.96
+73,97,62,40,2023-11-03,Counseling,True,8.0,False,144.28
+74,98,676,32,2023-05-16,Surgery,True,14.0,False,3536.93
+75,99,13,2,2023-11-02,IV Therapy,False,,False,2382.7
+76,100,294,2,2024-01-06,Diagnostic Test,True,10.0,False,2199.21
+77,101,826,12,2024-10-09,Medication,True,2.0,True,734.07
+78,102,247,13,2023-03-05,Surgery,True,2.0,False,4835.97
+79,103,274,26,2024-05-04,Monitoring,False,,False,1283.08
+80,104,250,45,2023-07-08,Medication,True,2.0,False,3389.33
+81,106,96,26,2023-05-03,Injection,True,5.0,False,1161.79
+82,107,653,1,2023-01-08,Injection,True,2.0,True,639.63
+83,108,445,42,2023-04-19,Surgery,True,6.0,False,4012.88
+84,111,947,5,2024-12-29,Diagnostic Test,True,1.0,False,2159.55
+85,112,578,43,2024-10-10,IV Therapy,True,6.0,False,2008.48
+86,113,213,38,2024-08-11,Physical Therapy,True,9.0,False,2542.73
+87,114,952,5,2024-11-15,Monitoring,True,14.0,False,4073.32
+88,115,855,25,2023-07-16,IV Therapy,True,8.0,False,4247.64
+89,116,774,48,2023-05-04,Injection,True,16.0,False,758.91
+90,118,238,5,2024-02-22,IV Therapy,True,8.0,False,2259.03
+91,119,407,50,2023-11-26,Medication,True,3.0,False,2522.65
+92,120,462,32,2023-12-09,Counseling,True,6.0,False,4275.16
+93,121,443,12,2024-09-13,Diagnostic Test,True,4.0,False,328.04
+94,122,791,40,2023-01-31,Counseling,True,8.0,False,4645.38
+95,123,85,18,2024-09-23,Diagnostic Test,True,1.0,False,4810.93
+96,124,158,48,2023-12-15,IV Therapy,True,15.0,False,961.95
+97,125,6,20,2024-01-04,Counseling,True,11.0,True,4762.0
+98,126,90,12,2023-10-26,Monitoring,True,7.0,False,574.14
+99,127,418,7,2023-01-24,Surgery,True,27.0,False,1548.06
+100,128,612,39,2023-08-30,IV Therapy,True,20.0,False,3711.9
+101,129,424,25,2024-08-23,IV Therapy,True,10.0,False,233.34
+102,130,927,16,2023-04-15,Injection,True,7.0,False,4887.09
+103,131,174,9,2024-04-25,Monitoring,True,6.0,False,1160.61
+104,132,65,11,2024-12-14,Counseling,True,6.0,True,1463.69
+105,133,802,5,2024-07-22,Counseling,True,4.0,False,1212.36
+106,134,508,39,2023-06-03,Injection,True,4.0,False,987.51
+107,136,390,22,2024-05-07,Surgery,False,,False,921.57
+108,138,618,45,2024-05-28,IV Therapy,False,,False,1192.97
+109,139,408,21,2024-05-28,Diagnostic Test,True,7.0,True,3739.85
+110,140,991,37,2024-04-03,Surgery,True,14.0,True,2313.15
+111,141,837,26,2024-08-06,Physical Therapy,True,7.0,False,707.98
+112,142,559,12,2024-02-20,Surgery,True,2.0,False,2287.12
+113,144,299,45,2024-05-11,IV Therapy,True,6.0,False,4255.11
+114,145,143,41,2024-07-02,Monitoring,True,3.0,False,3672.58
+115,146,733,28,2024-12-07,Diagnostic Test,True,18.0,False,2437.62
+116,147,613,31,2024-11-29,Monitoring,True,1.0,False,378.71
+117,148,943,45,2023-11-28,Physical Therapy,True,7.0,False,708.77
+118,150,937,6,2023-11-03,IV Therapy,True,3.0,False,4940.44
+119,151,364,11,2024-12-07,Surgery,True,6.0,False,2719.23
+120,152,661,44,2023-12-31,Medication,True,7.0,False,2513.33
+121,153,441,7,2023-08-23,Injection,True,12.0,False,1291.94
+122,154,765,34,2023-02-10,Counseling,False,,False,924.0
+123,155,457,24,2024-02-23,Injection,True,5.0,False,2298.29
+124,156,513,10,2024-06-28,IV Therapy,True,7.0,False,3023.75
+125,158,964,47,2024-11-26,Counseling,True,15.0,False,2846.71
+126,159,804,14,2024-11-02,Counseling,True,15.0,False,3479.73
+127,160,449,47,2024-01-23,Medication,True,23.0,False,4892.35
+128,161,46,46,2024-01-14,Medication,True,4.0,False,1115.19
+129,163,179,36,2023-04-15,Monitoring,True,24.0,True,4956.43
+130,164,474,15,2023-02-28,Physical Therapy,True,6.0,False,1186.84
+131,165,656,43,2023-01-31,Counseling,False,,False,690.62
+132,166,905,13,2023-12-15,Surgery,True,17.0,False,4318.82
+133,167,722,14,2024-05-20,Medication,True,12.0,False,322.5
+134,168,65,37,2023-09-20,Medication,True,5.0,False,3395.52
+135,169,334,13,2023-05-19,Diagnostic Test,True,21.0,False,3904.97
+136,171,626,26,2023-08-15,Injection,True,16.0,False,4528.65
+137,172,469,40,2024-10-16,Counseling,True,3.0,False,4593.64
+138,173,305,40,2024-06-18,Surgery,True,5.0,False,4268.0
+139,174,121,16,2023-02-10,Counseling,False,,False,855.22
+140,175,145,33,2023-01-16,Injection,False,,False,4062.74
+141,176,393,28,2023-07-07,Physical Therapy,True,11.0,False,4414.86
+142,178,502,19,2023-06-19,Diagnostic Test,True,2.0,False,4351.47
+143,181,419,44,2024-11-16,Surgery,False,,False,4958.14
+144,182,501,11,2024-09-06,IV Therapy,True,7.0,False,695.42
+145,183,226,19,2023-10-15,Counseling,True,14.0,False,1379.49
+146,184,173,50,2024-10-25,Counseling,True,7.0,False,2818.81
+147,185,508,36,2023-02-26,Surgery,True,8.0,False,1166.38
+148,187,775,3,2024-06-18,Counseling,True,1.0,True,3881.88
+149,188,436,7,2024-06-06,IV Therapy,True,13.0,False,3710.7
+150,189,305,3,2024-09-24,Medication,True,10.0,False,2200.38
+151,192,882,46,2024-04-09,Injection,True,7.0,False,2938.54
+152,194,546,18,2024-11-01,Diagnostic Test,True,17.0,False,257.34
+153,195,721,19,2024-01-18,Physical Therapy,False,,False,2358.42
+154,199,330,16,2024-09-12,Counseling,True,8.0,False,4733.97
+155,200,146,37,2023-12-25,IV Therapy,False,,False,415.42
+156,201,463,5,2024-09-16,Counseling,False,,False,2405.3
+157,202,768,18,2023-04-17,Monitoring,False,,True,3492.81
+158,203,500,21,2023-09-25,Counseling,True,7.0,False,4875.64
+159,204,996,30,2023-08-03,Physical Therapy,True,17.0,False,3287.24
+160,205,65,35,2023-05-23,Diagnostic Test,True,10.0,True,3121.97
+161,206,507,18,2023-12-02,Counseling,False,,False,400.52
+162,207,592,9,2023-09-27,Counseling,True,3.0,False,1249.97
+163,208,916,44,2023-08-13,Medication,True,4.0,True,2766.96
+164,209,803,30,2024-11-18,Diagnostic Test,True,4.0,False,924.16
+165,210,1,28,2023-02-20,Diagnostic Test,True,13.0,False,4927.72
+166,211,904,42,2023-12-06,Diagnostic Test,True,13.0,False,4200.24
+167,212,370,17,2024-08-01,Diagnostic Test,True,8.0,False,1820.08
+168,213,170,4,2024-09-21,Surgery,False,,False,3705.61
+169,214,774,15,2024-06-01,Surgery,True,4.0,False,2140.99
+170,215,2,14,2024-02-18,Diagnostic Test,True,6.0,False,2525.46
+171,216,532,44,2024-04-05,Surgery,True,16.0,False,2390.54
+172,218,490,5,2023-06-11,Physical Therapy,True,7.0,False,1691.46
+173,219,105,7,2024-04-06,Medication,True,6.0,False,4140.79
+174,221,147,5,2024-01-13,Surgery,True,5.0,False,4126.86
+175,222,169,29,2024-10-17,Counseling,True,14.0,False,1665.67
+176,223,156,27,2023-12-04,Physical Therapy,True,4.0,True,4788.37
+177,224,89,7,2024-08-07,IV Therapy,True,12.0,False,2220.63
+178,226,254,18,2024-08-08,IV Therapy,True,5.0,False,3899.3
+179,227,615,47,2024-07-05,Counseling,True,10.0,False,1980.24
+180,229,522,13,2023-07-01,Surgery,True,9.0,False,3163.05
+181,230,803,16,2024-03-27,Counseling,True,7.0,False,179.59
+182,231,654,39,2024-03-03,Counseling,True,6.0,False,1597.16
+183,232,957,21,2023-09-05,Physical Therapy,True,9.0,False,1954.88
+184,233,560,44,2024-06-27,Counseling,True,9.0,False,1037.45
+185,234,789,5,2023-05-24,Counseling,True,5.0,False,1361.04
+186,236,644,46,2024-03-07,Surgery,True,15.0,False,3714.13
+187,237,412,6,2024-05-25,Diagnostic Test,True,13.0,False,2587.88
+188,238,285,6,2023-03-22,Injection,True,4.0,False,961.07
+189,239,998,10,2024-09-17,Physical Therapy,True,4.0,False,3139.09
+190,240,782,42,2024-03-04,Injection,True,1.0,False,2303.86
+191,242,89,28,2024-09-09,Medication,True,12.0,False,1802.24
+192,243,317,43,2024-12-21,Injection,False,,False,4407.78
+193,244,13,46,2024-02-02,Medication,False,,False,2191.91
+194,245,976,23,2024-03-23,IV Therapy,False,,False,1126.69
+195,246,381,9,2023-05-29,Monitoring,True,6.0,False,319.53
+196,248,279,34,2023-10-24,Counseling,True,7.0,True,3833.91
+197,249,643,5,2024-05-18,Injection,True,4.0,False,2797.35
+198,250,512,37,2023-05-29,Counseling,False,,False,4931.18
+199,251,106,37,2024-06-04,IV Therapy,True,7.0,False,2630.09
+200,252,522,1,2024-05-01,Monitoring,True,9.0,False,3095.32
+201,253,484,24,2023-05-10,Medication,True,3.0,False,621.81
+202,254,984,3,2024-08-26,Medication,True,9.0,False,4346.03
+203,255,430,15,2024-10-09,Medication,True,9.0,True,1378.23
+204,259,887,19,2023-11-28,Surgery,True,16.0,True,4820.53
+205,260,567,30,2024-02-05,Diagnostic Test,True,9.0,False,4760.35
+206,261,804,20,2023-01-17,Monitoring,False,,False,2021.73
+207,263,560,49,2024-11-18,IV Therapy,True,4.0,False,1696.38
+208,264,420,2,2024-07-26,Surgery,True,4.0,False,2575.4
+209,266,386,48,2023-01-31,Surgery,False,,False,3344.71
+210,267,244,27,2023-08-01,Physical Therapy,True,9.0,False,3502.04
+211,268,146,46,2023-05-21,Injection,False,,False,3234.34
+212,269,919,34,2024-05-20,Injection,True,6.0,True,4884.38
+213,270,766,6,2024-11-11,Injection,False,,False,181.53
+214,271,840,26,2023-06-30,IV Therapy,True,11.0,False,3566.31
+215,272,679,9,2023-10-01,Counseling,True,3.0,False,1623.25
+216,273,949,26,2024-12-02,Diagnostic Test,True,12.0,False,3997.48
+217,274,464,18,2024-12-10,Monitoring,True,8.0,False,2731.59
+218,275,789,38,2023-12-21,Injection,True,17.0,False,709.42
+219,276,478,21,2024-08-23,Physical Therapy,False,,False,4903.65
+220,277,789,14,2024-05-20,Counseling,True,7.0,False,4369.34
+221,278,123,6,2023-06-29,IV Therapy,False,,False,3802.29
+222,279,722,45,2023-03-03,Diagnostic Test,False,,False,3968.97
+223,280,336,10,2024-02-09,Counseling,True,4.0,False,1508.86
+224,281,406,33,2024-04-22,IV Therapy,True,3.0,False,4354.04
+225,283,564,16,2023-10-13,Counseling,True,9.0,False,1818.89
+226,284,144,8,2024-03-25,Surgery,True,3.0,True,489.39
+227,285,844,26,2023-07-02,Monitoring,True,24.0,False,1949.13
+228,286,87,38,2023-02-24,Counseling,True,7.0,True,1540.33
+229,288,95,22,2023-03-04,Injection,False,,False,4354.31
+230,289,947,37,2024-07-17,Monitoring,True,18.0,False,1942.63
+231,290,31,25,2023-11-28,Counseling,True,2.0,False,2133.27
+232,291,931,12,2024-06-13,Counseling,True,1.0,False,1156.6
+233,292,36,40,2024-03-25,Diagnostic Test,True,4.0,False,3016.15
+234,294,287,25,2023-05-26,IV Therapy,True,10.0,False,3621.78
+235,295,817,34,2024-06-07,Surgery,True,8.0,False,837.64
+236,296,392,46,2023-03-04,Monitoring,True,5.0,False,535.01
+237,297,353,37,2024-05-20,Medication,True,10.0,False,1177.22
+238,298,27,21,2023-05-29,Monitoring,True,6.0,False,4345.3
+239,299,798,18,2023-09-05,IV Therapy,True,3.0,False,2126.03
+240,301,673,16,2023-08-31,Counseling,True,19.0,False,2278.03
+241,302,971,15,2024-07-03,Medication,True,1.0,False,4518.47
+242,303,860,12,2023-12-30,Monitoring,True,9.0,False,1398.33
+243,304,756,45,2024-07-13,Injection,True,8.0,False,3452.28
+244,307,180,32,2023-01-06,Diagnostic Test,True,8.0,False,3593.02
+245,308,225,2,2024-09-25,Injection,True,14.0,False,2286.01
+246,310,941,21,2024-10-25,Diagnostic Test,True,3.0,False,4359.14
+247,311,940,10,2024-05-24,Counseling,False,,False,2382.08
+248,312,984,5,2023-01-03,Diagnostic Test,True,3.0,True,4373.38
+249,313,104,22,2024-01-20,Monitoring,True,14.0,False,1837.99
+250,314,750,28,2024-01-08,Monitoring,True,11.0,False,1560.43
+251,316,629,23,2023-01-05,Monitoring,True,17.0,False,3293.53
+252,317,388,20,2024-07-15,Medication,True,7.0,False,3252.41
+253,319,790,37,2024-03-04,Diagnostic Test,True,6.0,False,4001.91
+254,320,829,40,2024-12-14,Injection,True,13.0,False,835.07
+255,321,509,10,2024-08-24,Diagnostic Test,True,16.0,False,2674.14
+256,322,328,11,2024-12-01,Injection,False,,False,2171.07
+257,323,687,41,2023-08-20,Physical Therapy,True,3.0,False,4338.1
+258,324,272,14,2024-03-15,IV Therapy,True,23.0,False,256.27
+259,325,806,7,2023-08-08,Medication,True,5.0,False,280.41
+260,327,388,23,2024-03-24,Surgery,True,9.0,True,3704.5
+261,328,808,37,2024-04-18,Injection,True,11.0,False,481.2
+262,329,463,5,2024-04-20,IV Therapy,True,14.0,False,4968.73
+263,331,910,25,2024-12-10,Surgery,True,12.0,False,1659.58
+264,332,920,6,2023-11-07,Monitoring,True,8.0,False,1455.74
+265,333,722,2,2023-06-03,Diagnostic Test,True,12.0,False,2404.88
+266,334,912,28,2024-08-30,Surgery,True,6.0,False,3844.16
+267,335,998,13,2023-09-27,Monitoring,True,5.0,False,1475.25
+268,336,748,35,2023-12-21,IV Therapy,True,8.0,False,3289.4
+269,337,99,4,2023-10-21,IV Therapy,True,15.0,False,821.58
+270,338,158,4,2024-01-27,Injection,True,11.0,False,1907.41
+271,339,844,43,2023-11-20,Injection,True,6.0,True,3245.33
+272,340,27,14,2024-07-01,Physical Therapy,True,7.0,False,3489.11
+273,341,485,8,2023-11-19,Physical Therapy,True,13.0,False,1011.09
+274,342,917,43,2023-04-08,Diagnostic Test,True,9.0,False,1646.17
+275,344,46,17,2023-02-24,Counseling,True,8.0,False,2169.42
+276,345,276,37,2023-07-04,Surgery,False,,False,1837.31
+277,346,88,43,2024-02-29,Surgery,True,8.0,False,1942.87
+278,347,775,38,2024-12-26,Diagnostic Test,True,3.0,False,1293.82
+279,348,839,34,2023-01-09,Surgery,True,2.0,False,3692.84
+280,349,959,31,2024-09-22,Physical Therapy,True,14.0,False,1566.24
+281,354,81,44,2023-02-26,Physical Therapy,True,8.0,True,1703.84
+282,355,610,17,2024-04-19,Surgery,True,9.0,True,4496.24
+283,356,69,6,2024-08-29,Physical Therapy,False,,False,1207.06
+284,357,878,18,2024-10-01,Counseling,True,6.0,False,4961.35
+285,358,639,38,2023-07-19,IV Therapy,True,17.0,False,4635.79
+286,359,154,10,2024-03-05,Monitoring,False,,False,1098.56
+287,362,271,25,2023-10-06,Injection,False,,True,3404.15
+288,363,39,12,2023-08-04,Injection,True,5.0,False,1058.42
+289,364,698,45,2024-08-04,IV Therapy,False,,False,2719.11
+290,365,340,45,2023-05-14,Counseling,True,6.0,False,4684.76
+291,366,276,24,2023-05-07,Injection,True,14.0,False,3499.46
+292,368,890,15,2023-10-15,Injection,True,5.0,False,3150.83
+293,369,846,21,2024-03-28,Diagnostic Test,True,9.0,False,3419.34
+294,370,92,13,2023-09-16,Physical Therapy,False,,False,2814.6
+295,372,163,5,2023-03-20,Injection,True,3.0,False,4213.57
+296,375,52,24,2024-10-19,Surgery,False,,False,1791.29
+297,376,476,33,2024-10-02,Counseling,True,4.0,False,4718.07
+298,377,248,24,2023-05-27,Counseling,True,2.0,False,3834.8
+299,378,892,31,2024-07-03,Medication,True,8.0,False,4964.49
+300,379,858,17,2023-01-27,Surgery,False,,False,4344.13
+301,380,29,25,2024-07-30,Physical Therapy,True,8.0,False,4911.95
+302,381,220,15,2023-09-12,Physical Therapy,True,9.0,False,3080.5
+303,382,668,27,2024-04-20,Monitoring,True,6.0,False,1286.6
+304,383,934,9,2023-02-22,Medication,True,7.0,False,3703.98
+305,384,230,17,2023-09-30,Surgery,True,5.0,False,858.21
+306,385,727,42,2023-08-17,Diagnostic Test,False,,True,527.06
+307,386,471,17,2023-03-16,Surgery,True,6.0,False,510.85
+308,387,845,40,2024-03-27,Injection,False,,False,4259.98
+309,388,679,24,2023-11-18,Injection,False,,False,1030.07
+310,389,306,44,2023-06-11,Diagnostic Test,True,3.0,True,2260.66
+311,390,284,41,2024-05-27,Surgery,True,10.0,False,3121.53
+312,391,729,42,2024-06-18,IV Therapy,False,,False,2790.24
+313,393,328,44,2023-03-27,Injection,True,12.0,False,2093.21
+314,395,37,38,2024-08-03,IV Therapy,True,7.0,False,4021.08
+315,396,352,47,2024-06-30,Diagnostic Test,True,7.0,False,2835.97
+316,399,100,31,2023-03-19,Surgery,False,,False,4699.92
+317,401,671,6,2024-04-08,Diagnostic Test,False,,False,369.87
+318,402,315,27,2023-11-16,Surgery,True,8.0,False,4595.07
+319,403,600,19,2024-01-22,Medication,True,17.0,False,612.74
+320,404,888,41,2023-08-28,IV Therapy,True,7.0,False,1964.62
+321,405,911,13,2023-09-24,Medication,True,8.0,True,3793.4
+322,406,306,27,2023-03-25,Physical Therapy,True,28.0,False,1325.29
+323,407,206,22,2024-06-06,Surgery,True,7.0,False,792.84
+324,408,469,10,2023-06-28,Physical Therapy,True,9.0,False,510.22
+325,409,83,32,2024-10-30,Injection,True,9.0,False,2070.33
+326,410,60,1,2024-09-18,IV Therapy,True,6.0,False,2885.56
+327,411,173,37,2024-12-24,Physical Therapy,True,10.0,True,1048.41
+328,412,799,6,2023-11-30,Surgery,True,2.0,False,154.5
+329,414,547,13,2023-11-09,Physical Therapy,True,7.0,False,3207.31
+330,415,776,34,2024-08-10,Injection,False,,False,3824.31
+331,416,752,16,2023-10-04,Monitoring,True,4.0,True,1086.06
+332,417,106,25,2024-07-24,Medication,True,10.0,False,3338.94
+333,418,844,3,2024-04-15,Diagnostic Test,False,,False,3116.85
+334,419,533,39,2023-01-08,Diagnostic Test,True,2.0,False,2826.86
+335,423,604,33,2023-01-24,Physical Therapy,False,,False,533.02
+336,424,812,3,2023-07-15,Medication,True,11.0,False,4979.66
+337,425,548,40,2023-02-20,Medication,False,,False,822.36
+338,426,670,2,2024-01-17,IV Therapy,True,0.0,True,1962.51
+339,427,390,8,2023-07-04,Medication,True,9.0,False,4682.98
+340,428,211,45,2024-01-21,Medication,True,3.0,False,1857.2
+341,429,678,7,2024-11-16,Monitoring,True,5.0,False,4777.63
+342,430,718,9,2024-12-16,Injection,True,6.0,True,2939.9
+343,431,633,8,2024-12-04,Surgery,True,18.0,False,4863.06
+344,432,624,13,2023-04-21,Injection,True,3.0,False,4818.39
+345,433,367,46,2023-04-20,Medication,True,7.0,True,2005.75
+346,434,509,14,2023-07-04,Injection,True,15.0,False,759.23
+347,435,3,1,2023-07-22,Monitoring,True,8.0,False,4641.06
+348,436,686,32,2023-04-15,IV Therapy,True,10.0,False,3516.56
+349,437,77,47,2023-11-23,Counseling,False,,True,2007.83
+350,438,468,19,2024-11-03,IV Therapy,False,,False,4436.74
+351,440,321,28,2024-01-14,Medication,True,14.0,False,4962.22
+352,441,912,3,2024-10-16,Counseling,True,5.0,False,144.7
+353,442,175,22,2024-01-26,Diagnostic Test,True,5.0,False,2291.36
+354,443,275,47,2024-09-03,Medication,False,,False,181.71
+355,445,707,31,2023-12-29,Diagnostic Test,True,3.0,False,2653.17
+356,446,171,8,2024-11-05,Injection,True,15.0,False,2844.59
+357,447,966,11,2023-01-31,Diagnostic Test,False,,False,2986.69
+358,448,583,44,2024-07-04,Diagnostic Test,True,19.0,False,2860.45
+359,449,368,40,2023-06-04,Injection,True,3.0,False,2258.45
+360,450,745,9,2024-11-17,Injection,True,9.0,False,4790.83
+361,451,422,29,2024-10-03,Counseling,True,5.0,False,4118.36
+362,453,591,47,2023-05-14,Counseling,True,5.0,False,3677.75
+363,454,532,34,2023-06-18,Diagnostic Test,True,11.0,False,3819.78
+364,455,678,47,2024-05-06,IV Therapy,True,8.0,False,1725.47
+365,456,657,25,2024-10-03,Physical Therapy,True,10.0,False,917.32
+366,457,628,4,2024-02-28,Physical Therapy,True,19.0,False,878.37
+367,459,329,16,2023-04-19,Medication,False,,False,642.84
+368,460,229,36,2024-02-05,Counseling,True,9.0,False,304.5
+369,461,81,30,2023-03-04,Injection,False,,False,3664.72
+370,462,878,32,2023-12-09,IV Therapy,True,11.0,False,2106.57
+371,463,764,42,2023-02-19,Medication,True,13.0,False,2056.2
+372,464,571,36,2024-11-19,Counseling,True,5.0,False,1417.12
+373,465,987,40,2024-09-07,Injection,True,12.0,False,2427.23
+374,466,671,43,2024-11-09,Counseling,True,5.0,False,1083.26
+375,468,635,39,2024-09-25,Injection,False,,False,3450.03
+376,469,464,8,2024-04-28,Physical Therapy,True,3.0,False,3530.1
+377,471,383,45,2024-07-17,Monitoring,True,10.0,False,526.23
+378,472,842,46,2024-03-18,Diagnostic Test,True,3.0,False,1990.28
+379,473,626,13,2024-08-05,Physical Therapy,False,,False,1683.83
+380,474,845,13,2023-06-28,Surgery,True,8.0,False,3132.21
+381,476,914,29,2024-10-30,Injection,True,7.0,False,3104.33
+382,477,138,32,2023-08-27,Injection,True,16.0,True,1855.13
+383,479,800,12,2023-12-11,Diagnostic Test,True,3.0,False,3095.75
+384,480,132,7,2024-07-30,IV Therapy,True,9.0,False,3640.87
+385,482,938,45,2024-10-23,Medication,False,,False,1112.07
+386,483,352,19,2024-08-04,Physical Therapy,True,4.0,True,640.26
+387,486,567,41,2023-04-18,Medication,True,2.0,True,3708.4
+388,487,298,44,2024-09-29,Physical Therapy,True,1.0,False,1475.83
+389,489,711,41,2023-02-24,Diagnostic Test,True,3.0,False,3980.21
+390,490,576,31,2024-12-02,Physical Therapy,True,3.0,False,2110.03
+391,493,391,10,2024-08-04,Diagnostic Test,True,1.0,False,3501.37
+392,495,860,4,2024-03-27,Medication,False,,False,3988.81
+393,496,555,3,2023-11-25,Diagnostic Test,True,13.0,False,452.75
+394,497,889,44,2023-07-09,Counseling,False,,False,1285.85
+395,498,575,25,2024-08-11,IV Therapy,True,14.0,False,3759.67
+396,500,808,44,2024-01-22,Injection,True,4.0,False,1435.57
+397,501,762,17,2024-11-23,Injection,False,,False,855.78
+398,502,934,41,2024-09-26,IV Therapy,True,6.0,False,1409.89
+399,503,603,35,2023-06-18,IV Therapy,True,6.0,False,775.15
+400,504,988,13,2023-02-24,Injection,True,13.0,False,2035.93
+401,506,387,3,2023-08-26,Diagnostic Test,True,14.0,False,408.54
+402,508,727,10,2024-10-15,Physical Therapy,True,9.0,False,4122.96
+403,509,793,41,2023-06-09,Monitoring,True,9.0,False,4634.89
+404,510,809,37,2023-07-05,Injection,True,5.0,False,936.49
+405,511,326,34,2023-03-23,Injection,True,1.0,False,3641.01
+406,512,806,33,2024-11-28,Counseling,True,6.0,False,4318.39
+407,513,95,23,2023-01-13,Monitoring,True,15.0,False,1668.13
+408,514,340,24,2024-02-20,Physical Therapy,True,5.0,False,2142.25
+409,516,355,29,2023-11-09,Injection,True,6.0,False,3242.6
+410,518,391,8,2023-07-06,IV Therapy,True,12.0,True,2849.78
+411,520,521,29,2024-09-26,Medication,True,6.0,False,4167.67
+412,521,198,21,2023-12-02,Surgery,True,6.0,False,416.9
+413,522,980,50,2024-07-22,Injection,True,12.0,True,2905.67
+414,523,216,43,2024-08-18,Diagnostic Test,True,1.0,True,1603.41
+415,524,435,7,2023-09-17,Injection,True,3.0,False,591.52
+416,525,760,50,2024-08-29,Physical Therapy,False,,False,3397.52
+417,526,158,2,2024-03-27,Injection,True,20.0,False,2431.76
+418,527,76,4,2024-11-21,IV Therapy,True,12.0,False,3922.65
+419,529,646,26,2024-06-06,Medication,True,13.0,False,1872.06
+420,530,122,35,2024-10-07,Diagnostic Test,True,9.0,False,3570.98
+421,531,775,48,2023-01-21,Diagnostic Test,True,10.0,False,3852.59
+422,532,367,33,2023-01-21,Monitoring,True,5.0,False,4313.13
+423,533,89,19,2023-07-02,Physical Therapy,True,23.0,False,3657.03
+424,534,842,43,2024-09-24,Diagnostic Test,True,6.0,False,4307.12
+425,535,140,48,2024-12-21,IV Therapy,True,13.0,False,3500.27
+426,536,650,10,2024-02-18,Surgery,True,5.0,False,1863.72
+427,537,981,1,2023-03-16,Surgery,True,5.0,False,3353.55
+428,538,43,1,2024-01-31,Injection,True,7.0,False,2365.48
+429,539,970,6,2024-09-14,Diagnostic Test,False,,False,1387.87
+430,540,744,23,2023-01-15,Diagnostic Test,True,9.0,False,2470.41
+431,541,146,11,2023-07-09,Injection,True,16.0,False,2552.36
+432,542,199,8,2024-07-01,Surgery,True,31.0,False,1424.78
+433,544,563,5,2023-08-20,Monitoring,False,,False,2028.19
+434,545,203,47,2024-02-29,Injection,True,4.0,False,3135.92
+435,546,688,42,2023-10-17,Counseling,True,11.0,False,2728.39
+436,547,922,13,2024-07-09,Injection,False,,False,4186.55
+437,548,676,20,2023-03-13,Injection,True,8.0,False,3029.24
+438,550,253,15,2023-01-30,Injection,True,2.0,False,578.83
+439,551,861,24,2024-12-13,Medication,True,18.0,False,4499.84
+440,552,492,30,2023-02-04,Diagnostic Test,True,6.0,False,676.03
+441,553,112,12,2023-04-11,Physical Therapy,True,5.0,False,3734.15
+442,555,908,41,2024-01-24,Diagnostic Test,True,18.0,False,1572.86
+443,556,870,33,2023-04-29,Diagnostic Test,True,7.0,False,3005.22
+444,557,788,38,2023-08-25,Surgery,False,,False,4897.46
+445,558,557,35,2023-02-28,Monitoring,True,15.0,False,4052.52
+446,559,229,50,2024-07-02,Diagnostic Test,True,6.0,False,1811.57
+447,560,514,33,2023-07-16,Injection,True,10.0,False,2639.19
+448,562,776,33,2024-02-27,Diagnostic Test,True,7.0,False,3856.26
+449,563,972,37,2023-03-09,Monitoring,True,4.0,True,3081.57
+450,564,496,23,2023-12-14,Medication,True,10.0,True,1804.88
+451,565,271,24,2023-02-05,Medication,True,12.0,False,2247.81
+452,566,930,24,2023-04-15,IV Therapy,True,8.0,False,3973.83
+453,567,41,42,2024-02-07,Medication,True,1.0,False,2219.13
+454,569,584,12,2023-11-25,Injection,True,3.0,False,579.55
+455,570,670,5,2023-02-18,Physical Therapy,False,,False,4010.82
+456,571,229,34,2023-11-26,Counseling,True,5.0,False,3876.19
+457,572,494,39,2024-05-07,IV Therapy,False,,False,3416.59
+458,573,236,5,2024-03-03,Counseling,True,17.0,False,2485.35
+459,574,192,11,2024-01-01,Injection,True,7.0,False,3012.3
+460,575,677,15,2024-02-18,Medication,True,17.0,False,750.91
+461,576,494,44,2023-12-13,Diagnostic Test,True,14.0,False,4838.49
+462,577,663,27,2024-05-13,Injection,True,5.0,False,3791.08
+463,578,607,11,2024-09-07,Surgery,True,9.0,False,330.93
+464,579,587,10,2024-05-06,Diagnostic Test,True,12.0,False,3212.74
+465,580,530,26,2023-05-29,Counseling,False,,False,4270.22
+466,581,900,47,2023-05-23,Injection,False,,False,3882.27
+467,582,222,29,2024-08-12,Monitoring,True,4.0,False,4433.75
+468,584,597,50,2023-08-07,Diagnostic Test,False,,False,209.5
+469,585,172,47,2024-03-17,Medication,True,12.0,False,4579.45
+470,586,71,15,2024-04-16,Counseling,True,11.0,False,3893.48
+471,588,847,10,2024-01-07,Injection,True,4.0,False,851.5
+472,589,630,39,2024-10-31,Physical Therapy,True,10.0,False,1779.26
+473,590,121,6,2024-12-11,IV Therapy,False,,False,3674.35
+474,592,535,27,2023-01-09,Diagnostic Test,True,7.0,False,4019.6
+475,594,391,23,2024-05-31,IV Therapy,True,3.0,False,2958.04
+476,595,858,45,2023-04-10,Physical Therapy,True,5.0,False,4788.88
+477,596,489,50,2023-01-17,Physical Therapy,True,5.0,True,3170.45
+478,597,898,35,2023-08-06,Physical Therapy,True,19.0,False,504.78
+479,598,762,1,2023-05-26,Monitoring,True,3.0,False,2778.12
+480,599,385,42,2024-05-15,Physical Therapy,True,5.0,False,4069.06
+481,600,110,10,2023-08-30,IV Therapy,False,,False,3818.02
+482,601,876,35,2024-05-30,Diagnostic Test,True,10.0,False,1436.96
+483,602,697,26,2024-01-20,Counseling,False,,False,3463.56
+484,603,571,31,2023-07-18,Diagnostic Test,True,8.0,False,635.94
+485,604,260,20,2023-06-15,Injection,True,7.0,True,1972.03
+486,605,142,43,2024-07-16,Medication,True,6.0,False,807.48
+487,606,717,11,2023-06-09,Surgery,True,13.0,False,1160.3
+488,607,347,36,2023-08-27,IV Therapy,True,4.0,False,3923.58
+489,609,844,10,2023-04-11,Diagnostic Test,True,3.0,False,4701.59
+490,610,66,17,2023-03-23,Physical Therapy,True,1.0,False,4735.98
+491,612,534,19,2023-11-16,Counseling,True,5.0,False,1685.85
+492,613,793,12,2023-10-08,Surgery,False,,False,2270.29
+493,615,35,39,2024-11-07,IV Therapy,True,3.0,True,107.94
+494,616,174,44,2023-02-04,IV Therapy,True,6.0,False,2396.69
+495,617,1000,11,2024-09-17,Medication,True,2.0,False,3340.86
+496,618,362,43,2023-01-17,Surgery,True,6.0,False,1262.47
+497,619,16,48,2023-08-17,Physical Therapy,True,9.0,False,1928.57
+498,621,836,18,2023-11-03,Monitoring,True,7.0,False,421.83
+499,622,414,37,2023-01-02,Surgery,True,11.0,False,304.8
+500,623,110,36,2023-02-20,IV Therapy,True,14.0,False,3318.18
+501,625,589,17,2024-05-03,IV Therapy,True,9.0,False,1189.61
+502,626,789,16,2023-08-16,Physical Therapy,True,7.0,False,1557.13
+503,628,70,25,2023-06-04,IV Therapy,True,10.0,False,2204.06
+504,629,236,21,2023-04-05,Surgery,True,9.0,False,1682.22
+505,631,409,44,2023-09-19,Counseling,False,,False,200.12
+506,632,954,12,2023-10-12,Diagnostic Test,True,12.0,False,2888.73
+507,633,588,18,2023-09-17,Monitoring,False,,False,1224.39
+508,634,932,13,2024-08-01,Surgery,True,8.0,False,3021.3
+509,635,248,17,2023-12-20,Surgery,True,3.0,False,3713.23
+510,636,857,40,2024-03-19,Surgery,True,14.0,False,4968.0
+511,641,228,49,2024-01-02,IV Therapy,True,2.0,False,152.8
+512,643,404,44,2023-04-24,Surgery,True,12.0,False,4619.14
+513,644,716,34,2024-06-15,Counseling,True,10.0,False,2050.07
+514,645,691,14,2024-06-12,Injection,True,10.0,False,2067.49
+515,646,628,17,2023-04-10,Physical Therapy,True,8.0,False,2899.8
+516,647,483,40,2024-06-11,Medication,False,,False,2599.22
+517,648,216,27,2023-06-30,Diagnostic Test,True,25.0,False,793.67
+518,649,411,18,2024-04-08,Counseling,True,5.0,False,4968.91
+519,650,590,44,2023-10-05,Diagnostic Test,True,7.0,False,4212.06
+520,651,824,16,2023-11-25,Medication,True,15.0,False,2298.31
+521,652,820,48,2024-08-09,Injection,False,,False,2452.09
+522,654,738,21,2024-06-21,Diagnostic Test,True,10.0,False,1166.59
+523,655,880,37,2023-12-27,Injection,True,10.0,False,4392.8
+524,657,99,29,2024-05-25,Diagnostic Test,True,15.0,True,4058.26
+525,659,422,8,2024-01-15,Counseling,True,16.0,False,2899.65
+526,660,204,37,2023-10-21,Monitoring,True,12.0,False,158.48
+527,661,800,19,2024-09-09,Monitoring,True,22.0,True,4651.84
+528,662,794,48,2024-08-29,Monitoring,True,10.0,False,1042.0
+529,663,294,30,2023-03-01,Monitoring,True,12.0,False,4476.93
+530,664,656,22,2024-07-06,Physical Therapy,True,13.0,False,4671.01
+531,665,870,5,2024-02-11,Injection,True,16.0,True,2021.59
+532,666,325,42,2024-09-13,Counseling,True,4.0,False,3192.86
+533,668,534,29,2024-04-10,Counseling,True,3.0,False,1987.41
+534,669,129,47,2024-11-23,Monitoring,True,3.0,False,2078.19
+535,670,718,48,2024-08-12,IV Therapy,True,5.0,False,146.01
+536,672,27,50,2024-03-28,Diagnostic Test,True,14.0,False,4775.43
+537,673,633,10,2024-03-06,Monitoring,True,6.0,False,3374.65
+538,674,254,48,2024-01-21,Surgery,True,7.0,False,2414.85
+539,675,540,11,2024-07-09,Counseling,True,3.0,False,1394.56
+540,677,554,18,2024-12-04,Monitoring,True,3.0,False,3799.16
+541,678,715,35,2024-10-21,Diagnostic Test,True,5.0,False,1767.4
+542,680,655,35,2023-12-19,Diagnostic Test,True,4.0,False,4494.83
+543,681,233,6,2024-01-17,Diagnostic Test,False,,False,4917.77
+544,682,160,20,2023-11-25,Counseling,True,12.0,False,2752.87
+545,683,869,9,2024-01-05,IV Therapy,False,,True,1770.44
+546,685,785,28,2023-12-07,Monitoring,True,3.0,True,3012.32
+547,686,8,36,2024-12-13,Injection,True,3.0,False,3618.78
+548,687,448,26,2023-10-16,Monitoring,True,9.0,False,675.1
+549,688,400,25,2024-11-02,Monitoring,True,6.0,False,2923.04
+550,689,246,34,2023-02-19,Monitoring,True,6.0,False,3400.69
+551,690,702,18,2023-06-19,Injection,True,14.0,False,2607.51
+552,691,276,27,2024-01-24,Physical Therapy,True,6.0,False,3447.31
+553,692,297,8,2024-01-09,Injection,True,8.0,False,4946.0
+554,693,718,40,2023-12-27,Counseling,True,5.0,False,3083.39
+555,694,51,35,2024-05-24,IV Therapy,True,7.0,False,1809.49
+556,695,129,46,2023-03-01,IV Therapy,True,12.0,False,2991.65
+557,696,155,1,2023-04-11,IV Therapy,True,6.0,True,2645.07
+558,698,33,22,2023-06-15,Monitoring,False,,True,3860.9
+559,699,795,26,2024-04-16,Monitoring,True,8.0,False,2251.26
+560,701,787,46,2023-03-07,Medication,True,6.0,False,1105.09
+561,702,35,13,2024-02-19,IV Therapy,True,1.0,False,1191.82
+562,703,214,31,2024-03-21,Physical Therapy,True,5.0,False,4058.7
+563,704,163,41,2023-06-23,Surgery,False,,False,518.46
+564,705,534,8,2024-04-22,Counseling,False,,False,703.69
+565,707,242,41,2024-05-14,IV Therapy,True,5.0,False,3337.38
+566,708,283,38,2024-05-08,Physical Therapy,True,8.0,False,903.42
+567,709,44,38,2024-09-13,Counseling,True,11.0,True,801.18
+568,710,159,24,2023-05-05,Counseling,True,7.0,False,1957.52
+569,711,94,44,2023-02-02,Medication,True,6.0,False,4764.47
+570,712,365,42,2023-08-04,Diagnostic Test,True,9.0,False,3432.25
+571,713,129,32,2024-01-29,Injection,True,7.0,False,1034.57
+572,715,22,45,2023-06-24,IV Therapy,True,3.0,False,788.82
+573,716,921,3,2023-01-31,Physical Therapy,True,17.0,False,1287.96
+574,717,556,45,2023-08-02,Medication,True,6.0,True,1974.45
+575,718,357,21,2023-10-08,Diagnostic Test,False,,False,4157.34
+576,719,614,36,2023-04-01,Monitoring,True,7.0,False,1769.15
+577,720,303,17,2024-03-31,Medication,True,2.0,False,1874.34
+578,721,654,33,2023-07-16,Physical Therapy,False,,False,131.66
+579,722,635,24,2023-09-05,Monitoring,True,14.0,False,4967.45
+580,724,700,32,2024-07-28,Injection,False,,False,246.33
+581,725,331,27,2024-01-25,IV Therapy,True,5.0,False,3223.95
+582,726,675,5,2023-11-15,IV Therapy,True,18.0,True,984.09
+583,727,33,13,2024-12-22,Physical Therapy,True,7.0,False,1320.62
+584,729,639,45,2024-09-19,Monitoring,True,10.0,True,4506.73
+585,730,621,46,2024-10-05,Injection,True,6.0,False,4825.84
+586,731,951,6,2023-03-07,Physical Therapy,False,,False,2412.68
+587,733,814,46,2024-07-26,Monitoring,True,3.0,False,4439.19
+588,734,42,47,2024-09-05,Surgery,True,10.0,False,871.78
+589,735,222,34,2023-12-21,Injection,True,9.0,False,951.04
+590,736,395,13,2024-10-05,Monitoring,True,1.0,False,2929.44
+591,737,641,12,2024-07-16,Surgery,True,3.0,False,1248.83
+592,738,109,50,2023-06-23,Medication,True,14.0,False,194.99
+593,739,720,43,2023-08-06,Medication,True,5.0,False,2489.57
+594,740,185,36,2023-03-30,Surgery,True,11.0,False,203.89
+595,741,547,39,2024-02-23,Medication,True,23.0,True,4448.49
+596,743,441,47,2024-11-29,Injection,True,10.0,False,427.43
+597,744,220,25,2024-06-16,Monitoring,True,7.0,False,3326.89
+598,745,985,29,2023-01-24,Medication,True,4.0,False,1418.39
+599,746,36,19,2024-01-23,Monitoring,True,9.0,False,3724.64
+600,747,912,20,2024-03-25,Injection,True,9.0,False,3436.64
+601,748,323,2,2024-05-25,Diagnostic Test,True,8.0,False,4143.66
+602,749,942,36,2023-11-09,IV Therapy,True,11.0,True,2719.31
+603,750,159,7,2024-08-27,Diagnostic Test,True,3.0,False,4666.82
+604,752,831,20,2024-07-19,Counseling,True,8.0,True,4841.22
+605,753,223,47,2024-06-10,Monitoring,True,7.0,False,1265.75
+606,755,840,7,2023-07-12,IV Therapy,True,5.0,False,3256.89
+607,756,828,37,2024-05-01,Surgery,True,9.0,False,1744.31
+608,760,392,4,2023-09-28,Physical Therapy,False,,False,2066.55
+609,761,579,10,2024-11-11,Injection,True,3.0,False,588.64
+610,762,52,44,2024-01-12,Medication,True,4.0,True,317.0
+611,763,771,39,2024-09-17,IV Therapy,True,6.0,False,4907.96
+612,764,297,26,2023-09-05,Physical Therapy,False,,True,732.72
+613,765,586,48,2024-02-01,Physical Therapy,True,7.0,True,4257.09
+614,766,409,33,2023-09-15,Injection,True,10.0,False,1211.54
+615,767,139,31,2024-04-26,Monitoring,True,10.0,False,4173.57
+616,768,586,13,2023-05-30,Counseling,True,4.0,False,2968.9
+617,769,249,5,2024-12-05,Surgery,True,18.0,False,4826.87
+618,770,947,37,2024-03-17,Injection,True,9.0,False,4071.72
+619,771,375,23,2023-03-24,Counseling,True,21.0,False,3265.03
+620,772,25,50,2024-08-18,Physical Therapy,True,16.0,False,4529.79
+621,773,823,29,2024-02-23,Monitoring,True,5.0,False,4310.14
+622,774,838,15,2024-05-10,Diagnostic Test,False,,False,1565.23
+623,775,746,6,2023-09-10,Counseling,True,3.0,False,876.41
+624,777,711,8,2024-05-28,Surgery,True,2.0,False,2772.53
+625,778,215,48,2023-10-31,Physical Therapy,True,1.0,False,2918.01
+626,779,769,17,2024-07-13,Monitoring,False,,False,1254.61
+627,780,145,45,2023-04-19,IV Therapy,False,,False,2359.33
+628,781,928,43,2023-01-26,Diagnostic Test,True,9.0,False,3213.25
+629,782,291,13,2023-10-08,Injection,True,5.0,False,3150.92
+630,785,111,2,2024-10-04,Monitoring,True,11.0,False,4874.98
+631,787,497,39,2024-04-11,Monitoring,True,5.0,False,4529.62
+632,788,990,30,2023-05-29,Diagnostic Test,True,4.0,False,2640.78
+633,789,254,34,2024-08-18,Medication,True,10.0,False,3105.58
+634,790,161,2,2023-07-02,Counseling,True,24.0,False,2716.31
+635,792,64,41,2023-05-22,Diagnostic Test,True,16.0,False,2407.41
+636,794,350,26,2023-03-05,Medication,False,,False,3632.88
+637,795,534,44,2024-06-07,Medication,True,10.0,False,2152.86
+638,796,428,16,2024-03-13,Counseling,True,15.0,False,724.48
+639,797,932,39,2023-09-03,IV Therapy,False,,False,3918.11
+640,798,669,9,2023-07-15,Physical Therapy,True,10.0,False,1382.33
+641,799,884,9,2023-01-25,Medication,True,1.0,False,3931.26
+642,800,932,9,2023-11-15,Surgery,True,12.0,False,1415.31
+643,801,579,11,2023-06-27,Medication,True,10.0,False,3425.97
+644,802,737,8,2024-02-06,Counseling,True,13.0,False,3582.65
+645,804,311,29,2024-10-20,Physical Therapy,True,5.0,False,2040.41
+646,805,281,10,2023-11-23,Diagnostic Test,False,,False,4344.79
+647,807,581,40,2023-12-21,Medication,True,14.0,False,3207.26
+648,808,27,23,2023-01-07,Physical Therapy,True,3.0,False,4006.21
+649,809,867,39,2023-04-19,Injection,True,8.0,False,4926.76
+650,810,873,25,2023-02-12,Diagnostic Test,True,7.0,False,2918.52
+651,811,232,3,2024-07-27,Injection,True,0.0,False,3453.52
+652,812,974,27,2023-12-30,Monitoring,False,,False,4006.53
+653,813,776,14,2024-05-08,Injection,True,5.0,False,3016.13
+654,814,502,45,2023-02-28,Physical Therapy,True,10.0,False,4572.6
+655,815,438,26,2024-08-19,Monitoring,True,5.0,False,1257.76
+656,816,390,47,2023-10-03,Medication,True,17.0,False,801.92
+657,817,586,39,2023-06-03,Medication,True,9.0,False,3217.16
+658,818,806,3,2023-12-23,Monitoring,True,6.0,False,4336.86
+659,820,406,48,2024-05-25,Diagnostic Test,True,14.0,False,2565.87
+660,821,646,4,2023-08-05,Injection,True,6.0,False,3327.43
+661,825,513,8,2024-11-26,Diagnostic Test,True,3.0,False,1318.06
+662,826,713,35,2023-09-27,Monitoring,True,11.0,False,3648.18
+663,827,26,12,2023-10-06,IV Therapy,True,3.0,False,1882.06
+664,828,904,30,2024-06-14,Counseling,False,,False,1598.31
+665,829,929,46,2024-05-19,IV Therapy,True,5.0,False,1458.17
+666,830,94,8,2023-09-28,Physical Therapy,False,,False,3475.56
+667,831,537,46,2024-07-12,Monitoring,True,8.0,False,1189.92
+668,832,164,25,2023-09-19,Counseling,True,6.0,False,4147.38
+669,833,935,22,2024-08-10,Counseling,True,34.0,False,4677.84
+670,834,167,10,2023-06-20,Injection,True,10.0,False,4500.92
+671,835,316,20,2024-06-07,Medication,True,7.0,False,1227.01
+672,837,784,17,2023-07-27,Physical Therapy,True,5.0,False,3814.95
+673,838,557,1,2023-08-08,Medication,False,,False,2739.79
+674,839,603,43,2024-12-28,Monitoring,True,9.0,False,1284.46
+675,840,616,39,2024-08-12,Injection,True,1.0,False,2058.83
+676,842,152,4,2023-01-28,Physical Therapy,True,15.0,False,4112.38
+677,843,34,43,2023-12-16,Surgery,True,2.0,False,1846.82
+678,844,943,6,2024-08-12,Monitoring,True,9.0,True,2980.02
+679,845,166,44,2024-12-30,Medication,False,,False,846.33
+680,846,610,37,2024-12-14,Diagnostic Test,True,7.0,False,2027.02
+681,847,768,38,2024-02-05,Physical Therapy,True,12.0,False,1924.08
+682,848,307,21,2024-07-04,Injection,True,8.0,False,4023.84
+683,850,138,8,2024-06-10,Monitoring,True,10.0,False,469.3
+684,851,424,34,2023-11-17,Counseling,True,21.0,False,3690.52
+685,852,112,37,2023-12-21,Medication,False,,False,3740.32
+686,853,90,31,2023-12-30,Diagnostic Test,True,12.0,False,1344.25
+687,854,724,19,2024-06-26,Surgery,True,6.0,False,4384.98
+688,855,589,40,2024-01-26,Monitoring,True,4.0,False,1638.89
+689,856,509,34,2024-11-10,Surgery,True,7.0,False,2022.43
+690,857,185,40,2024-02-13,Physical Therapy,True,4.0,False,3195.84
+691,858,2,8,2024-02-22,Diagnostic Test,True,8.0,False,185.5
+692,859,756,14,2024-09-15,Surgery,True,8.0,False,757.23
+693,860,342,23,2024-04-01,Injection,False,,False,3608.98
+694,861,656,13,2024-12-21,Physical Therapy,True,2.0,True,3917.61
+695,862,316,20,2024-11-11,Surgery,True,8.0,False,1516.89
+696,863,117,44,2023-05-08,IV Therapy,True,18.0,False,1856.65
+697,865,347,44,2024-07-09,Monitoring,True,8.0,False,479.0
+698,866,662,9,2024-11-28,Counseling,True,6.0,False,2170.05
+699,868,424,48,2023-04-16,Medication,False,,False,3005.02
+700,869,743,44,2024-09-12,Surgery,True,12.0,False,3849.92
+701,870,592,44,2023-03-24,Surgery,True,7.0,False,3690.13
+702,873,192,39,2023-01-25,Monitoring,True,7.0,False,2669.78
+703,874,323,46,2024-07-28,Counseling,True,14.0,True,4016.32
+704,875,899,16,2023-01-31,Surgery,False,,False,1291.06
+705,876,310,12,2023-12-20,IV Therapy,True,4.0,False,2418.35
+706,877,936,6,2024-08-28,Injection,True,13.0,True,4104.77
+707,878,927,33,2023-04-19,IV Therapy,True,2.0,False,324.16
+708,879,751,34,2024-06-11,Medication,True,23.0,False,1970.87
+709,881,136,14,2023-01-08,Physical Therapy,False,,False,962.88
+710,882,886,34,2024-12-19,Monitoring,True,4.0,False,3601.22
+711,884,48,7,2023-01-17,Medication,True,8.0,False,4919.23
+712,885,24,37,2024-08-20,Diagnostic Test,True,16.0,False,3198.14
+713,886,329,13,2024-08-10,Injection,True,2.0,False,186.94
+714,887,792,29,2024-04-25,Medication,True,5.0,False,1187.53
+715,888,281,8,2023-08-30,Monitoring,True,12.0,False,2650.1
+716,889,105,14,2024-01-20,Injection,True,2.0,False,1350.99
+717,891,73,20,2023-02-22,Counseling,False,,False,4469.32
+718,892,52,9,2023-04-07,Monitoring,True,10.0,False,273.06
+719,893,393,4,2024-08-30,IV Therapy,True,9.0,False,435.05
+720,894,611,38,2023-05-15,Monitoring,True,1.0,False,511.61
+721,895,632,23,2023-08-18,IV Therapy,True,1.0,True,3377.29
+722,896,687,35,2023-11-09,IV Therapy,True,1.0,False,1587.98
+723,897,96,45,2023-03-24,Surgery,False,,False,4588.91
+724,898,660,46,2024-06-18,Counseling,True,9.0,False,818.09
+725,900,373,26,2023-10-13,Physical Therapy,True,4.0,False,4190.98
+726,901,882,21,2024-06-03,Injection,True,2.0,False,1148.25
+727,902,116,23,2024-01-17,Monitoring,True,13.0,False,1285.58
+728,903,357,39,2024-02-22,Surgery,True,17.0,False,3468.81
+729,904,838,46,2024-06-22,Physical Therapy,True,16.0,False,627.88
+730,905,73,20,2023-01-13,Monitoring,True,8.0,False,161.81
+731,906,245,40,2024-11-24,Diagnostic Test,True,1.0,False,778.63
+732,907,394,5,2023-08-06,Diagnostic Test,True,2.0,False,216.5
+733,908,804,28,2023-03-15,Injection,True,3.0,False,4963.51
+734,909,242,12,2024-11-20,Medication,True,5.0,False,2972.13
+735,911,475,21,2024-06-23,Counseling,True,16.0,False,2530.28
+736,912,979,26,2023-08-30,Counseling,True,9.0,False,2443.72
+737,914,677,4,2023-11-29,Surgery,True,8.0,False,164.63
+738,915,925,49,2023-11-14,Diagnostic Test,True,8.0,False,1176.82
+739,916,677,10,2024-01-11,Medication,True,13.0,True,489.39
+740,917,592,29,2023-03-05,Physical Therapy,True,12.0,False,3130.46
+741,918,307,37,2024-02-10,Medication,True,8.0,False,4870.93
+742,919,966,28,2023-11-22,Monitoring,True,14.0,False,2875.33
+743,920,597,1,2023-07-19,Injection,True,5.0,False,2125.23
+744,921,131,19,2023-08-01,Monitoring,True,12.0,False,1860.21
+745,922,1,46,2023-04-26,IV Therapy,True,14.0,False,1750.44
+746,923,289,2,2023-12-03,Injection,True,13.0,False,372.87
+747,924,641,21,2023-04-08,Counseling,True,4.0,True,1199.83
+748,925,559,14,2024-08-20,Medication,False,,False,3743.43
+749,928,12,5,2024-10-01,Surgery,True,6.0,False,486.18
+750,929,499,43,2024-01-22,Medication,True,2.0,False,601.22
+751,931,436,40,2024-06-24,Physical Therapy,True,3.0,False,2583.52
+752,932,840,29,2023-07-20,Injection,False,,True,2072.48
+753,933,620,1,2024-03-13,Surgery,True,6.0,False,1165.8
+754,934,514,18,2024-03-02,Diagnostic Test,True,8.0,False,2480.98
+755,935,35,3,2023-11-18,IV Therapy,True,9.0,False,2139.79
+756,939,646,48,2024-09-17,Monitoring,True,3.0,False,1682.5
+757,940,649,35,2023-01-13,Diagnostic Test,True,7.0,False,860.93
+758,941,926,22,2023-04-02,Diagnostic Test,True,13.0,False,830.96
+759,942,525,31,2024-01-25,IV Therapy,True,9.0,False,445.43
+760,943,984,19,2023-12-26,Counseling,False,,False,1571.0
+761,944,612,48,2023-12-29,Surgery,True,10.0,False,4370.29
+762,945,645,31,2024-08-27,Medication,False,,False,1963.27
+763,946,299,48,2023-01-11,Surgery,True,8.0,False,3961.13
+764,947,130,33,2023-06-29,Counseling,True,4.0,False,2102.94
+765,948,631,18,2023-07-08,Medication,True,3.0,False,4660.33
+766,949,115,39,2023-05-02,Surgery,True,6.0,False,4091.46
+767,950,675,29,2023-09-11,Physical Therapy,True,11.0,False,4250.29
+768,951,718,16,2023-12-26,Physical Therapy,True,4.0,False,3658.78
+769,953,158,32,2023-02-06,Counseling,True,5.0,False,4847.23
+770,954,244,43,2024-06-22,Surgery,True,8.0,False,1070.22
+771,956,774,8,2024-05-27,Surgery,True,19.0,False,4303.54
+772,957,309,31,2023-08-17,Surgery,False,,False,4749.01
+773,958,700,46,2023-06-24,Surgery,True,9.0,False,1234.13
+774,959,892,28,2024-09-02,Surgery,True,9.0,False,2977.51
+775,960,324,34,2024-08-09,Diagnostic Test,True,6.0,False,2561.41
+776,961,545,41,2023-01-23,Diagnostic Test,True,19.0,False,4052.69
+777,962,668,18,2023-12-27,Monitoring,False,,False,3336.85
+778,963,262,42,2023-07-09,Counseling,True,8.0,True,1069.87
+779,964,768,16,2023-04-15,Injection,True,14.0,False,2009.65
+780,965,533,22,2023-08-28,Physical Therapy,True,3.0,False,847.08
+781,966,11,44,2024-10-14,Monitoring,True,7.0,False,3973.74
+782,967,101,34,2023-10-20,Diagnostic Test,True,32.0,True,1152.49
+783,968,743,19,2024-05-27,Monitoring,False,,False,3129.36
+784,970,223,39,2024-08-23,Monitoring,True,8.0,True,4718.58
+785,971,89,39,2024-02-16,Surgery,True,6.0,False,2026.6
+786,973,713,12,2024-04-21,Diagnostic Test,False,,True,4097.52
+787,974,78,41,2024-11-10,Diagnostic Test,True,14.0,True,4183.93
+788,975,709,43,2024-01-11,Physical Therapy,True,6.0,False,4064.42
+789,976,800,5,2024-05-25,Surgery,True,6.0,False,2826.95
+790,977,341,4,2024-11-23,IV Therapy,True,2.0,False,3458.68
+791,979,183,42,2024-04-11,Medication,True,1.0,False,3052.55
+792,980,442,14,2024-09-22,Diagnostic Test,True,10.0,False,563.64
+793,981,733,17,2024-09-21,IV Therapy,True,5.0,True,4662.0
+794,982,746,17,2024-06-11,Diagnostic Test,True,11.0,False,4757.86
+795,983,153,42,2023-02-16,Diagnostic Test,True,9.0,False,1955.0
+796,984,273,10,2024-08-09,Diagnostic Test,True,8.0,False,2632.15
+797,986,414,47,2024-05-11,Counseling,True,6.0,False,621.97
+798,988,549,23,2023-02-14,Monitoring,False,,False,119.25
+799,989,648,42,2023-07-22,Monitoring,True,4.0,False,3849.57
+800,991,181,36,2023-06-26,Monitoring,True,4.0,False,4546.52
+801,992,307,45,2024-02-03,Counseling,True,2.0,False,4677.74
+802,993,368,32,2023-03-20,Surgery,True,7.0,False,4436.34
+803,994,195,9,2024-09-15,IV Therapy,True,19.0,False,4964.23
+804,995,608,16,2023-12-27,Medication,True,24.0,False,554.85
+805,996,659,20,2023-12-10,Surgery,True,4.0,False,4069.75
+806,997,17,3,2024-04-29,IV Therapy,True,13.0,False,1214.5
+807,998,44,26,2024-04-06,Diagnostic Test,True,16.0,False,3679.02
+808,1001,501,42,2024-01-24,Injection,False,,False,892.62
+809,1002,719,42,2024-12-26,Surgery,True,5.0,False,3430.56
+810,1004,175,38,2024-03-21,Counseling,True,12.0,False,4543.67
+811,1005,610,40,2023-04-21,Medication,False,,False,3504.19
+812,1006,831,48,2023-07-22,Physical Therapy,True,15.0,False,2080.67
+813,1007,701,37,2023-11-10,IV Therapy,True,2.0,False,4790.5
+814,1008,813,14,2024-10-15,Monitoring,True,10.0,False,4972.8
+815,1009,65,8,2024-03-21,Diagnostic Test,True,3.0,False,3502.91
+816,1010,379,36,2023-05-05,Monitoring,True,10.0,False,845.96
+817,1011,42,9,2023-08-09,Injection,False,,False,1942.97
+818,1012,797,11,2023-12-29,Counseling,True,7.0,False,851.83
+819,1014,909,19,2023-08-08,IV Therapy,True,2.0,False,3352.53
+820,1015,212,10,2024-10-26,Surgery,True,4.0,False,4798.9
+821,1016,245,12,2024-02-14,Counseling,True,4.0,False,4483.28
+822,1017,735,32,2023-04-05,IV Therapy,True,14.0,False,263.55
+823,1018,802,20,2023-03-23,Injection,True,7.0,False,596.21
+824,1021,789,41,2024-06-12,Injection,False,,False,713.95
+825,1022,116,10,2023-05-29,Surgery,False,,False,1761.11
+826,1024,292,14,2023-03-14,Counseling,True,4.0,False,1917.87
+827,1025,912,49,2024-02-02,Diagnostic Test,True,11.0,False,4116.09
+828,1026,948,35,2023-11-27,Monitoring,True,6.0,True,4699.49
+829,1028,594,21,2023-08-13,Injection,True,9.0,False,124.02
+830,1029,334,15,2023-07-10,Counseling,False,,False,748.37
+831,1030,243,48,2023-04-16,Surgery,True,7.0,False,4929.27
+832,1031,226,5,2023-07-12,Physical Therapy,True,23.0,False,718.1
+833,1032,447,10,2023-03-07,Medication,True,8.0,False,3143.58
+834,1033,397,24,2024-09-24,Medication,True,12.0,True,3367.36
+835,1034,368,18,2023-07-25,Surgery,True,14.0,False,3774.25
+836,1035,583,4,2024-12-17,Injection,True,7.0,False,2134.86
+837,1036,470,27,2023-10-05,Monitoring,True,16.0,False,1363.82
+838,1037,303,39,2024-06-19,Surgery,True,13.0,False,529.83
+839,1038,928,11,2023-10-22,Medication,True,1.0,False,2824.6
+840,1040,222,38,2023-10-16,Counseling,True,4.0,False,1584.48
+841,1041,748,28,2023-03-17,Medication,False,,False,3464.33
+842,1042,445,38,2024-02-01,IV Therapy,False,,False,1063.55
+843,1044,42,31,2023-04-07,Surgery,False,,True,3360.02
+844,1045,544,26,2023-05-09,Monitoring,True,7.0,False,4725.28
+845,1046,464,32,2023-12-27,Counseling,True,8.0,False,2122.19
+846,1047,710,47,2023-10-13,Injection,False,,False,3650.73
+847,1048,303,16,2024-04-06,Physical Therapy,True,5.0,False,451.93
+848,1049,686,20,2023-03-04,Physical Therapy,False,,False,202.86
+849,1050,766,38,2024-11-28,Surgery,True,10.0,False,4921.84
+850,1051,142,46,2024-09-26,Surgery,True,6.0,False,409.34
+851,1052,721,41,2024-01-04,Counseling,True,7.0,False,862.15
+852,1053,915,45,2023-02-14,Surgery,True,6.0,False,2238.17
+853,1054,771,18,2023-01-17,Counseling,True,6.0,False,3165.81
+854,1055,814,14,2023-07-10,IV Therapy,True,4.0,False,2229.27
+855,1058,477,40,2024-12-02,Counseling,True,9.0,False,3929.61
+856,1059,573,46,2024-08-12,Counseling,True,11.0,False,4889.8
+857,1060,142,22,2023-12-24,Physical Therapy,True,3.0,False,3211.82
+858,1061,756,49,2023-07-30,Monitoring,True,5.0,False,956.54
+859,1062,763,49,2023-06-03,Counseling,False,,False,1374.18
+860,1063,516,44,2024-07-20,Injection,True,8.0,False,910.54
+861,1064,354,29,2024-10-16,Physical Therapy,True,18.0,False,2130.92
+862,1065,482,46,2023-05-01,Diagnostic Test,True,3.0,False,1464.26
+863,1066,463,40,2023-10-03,IV Therapy,False,,False,3675.27
+864,1067,829,5,2024-11-20,Surgery,True,6.0,False,4430.59
+865,1068,401,12,2023-10-24,Counseling,True,5.0,False,2187.82
+866,1069,283,8,2024-09-18,Medication,True,9.0,False,2548.44
+867,1071,993,44,2023-12-31,Injection,True,3.0,False,1803.83
+868,1072,431,29,2023-08-18,Medication,True,5.0,False,4558.25
+869,1074,533,42,2024-09-23,Physical Therapy,True,23.0,False,2700.17
+870,1075,662,21,2024-09-08,Medication,False,,False,1846.02
+871,1076,863,36,2024-08-30,Physical Therapy,True,1.0,True,3675.7
+872,1077,920,20,2024-06-19,Counseling,False,,False,669.53
+873,1078,381,19,2023-09-14,IV Therapy,True,7.0,False,210.19
+874,1080,729,35,2023-10-23,Injection,True,7.0,False,455.06
+875,1081,710,43,2023-04-18,Physical Therapy,True,5.0,False,1789.03
+876,1082,43,21,2023-09-02,Monitoring,True,14.0,False,1214.15
+877,1083,189,14,2023-03-12,Counseling,True,8.0,False,1859.11
+878,1084,353,10,2024-11-10,Injection,True,19.0,False,430.5
+879,1085,547,20,2024-05-19,Physical Therapy,False,,False,2312.05
+880,1086,512,50,2024-06-05,Surgery,True,2.0,True,3409.52
+881,1088,340,42,2023-06-09,Monitoring,False,,True,3581.37
+882,1090,819,37,2023-02-26,Injection,True,10.0,False,3299.39
+883,1091,116,47,2024-09-30,Surgery,False,,False,1887.36
+884,1092,565,8,2023-09-19,Physical Therapy,True,9.0,False,250.08
+885,1093,226,29,2023-07-20,Medication,True,10.0,False,4785.58
+886,1094,657,13,2023-03-26,Physical Therapy,True,13.0,False,914.03
+887,1095,786,18,2024-05-09,Physical Therapy,True,16.0,False,1193.54
+888,1096,457,44,2023-02-21,Physical Therapy,False,,False,292.65
+889,1097,404,13,2023-03-30,Counseling,True,21.0,True,3219.72
+890,1099,734,28,2024-10-11,IV Therapy,True,3.0,False,3836.23
+891,1100,354,23,2024-12-15,Injection,True,10.0,False,113.08
+892,1101,90,14,2024-11-30,Surgery,True,15.0,False,4240.27
+893,1102,426,29,2023-01-21,Physical Therapy,True,7.0,False,1341.58
+894,1104,613,6,2023-04-17,IV Therapy,True,4.0,False,884.81
+895,1106,605,49,2023-10-22,IV Therapy,True,4.0,False,1125.77
+896,1107,937,18,2023-01-09,Surgery,True,5.0,False,3683.71
+897,1109,391,19,2023-03-21,Injection,True,9.0,True,3575.94
+898,1110,310,38,2023-07-12,Injection,True,5.0,False,258.57
+899,1111,230,2,2024-07-26,Diagnostic Test,True,8.0,False,3866.06
+900,1113,682,19,2024-05-19,Physical Therapy,True,2.0,False,947.3
+901,1114,661,16,2024-03-28,Medication,True,2.0,False,152.6
+902,1115,994,5,2023-06-08,Physical Therapy,True,11.0,False,287.6
+903,1119,150,21,2023-10-07,Counseling,True,0.0,True,4531.63
+904,1120,168,4,2024-11-07,Physical Therapy,True,17.0,False,3234.75
+905,1121,979,23,2023-04-10,Monitoring,True,9.0,False,1103.09
+906,1122,959,5,2023-05-18,IV Therapy,True,3.0,False,793.57
+907,1123,97,39,2023-02-28,Medication,False,,False,648.1
+908,1124,324,44,2024-06-08,IV Therapy,True,9.0,False,2167.93
+909,1125,705,24,2023-08-29,IV Therapy,False,,False,4197.13
+910,1126,148,1,2023-07-25,Diagnostic Test,True,5.0,True,1111.07
+911,1127,497,27,2023-05-08,Injection,True,4.0,False,1338.33
+912,1128,159,33,2024-05-17,IV Therapy,False,,True,2015.72
+913,1129,573,40,2024-11-02,Medication,True,15.0,True,2778.32
+914,1130,730,36,2023-11-26,Injection,True,10.0,False,589.28
+915,1131,939,5,2024-09-01,Surgery,True,5.0,False,1566.69
+916,1132,492,23,2024-12-21,IV Therapy,True,4.0,False,932.79
+917,1133,453,39,2023-12-07,Physical Therapy,True,20.0,False,683.17
+918,1134,312,2,2024-05-22,Medication,True,10.0,False,4825.19
+919,1135,878,45,2023-07-09,IV Therapy,True,8.0,True,3622.3
+920,1137,803,8,2024-08-08,Injection,True,4.0,False,3570.91
+921,1138,44,13,2023-10-11,Counseling,True,4.0,False,752.48
+922,1139,61,31,2024-09-26,Medication,True,23.0,False,4203.52
+923,1140,309,43,2023-06-05,Monitoring,True,11.0,False,3216.21
+924,1141,943,39,2024-03-11,Diagnostic Test,True,7.0,False,4777.77
+925,1142,360,2,2023-07-26,Diagnostic Test,False,,False,2082.5
+926,1143,972,38,2024-06-04,Counseling,False,,False,328.94
+927,1144,800,47,2023-04-16,Surgery,True,2.0,False,3903.84
+928,1145,102,38,2023-09-03,Injection,True,5.0,False,2233.47
+929,1146,197,19,2024-08-24,Monitoring,True,9.0,False,2805.6
+930,1148,487,24,2023-04-04,Medication,True,15.0,False,4917.55
+931,1149,981,7,2023-04-07,Medication,True,8.0,False,197.37
+932,1150,435,14,2024-10-08,Injection,False,,False,2714.87
+933,1151,322,8,2023-11-14,Medication,True,14.0,False,3005.74
+934,1152,781,24,2023-03-26,IV Therapy,True,8.0,True,4455.35
+935,1153,85,21,2024-06-16,Physical Therapy,True,14.0,False,4959.11
+936,1154,615,48,2023-08-31,Injection,True,6.0,False,3864.02
+937,1157,691,32,2024-04-27,Injection,True,14.0,False,987.13
+938,1158,675,44,2024-03-19,Injection,True,5.0,False,2270.48
+939,1160,173,5,2024-04-19,Surgery,True,12.0,False,1023.0
+940,1161,610,26,2023-08-30,Counseling,True,9.0,True,1596.71
+941,1162,286,49,2023-07-29,IV Therapy,True,1.0,False,2266.54
+942,1165,787,30,2023-11-17,Surgery,True,4.0,True,2006.37
+943,1167,55,5,2024-06-29,Injection,True,2.0,False,2895.16
+944,1168,392,39,2023-03-08,Medication,False,,False,634.25
+945,1169,639,7,2024-02-19,Physical Therapy,True,28.0,False,3905.28
+946,1170,786,32,2023-08-02,IV Therapy,True,10.0,True,4585.53
+947,1171,510,32,2024-10-23,Monitoring,True,5.0,False,3766.83
+948,1172,881,35,2024-10-04,Counseling,True,2.0,True,4943.11
+949,1173,902,8,2023-09-13,IV Therapy,True,8.0,False,3728.32
+950,1174,454,30,2023-09-02,Monitoring,True,10.0,False,4315.47
+951,1175,882,50,2023-06-12,Monitoring,True,5.0,False,4541.18
+952,1176,442,9,2023-12-07,IV Therapy,True,9.0,False,4570.59
+953,1177,113,37,2024-08-15,Counseling,False,,False,3416.12
+954,1178,553,37,2024-08-24,Injection,True,15.0,False,813.12
+955,1179,519,4,2024-11-12,IV Therapy,True,4.0,False,614.08
+956,1180,387,40,2023-09-04,Diagnostic Test,True,5.0,False,4848.86
+957,1181,29,38,2024-02-20,Counseling,True,2.0,True,4555.9
+958,1182,760,38,2023-04-30,Medication,True,15.0,False,2532.56
+959,1183,100,28,2023-11-08,Diagnostic Test,True,0.0,False,1631.9
+960,1184,58,43,2024-02-16,Diagnostic Test,True,6.0,False,1617.56
+961,1186,118,22,2024-07-13,Medication,True,19.0,False,2949.5
+962,1188,432,18,2024-04-30,IV Therapy,True,1.0,False,3237.22
+963,1189,325,25,2023-10-14,Diagnostic Test,False,,False,1558.82
+964,1190,828,32,2023-02-16,Injection,True,9.0,False,634.71
+965,1192,630,20,2023-03-24,Diagnostic Test,True,11.0,False,2940.72
+966,1194,272,4,2024-10-23,Counseling,False,,False,2627.05
+967,1195,232,40,2024-04-20,Medication,False,,False,3069.25
+968,1196,593,7,2024-03-26,IV Therapy,True,10.0,False,4289.85
+969,1197,821,34,2024-09-26,Counseling,True,13.0,False,2534.71
+970,1199,444,43,2024-05-25,Surgery,True,9.0,False,2678.61
+971,1200,258,40,2023-08-30,Counseling,False,,False,3418.23
+972,1201,185,2,2023-01-25,Counseling,True,8.0,True,2270.0
+973,1202,591,32,2023-05-23,Monitoring,True,2.0,False,2000.85
+974,1203,275,41,2024-09-12,Counseling,False,,False,225.15
+975,1205,535,13,2023-04-14,Monitoring,True,7.0,False,1167.77
+976,1206,765,44,2023-06-01,Physical Therapy,True,8.0,False,3605.93
+977,1207,881,5,2023-09-27,Diagnostic Test,True,4.0,True,4530.53
+978,1208,294,42,2024-03-07,Injection,True,4.0,False,2816.2
+979,1209,416,16,2023-10-15,Medication,True,10.0,False,1198.62
+980,1210,817,20,2024-04-05,Physical Therapy,True,12.0,False,3448.55
+981,1212,140,2,2024-10-03,Counseling,True,4.0,False,1265.68
+982,1217,742,9,2023-06-10,Injection,True,6.0,False,1495.24
+983,1218,956,8,2024-06-04,Diagnostic Test,True,9.0,False,362.79
+984,1219,954,34,2024-07-26,Physical Therapy,True,5.0,False,2462.15
+985,1222,434,14,2023-09-16,IV Therapy,True,7.0,False,1715.72
+986,1223,282,29,2024-11-11,Counseling,True,9.0,False,1638.42
+987,1224,547,24,2024-05-15,Monitoring,True,21.0,False,305.32
+988,1225,434,31,2023-05-14,Medication,False,,True,656.38
+989,1226,960,10,2024-01-30,Counseling,True,6.0,False,1614.92
+990,1227,316,2,2024-02-07,Injection,False,,False,4016.67
+991,1228,758,43,2023-01-24,Surgery,True,2.0,False,628.09
+992,1229,808,43,2023-09-19,Surgery,True,2.0,False,822.63
+993,1230,655,45,2023-01-22,Medication,True,5.0,False,1692.15
+994,1233,959,49,2024-01-21,IV Therapy,True,6.0,False,853.72
+995,1234,165,29,2023-09-03,Counseling,False,,False,3198.37
+996,1236,423,22,2024-11-08,Diagnostic Test,True,14.0,False,2831.54
+997,1237,716,17,2024-01-22,Medication,True,24.0,False,1917.79
+998,1238,747,36,2024-07-10,Injection,True,7.0,False,350.17
+999,1239,781,4,2024-06-01,Counseling,False,,False,2200.65
+1000,1240,811,42,2024-01-30,Monitoring,True,10.0,False,3068.0
+1001,1241,313,21,2023-03-10,Counseling,True,17.0,False,770.8
+1002,1243,868,39,2024-06-16,Counseling,True,12.0,False,3042.97
+1003,1244,895,48,2024-11-16,IV Therapy,True,6.0,True,2645.79
+1004,1245,847,21,2024-11-23,Counseling,True,7.0,False,1947.45
+1005,1246,377,12,2024-05-04,Physical Therapy,True,7.0,False,2178.04
+1006,1247,906,37,2024-09-29,Medication,False,,False,3459.69
+1007,1248,663,40,2023-12-17,Monitoring,True,17.0,False,1752.08
+1008,1249,204,17,2024-09-19,Surgery,True,14.0,False,3066.91
+1009,1250,633,28,2023-06-14,Monitoring,True,13.0,True,3634.38
+1010,1252,539,28,2023-07-21,Surgery,False,,False,373.5
+1011,1253,507,8,2024-09-04,Counseling,True,10.0,False,3096.85
+1012,1254,883,18,2024-09-05,Monitoring,True,9.0,False,4570.59
+1013,1255,442,14,2024-09-30,Surgery,True,7.0,False,1048.82
+1014,1256,194,27,2023-08-17,Counseling,True,3.0,False,3212.45
+1015,1257,1000,17,2024-12-09,Physical Therapy,True,11.0,False,1951.83
+1016,1258,379,38,2023-04-13,Physical Therapy,True,5.0,False,4265.49
+1017,1260,218,46,2023-05-21,Monitoring,True,12.0,True,949.35
+1018,1261,263,5,2023-08-06,Medication,True,1.0,False,717.02
+1019,1262,954,16,2024-06-30,Counseling,True,3.0,False,2277.91
+1020,1264,830,3,2024-01-03,Monitoring,True,13.0,False,1646.23
+1021,1265,310,26,2024-01-18,Injection,True,17.0,False,2753.22
+1022,1266,573,3,2024-01-15,Physical Therapy,False,,False,4674.31
+1023,1268,728,34,2023-07-16,Counseling,True,12.0,False,3495.55
+1024,1269,46,9,2023-08-10,Medication,True,4.0,False,4906.17
+1025,1270,949,28,2024-08-27,Medication,True,14.0,False,1367.56
+1026,1271,780,17,2024-12-07,Injection,True,4.0,False,1687.82
+1027,1273,946,43,2024-03-15,Diagnostic Test,True,14.0,False,164.39
+1028,1274,153,4,2023-10-31,Medication,True,3.0,False,4441.97
+1029,1275,168,46,2023-07-25,Monitoring,False,,False,3175.37
+1030,1276,950,32,2024-09-08,Injection,False,,False,2359.06
+1031,1277,575,32,2024-04-01,Monitoring,True,6.0,False,2399.44
+1032,1278,888,10,2023-07-10,Diagnostic Test,True,0.0,True,117.66
+1033,1281,995,1,2023-11-28,Diagnostic Test,True,3.0,False,2444.9
+1034,1282,943,5,2023-08-08,Medication,True,11.0,False,523.41
+1035,1283,909,22,2024-09-18,Monitoring,False,,False,850.45
+1036,1284,125,26,2023-02-11,IV Therapy,True,22.0,False,3998.27
+1037,1285,158,2,2023-02-07,Physical Therapy,True,15.0,False,3466.39
+1038,1287,338,3,2023-01-07,IV Therapy,True,12.0,False,2243.98
+1039,1290,57,48,2024-02-18,Counseling,True,2.0,False,465.21
+1040,1291,409,17,2024-11-09,IV Therapy,True,6.0,True,1997.24
+1041,1292,873,14,2024-02-01,Medication,True,19.0,False,463.93
+1042,1293,771,42,2024-12-18,IV Therapy,True,8.0,False,4997.34
+1043,1295,618,9,2023-10-31,Injection,False,,False,807.29
+1044,1296,525,13,2023-08-20,Counseling,True,3.0,False,4412.57
+1045,1297,577,39,2024-02-29,Diagnostic Test,True,6.0,False,3455.09
+1046,1298,629,12,2023-12-04,Injection,True,1.0,False,1423.28
+1047,1300,703,46,2024-07-30,Medication,True,13.0,True,3059.26
+1048,1301,663,34,2024-06-05,Diagnostic Test,False,,False,2659.27
+1049,1302,929,31,2023-12-22,Surgery,True,2.0,False,3491.48
+1050,1303,308,16,2023-10-10,IV Therapy,True,8.0,False,4502.22
+1051,1305,436,27,2023-10-11,Medication,True,3.0,False,3279.43
+1052,1306,833,17,2024-09-15,Medication,True,8.0,False,1497.64
+1053,1307,516,2,2023-06-11,Counseling,True,12.0,False,2785.06
+1054,1309,898,46,2023-12-26,Monitoring,True,5.0,False,2319.76
+1055,1310,776,43,2024-04-06,Diagnostic Test,True,16.0,False,3381.49
+1056,1311,941,12,2023-06-26,Surgery,True,12.0,True,4639.23
+1057,1313,19,1,2024-11-19,Medication,True,10.0,True,2398.01
+1058,1314,489,30,2024-09-25,Monitoring,True,16.0,False,1874.39
+1059,1315,617,47,2024-03-12,Medication,True,9.0,False,828.13
+1060,1316,632,24,2023-10-01,Monitoring,True,6.0,False,3836.75
+1061,1317,824,20,2024-12-02,Physical Therapy,True,10.0,True,158.58
+1062,1318,115,2,2024-05-21,Monitoring,True,3.0,False,3159.41
+1063,1319,215,31,2024-11-03,Diagnostic Test,True,13.0,False,3404.75
+1064,1321,309,50,2024-05-22,Injection,True,13.0,False,4353.96
+1065,1323,987,32,2023-10-23,Monitoring,True,6.0,False,1346.58
+1066,1324,207,19,2023-01-17,Injection,True,5.0,False,3349.22
+1067,1325,9,7,2024-03-28,Diagnostic Test,True,9.0,False,912.24
+1068,1326,426,32,2023-03-20,IV Therapy,True,3.0,False,1811.19
+1069,1327,298,3,2023-04-19,Monitoring,True,6.0,False,4711.67
+1070,1329,63,34,2023-01-18,Injection,True,15.0,True,4500.55
+1071,1331,120,32,2024-10-19,Monitoring,True,3.0,False,4918.17
+1072,1332,715,28,2023-07-17,Monitoring,True,17.0,False,4001.48
+1073,1333,481,23,2023-01-19,Monitoring,True,10.0,False,664.54
+1074,1334,931,44,2023-12-30,IV Therapy,True,11.0,False,123.51
+1075,1335,733,43,2023-05-03,Injection,True,5.0,False,533.18
+1076,1337,369,31,2023-10-07,Diagnostic Test,True,4.0,False,327.49
+1077,1338,290,45,2023-07-16,Diagnostic Test,True,6.0,False,2015.83
+1078,1339,178,13,2024-09-21,Diagnostic Test,True,20.0,False,3100.14
+1079,1340,426,32,2023-10-03,Counseling,True,5.0,False,4005.12
+1080,1342,179,33,2023-06-03,Physical Therapy,True,1.0,False,321.15
+1081,1343,117,40,2024-04-13,Diagnostic Test,True,8.0,False,231.37
+1082,1344,265,22,2023-12-04,IV Therapy,True,15.0,False,1366.34
+1083,1346,619,43,2023-03-13,Injection,True,9.0,False,2262.72
+1084,1348,801,40,2023-12-04,Surgery,True,20.0,False,543.59
+1085,1349,43,33,2023-02-16,Injection,False,,False,4321.85
+1086,1350,211,24,2024-03-21,Diagnostic Test,False,,False,2179.03
+1087,1351,781,33,2024-10-09,Injection,True,11.0,False,4110.68
+1088,1353,450,27,2024-10-25,Injection,True,9.0,False,2119.04
+1089,1354,829,31,2024-09-24,Counseling,True,6.0,True,3329.49
+1090,1355,273,24,2023-06-22,Counseling,True,10.0,False,3496.58
+1091,1356,681,16,2023-04-20,Medication,False,,False,295.43
+1092,1359,371,2,2024-07-31,IV Therapy,True,2.0,False,1796.21
+1093,1360,530,5,2023-07-16,Monitoring,False,,False,757.85
+1094,1361,791,11,2023-12-31,Injection,True,20.0,False,4148.55
+1095,1362,677,42,2023-01-25,Monitoring,True,12.0,False,2785.5
+1096,1363,647,46,2023-12-09,Physical Therapy,True,12.0,False,4283.94
+1097,1365,312,47,2023-04-22,Monitoring,True,7.0,False,1351.39
+1098,1366,287,34,2023-11-05,Diagnostic Test,True,16.0,False,1994.32
+1099,1367,457,42,2023-04-16,Counseling,True,7.0,False,4796.21
+1100,1368,634,42,2023-10-08,Diagnostic Test,True,5.0,False,4934.67
+1101,1369,801,42,2024-06-03,Surgery,False,,False,484.76
+1102,1370,87,3,2024-12-29,Injection,True,8.0,False,4062.49
+1103,1371,758,9,2024-11-24,Physical Therapy,True,13.0,False,4495.57
+1104,1372,96,33,2024-09-08,IV Therapy,True,5.0,False,2566.89
+1105,1373,651,11,2023-03-22,Monitoring,True,4.0,False,2754.62
+1106,1374,248,50,2024-07-02,Monitoring,True,4.0,False,1466.03
+1107,1375,114,47,2024-01-06,Monitoring,True,5.0,False,4835.73
+1108,1376,520,23,2023-08-19,Medication,True,14.0,False,3090.85
+1109,1377,460,20,2023-06-06,Counseling,False,,False,4463.55
+1110,1379,961,41,2024-06-16,Injection,True,8.0,False,2231.32
+1111,1380,307,19,2023-11-03,Injection,True,3.0,False,413.61
+1112,1381,144,46,2024-08-24,Counseling,True,26.0,False,4489.48
+1113,1382,336,34,2023-02-14,Medication,True,3.0,False,4217.45
+1114,1383,151,46,2023-06-19,Diagnostic Test,True,5.0,False,2444.73
+1115,1385,80,24,2023-10-16,Injection,True,4.0,False,4613.5
+1116,1386,532,50,2023-02-15,Injection,True,5.0,False,4036.26
+1117,1389,131,32,2023-06-29,Physical Therapy,True,8.0,False,1275.96
+1118,1390,526,34,2024-08-05,Monitoring,False,,True,2152.54
+1119,1391,34,48,2024-06-12,Medication,True,7.0,False,4842.22
+1120,1392,975,8,2024-06-21,Medication,True,4.0,False,739.63
+1121,1393,379,37,2024-08-26,Diagnostic Test,True,9.0,False,359.0
+1122,1395,29,10,2023-08-19,Physical Therapy,True,10.0,False,4576.59
+1123,1397,758,32,2024-06-07,Monitoring,True,11.0,True,2127.9
+1124,1398,892,3,2024-05-07,Diagnostic Test,True,8.0,False,4373.8
+1125,1399,464,22,2024-04-09,Counseling,True,10.0,False,4019.02
+1126,1400,854,39,2024-01-30,Surgery,True,11.0,False,3522.79
+1127,1401,472,49,2024-12-26,Physical Therapy,True,5.0,False,2492.52
+1128,1402,746,21,2024-02-17,Medication,True,23.0,False,2139.36
+1129,1403,420,25,2023-07-20,Diagnostic Test,True,19.0,False,4322.65
+1130,1405,91,11,2024-12-29,IV Therapy,True,13.0,False,1832.83
+1131,1406,791,46,2023-05-01,Diagnostic Test,True,6.0,True,4657.45
+1132,1407,573,6,2023-12-24,Physical Therapy,True,1.0,False,472.53
+1133,1412,827,35,2024-06-16,IV Therapy,True,2.0,False,303.37
+1134,1413,504,2,2024-12-19,Diagnostic Test,False,,False,4619.48
+1135,1414,881,34,2023-07-08,Diagnostic Test,True,6.0,False,2557.36
+1136,1415,102,35,2023-11-28,Diagnostic Test,True,19.0,False,276.42
+1137,1416,787,6,2023-03-12,Counseling,True,7.0,True,1179.07
+1138,1418,60,20,2024-10-23,Monitoring,True,4.0,True,3694.57
+1139,1419,915,21,2024-01-23,Counseling,False,,False,4598.02
+1140,1420,246,49,2024-04-04,IV Therapy,True,4.0,False,2662.48
+1141,1421,771,33,2024-12-08,Physical Therapy,False,,False,4654.39
+1142,1422,326,30,2023-07-25,IV Therapy,True,19.0,False,4729.23
+1143,1423,418,41,2024-03-18,Injection,True,6.0,False,805.72
+1144,1424,987,38,2023-11-18,IV Therapy,True,18.0,False,3639.64
+1145,1425,668,9,2024-07-17,Monitoring,True,4.0,False,1209.83
+1146,1426,867,41,2023-07-23,Surgery,True,4.0,False,135.54
+1147,1427,173,16,2023-09-19,Counseling,True,5.0,False,1403.2
+1148,1428,569,29,2024-12-20,Injection,True,10.0,False,1776.4
+1149,1429,636,19,2024-09-12,Counseling,True,12.0,False,732.42
+1150,1430,956,31,2023-08-26,Monitoring,True,4.0,False,3597.8
+1151,1432,523,19,2024-06-26,Diagnostic Test,True,5.0,False,1764.32
+1152,1433,72,20,2024-08-04,Monitoring,True,2.0,False,4713.44
+1153,1434,144,47,2024-11-26,Counseling,True,2.0,False,3379.05
+1154,1435,216,40,2023-10-03,Injection,True,4.0,False,4069.52
+1155,1436,969,22,2024-07-06,Medication,False,,False,899.76
+1156,1438,983,39,2023-10-02,Physical Therapy,True,17.0,False,1754.98
+1157,1439,945,1,2024-10-16,Counseling,False,,False,3999.24
+1158,1440,689,12,2023-12-21,Monitoring,False,,False,1536.54
+1159,1441,781,26,2024-07-23,Monitoring,True,4.0,False,2733.44
+1160,1444,367,25,2023-04-01,Injection,False,,False,2164.5
+1161,1445,128,30,2023-05-15,Diagnostic Test,True,8.0,False,3260.12
+1162,1446,227,48,2023-12-15,IV Therapy,True,6.0,False,4933.82
+1163,1447,727,23,2024-07-17,Medication,True,4.0,False,4830.21
+1164,1448,828,46,2023-05-30,Diagnostic Test,True,11.0,False,2213.05
+1165,1449,38,18,2024-07-17,Counseling,True,5.0,False,973.75
+1166,1450,215,1,2023-03-26,Physical Therapy,True,13.0,False,3051.21
+1167,1451,891,18,2024-01-18,Monitoring,True,13.0,False,2244.75
+1168,1452,199,43,2024-07-05,IV Therapy,True,5.0,False,1271.84
+1169,1453,579,12,2024-11-09,Injection,True,12.0,False,3004.84
+1170,1455,747,18,2024-06-12,Physical Therapy,True,12.0,False,255.69
+1171,1456,994,45,2024-07-19,Injection,True,6.0,False,517.2
+1172,1457,574,30,2024-11-01,Medication,False,,False,4780.55
+1173,1458,966,42,2024-05-26,Medication,True,6.0,False,1282.49
+1174,1459,417,18,2024-09-14,Monitoring,False,,True,3820.11
+1175,1460,371,34,2023-04-22,Counseling,True,9.0,False,2179.06
+1176,1461,285,27,2023-12-08,Injection,True,22.0,False,2785.76
+1177,1462,200,22,2024-07-20,Medication,False,,False,182.85
+1178,1464,940,16,2024-02-15,Counseling,True,15.0,False,1473.0
+1179,1465,642,41,2023-06-27,Injection,True,8.0,False,203.76
+1180,1466,25,38,2023-04-14,Monitoring,True,1.0,False,2606.32
+1181,1467,254,7,2024-10-22,Injection,True,7.0,False,1892.49
+1182,1468,842,22,2023-04-23,Injection,True,1.0,False,4590.94
+1183,1469,795,39,2024-12-24,Diagnostic Test,True,2.0,False,2523.72
+1184,1470,593,8,2024-06-14,Injection,True,4.0,False,224.55
+1185,1473,626,41,2023-01-19,Counseling,True,8.0,False,1994.94
+1186,1474,573,4,2023-05-06,Surgery,True,5.0,False,1571.78
+1187,1475,633,49,2023-06-15,Diagnostic Test,True,16.0,False,2839.84
+1188,1476,639,1,2024-04-10,Physical Therapy,True,7.0,False,741.81
+1189,1477,902,40,2023-06-12,Injection,False,,False,4671.84
+1190,1478,692,2,2023-11-03,Physical Therapy,False,,False,464.1
+1191,1479,111,7,2024-10-31,Surgery,True,5.0,False,3090.27
+1192,1481,263,23,2024-12-11,Surgery,True,11.0,False,4547.62
+1193,1482,191,16,2023-04-11,Diagnostic Test,True,4.0,False,394.21
+1194,1483,320,38,2024-01-05,Physical Therapy,True,8.0,False,1990.01
+1195,1485,317,39,2023-03-21,Diagnostic Test,True,1.0,False,226.03
+1196,1486,531,38,2023-12-25,Physical Therapy,True,4.0,False,377.75
+1197,1488,1000,13,2024-12-14,Injection,True,15.0,False,1285.66
+1198,1489,350,13,2024-09-25,Surgery,True,10.0,False,3715.35
+1199,1490,479,39,2023-07-30,Diagnostic Test,True,9.0,True,3540.93
+1200,1491,344,40,2024-07-05,IV Therapy,True,11.0,False,3255.53
+1201,1492,466,3,2023-01-24,Medication,True,15.0,False,542.25
+1202,1493,710,15,2024-08-18,Surgery,True,7.0,False,4515.77
+1203,1495,385,14,2023-08-03,Physical Therapy,True,5.0,False,2901.2
+1204,1496,76,23,2023-02-01,Medication,True,12.0,False,1483.33
+1205,1497,451,13,2023-08-05,Diagnostic Test,True,6.0,True,4022.34
+1206,1498,31,13,2024-07-19,Physical Therapy,True,5.0,False,2092.52
+1207,1499,269,47,2024-12-17,Surgery,True,6.0,False,3930.47
+1208,1500,201,2,2023-10-30,Diagnostic Test,True,10.0,False,3676.32
+1209,1501,22,44,2023-09-19,Injection,True,2.0,False,1090.43
+1210,1503,379,24,2023-10-12,IV Therapy,True,10.0,False,4473.22
+1211,1505,904,9,2023-03-04,IV Therapy,True,3.0,True,2518.49
+1212,1506,712,24,2023-05-07,Physical Therapy,True,5.0,False,670.84
+1213,1507,251,3,2024-03-05,Physical Therapy,True,3.0,False,4425.97
+1214,1508,549,19,2023-10-21,Surgery,True,11.0,False,293.22
+1215,1510,908,32,2024-01-27,Diagnostic Test,True,9.0,False,897.53
+1216,1511,810,43,2023-03-03,Medication,True,3.0,False,3259.15
+1217,1512,770,42,2023-04-06,IV Therapy,True,12.0,False,1579.89
+1218,1513,476,12,2023-01-13,Counseling,True,2.0,False,2904.17
+1219,1517,406,14,2023-04-16,Medication,True,6.0,False,443.51
+1220,1518,958,24,2024-07-03,Injection,True,2.0,False,2851.78
+1221,1519,87,19,2024-11-06,Counseling,True,7.0,True,4799.59
+1222,1520,43,30,2024-09-16,IV Therapy,True,5.0,False,3167.57
+1223,1521,479,28,2023-04-12,Diagnostic Test,True,3.0,False,3586.47
+1224,1522,392,2,2024-02-18,Surgery,True,7.0,False,516.87
+1225,1524,526,35,2024-04-13,Counseling,False,,False,4519.37
+1226,1525,101,8,2023-05-06,Surgery,True,3.0,False,3986.6
+1227,1526,342,13,2023-01-30,Medication,True,1.0,False,4347.36
+1228,1527,836,50,2024-01-06,Counseling,True,2.0,False,212.34
+1229,1529,935,17,2024-05-19,Counseling,False,,False,4015.16
+1230,1531,13,31,2024-06-11,IV Therapy,True,6.0,True,2516.15
+1231,1532,234,15,2024-05-09,Monitoring,True,6.0,False,1790.22
+1232,1533,529,38,2023-09-20,Monitoring,True,4.0,False,3780.53
+1233,1534,473,22,2024-04-01,Monitoring,True,17.0,False,468.68
+1234,1536,461,36,2023-05-12,Counseling,True,9.0,False,227.88
+1235,1538,675,23,2024-12-24,Monitoring,True,10.0,False,2568.76
+1236,1539,771,26,2024-02-13,Medication,True,4.0,False,4455.18
+1237,1540,334,38,2024-07-11,Medication,True,3.0,False,3822.49
+1238,1541,158,22,2023-04-15,IV Therapy,True,8.0,False,1108.29
+1239,1543,66,35,2024-08-28,Monitoring,True,6.0,True,1792.31
+1240,1544,584,29,2024-12-24,IV Therapy,True,9.0,False,4327.05
+1241,1545,107,44,2024-11-29,IV Therapy,False,,False,1303.27
+1242,1546,618,32,2023-11-23,Counseling,True,6.0,False,2359.94
+1243,1547,987,25,2024-01-16,Surgery,True,11.0,False,1659.55
+1244,1548,537,5,2024-01-10,Medication,True,7.0,False,4346.57
+1245,1550,114,9,2023-07-31,Medication,True,7.0,False,1069.71
+1246,1551,399,14,2023-05-22,Diagnostic Test,True,10.0,False,250.04
+1247,1552,838,46,2023-06-10,Injection,True,18.0,False,3913.75
+1248,1553,962,20,2024-04-30,Counseling,True,11.0,False,3290.34
+1249,1554,470,18,2023-06-13,Injection,True,3.0,False,125.5
+1250,1555,845,26,2023-09-05,Physical Therapy,True,6.0,False,4269.5
+1251,1557,41,48,2023-07-25,Physical Therapy,True,7.0,False,2797.01
+1252,1558,468,23,2023-06-18,Diagnostic Test,True,9.0,False,4994.79
+1253,1560,184,40,2024-08-07,Surgery,True,6.0,False,4778.6
+1254,1561,675,12,2023-06-28,Counseling,True,7.0,False,2644.96
+1255,1562,969,3,2024-09-28,Counseling,True,8.0,False,2759.04
+1256,1563,644,35,2024-05-11,Monitoring,False,,False,4402.37
+1257,1566,517,50,2023-05-31,Counseling,True,9.0,False,1278.55
+1258,1567,259,14,2024-07-22,Diagnostic Test,True,3.0,False,2114.85
+1259,1568,655,45,2024-09-03,Diagnostic Test,True,3.0,False,4503.07
+1260,1570,257,8,2024-07-09,IV Therapy,True,21.0,False,4724.28
+1261,1571,767,30,2023-12-09,IV Therapy,True,1.0,False,3856.95
+1262,1572,673,16,2024-02-08,IV Therapy,True,8.0,False,2341.11
+1263,1574,622,7,2024-04-17,Physical Therapy,True,11.0,False,2455.85
+1264,1575,401,11,2023-11-21,Diagnostic Test,True,4.0,False,1579.36
+1265,1576,158,29,2024-08-20,Surgery,True,15.0,False,1419.84
+1266,1577,915,44,2024-08-02,Injection,True,8.0,False,2765.85
+1267,1579,676,7,2023-05-26,Counseling,True,18.0,False,4469.0
+1268,1580,613,1,2023-03-03,IV Therapy,True,4.0,False,1603.89
+1269,1581,952,16,2024-10-02,Counseling,False,,False,473.03
+1270,1582,17,27,2023-09-25,Physical Therapy,True,7.0,False,3766.88
+1271,1583,197,44,2023-04-03,Injection,True,5.0,False,3189.9
+1272,1584,99,43,2023-02-01,Injection,True,5.0,False,959.7
+1273,1586,195,40,2023-04-18,Counseling,True,5.0,False,3789.99
+1274,1587,439,8,2023-10-22,Counseling,False,,False,538.57
+1275,1588,178,1,2023-01-02,Medication,True,6.0,False,4398.7
+1276,1589,218,30,2024-01-16,Injection,True,6.0,False,1756.02
+1277,1590,666,40,2023-12-09,IV Therapy,True,12.0,False,240.44
+1278,1591,421,20,2024-08-10,Medication,True,11.0,False,554.31
+1279,1592,105,46,2023-05-09,Physical Therapy,False,,False,3899.64
+1280,1593,983,7,2023-02-22,IV Therapy,False,,False,2410.73
+1281,1594,695,50,2023-07-19,Physical Therapy,True,2.0,False,3293.0
+1282,1595,780,45,2023-05-31,Monitoring,True,5.0,False,4034.32
+1283,1596,344,2,2024-11-25,Counseling,True,9.0,False,3324.79
+1284,1597,524,41,2024-05-02,Injection,False,,False,3191.81
+1285,1598,14,15,2024-05-01,Counseling,True,9.0,False,3926.37
+1286,1599,756,28,2023-07-15,Surgery,True,6.0,False,4601.74
+1287,1600,141,24,2024-06-25,Surgery,True,7.0,True,2118.13
+1288,1601,210,42,2024-02-10,Diagnostic Test,True,6.0,False,3792.72
+1289,1602,969,29,2023-10-27,Counseling,False,,False,2685.68
+1290,1603,326,42,2024-11-12,Diagnostic Test,True,12.0,False,3752.98
+1291,1605,751,22,2024-06-01,Monitoring,True,12.0,True,3486.03
+1292,1608,453,41,2024-09-05,Monitoring,True,6.0,False,1720.53
+1293,1609,198,4,2024-12-20,Injection,True,7.0,False,708.16
+1294,1610,129,6,2024-10-07,Injection,True,6.0,False,3103.98
+1295,1611,955,14,2023-09-24,Injection,True,7.0,False,4193.0
+1296,1612,479,20,2023-06-18,Monitoring,False,,False,3521.0
+1297,1613,181,39,2024-11-10,IV Therapy,True,14.0,False,1779.7
+1298,1614,991,41,2024-01-21,Medication,True,6.0,False,4837.53
+1299,1615,996,24,2023-02-23,Surgery,True,5.0,False,2289.46
+1300,1616,433,33,2023-10-08,Monitoring,True,7.0,False,3937.46
+1301,1617,840,31,2024-12-02,Injection,True,22.0,False,1247.75
+1302,1619,157,36,2024-01-06,IV Therapy,True,6.0,False,2798.93
+1303,1620,314,30,2023-07-13,IV Therapy,True,4.0,False,3688.19
+1304,1621,74,22,2023-03-28,Surgery,True,11.0,False,3449.23
+1305,1622,939,13,2023-01-21,Surgery,True,11.0,False,2379.1
+1306,1623,384,32,2023-10-04,Surgery,False,,False,3589.3
+1307,1624,994,48,2023-05-21,Injection,True,8.0,False,4764.99
+1308,1625,603,5,2023-01-04,Counseling,True,5.0,True,1425.86
+1309,1627,447,17,2024-03-17,Diagnostic Test,False,,False,540.32
+1310,1628,727,32,2024-03-10,Diagnostic Test,False,,False,3557.51
+1311,1631,693,2,2024-03-07,Counseling,True,13.0,False,1817.96
+1312,1634,790,6,2023-01-24,Counseling,True,3.0,False,2468.63
+1313,1635,601,6,2024-05-31,Monitoring,True,1.0,False,4311.28
+1314,1636,170,28,2024-09-21,Surgery,True,6.0,False,336.56
+1315,1639,112,41,2023-02-10,Injection,True,21.0,False,3222.35
+1316,1640,276,48,2024-01-05,Monitoring,False,,True,505.66
+1317,1642,72,50,2023-06-12,Physical Therapy,True,8.0,False,3671.85
+1318,1643,296,47,2024-10-15,Monitoring,True,6.0,False,3408.17
+1319,1644,721,9,2023-06-30,Diagnostic Test,True,10.0,True,3635.51
+1320,1645,113,29,2023-12-29,Surgery,True,10.0,False,2140.96
+1321,1646,61,48,2023-12-15,IV Therapy,True,14.0,False,1970.94
+1322,1647,924,27,2024-10-22,Surgery,True,4.0,False,4295.67
+1323,1648,652,11,2024-10-06,Monitoring,True,10.0,False,1586.81
+1324,1649,284,5,2024-12-03,Diagnostic Test,True,7.0,False,2498.42
+1325,1650,497,44,2023-06-26,Injection,False,,False,1005.15
+1326,1651,770,1,2023-03-23,Monitoring,True,8.0,False,2841.88
+1327,1652,535,1,2023-04-12,Monitoring,True,7.0,False,376.88
+1328,1654,619,28,2024-01-05,Surgery,True,7.0,False,1769.12
+1329,1658,910,9,2023-03-08,Surgery,True,2.0,False,3779.73
+1330,1659,287,45,2024-07-30,Medication,True,5.0,False,900.78
+1331,1660,634,44,2023-08-30,Monitoring,True,7.0,False,2969.22
+1332,1661,677,13,2024-02-06,IV Therapy,True,9.0,False,195.69
+1333,1662,833,21,2023-09-21,Injection,True,8.0,False,4233.58
+1334,1663,993,48,2023-02-10,Counseling,True,7.0,False,3268.28
+1335,1664,497,26,2024-11-25,Surgery,True,10.0,False,2072.3
+1336,1666,752,25,2023-05-05,Physical Therapy,True,16.0,False,3865.83
+1337,1668,131,32,2024-06-20,Medication,True,6.0,False,4965.82
+1338,1669,562,30,2023-12-19,Medication,True,4.0,False,4072.64
+1339,1670,494,43,2024-06-04,Medication,True,12.0,False,2609.37
+1340,1671,772,43,2024-12-09,IV Therapy,True,10.0,False,4702.18
+1341,1672,733,2,2023-10-17,Medication,True,6.0,False,4219.2
+1342,1673,785,18,2024-04-16,Medication,True,1.0,False,4457.58
+1343,1674,975,43,2024-05-11,Diagnostic Test,True,13.0,False,3009.95
+1344,1675,649,47,2024-10-06,IV Therapy,True,4.0,False,1591.9
+1345,1676,230,37,2024-11-26,IV Therapy,True,6.0,False,962.41
+1346,1678,391,42,2023-01-21,Medication,True,6.0,False,4012.37
+1347,1679,448,15,2024-02-13,Diagnostic Test,True,13.0,False,2035.34
+1348,1680,115,6,2023-04-27,IV Therapy,True,9.0,False,1866.21
+1349,1681,763,8,2023-11-16,Physical Therapy,True,3.0,False,2289.07
+1350,1682,977,25,2024-02-27,Monitoring,True,25.0,False,1815.12
+1351,1683,605,35,2024-07-10,Medication,False,,False,1735.84
+1352,1684,328,50,2023-01-15,Physical Therapy,True,10.0,True,2243.57
+1353,1685,130,34,2023-01-01,Counseling,True,5.0,True,712.54
+1354,1686,405,1,2024-04-16,Diagnostic Test,True,15.0,False,4769.85
+1355,1688,151,39,2024-01-02,Monitoring,True,7.0,False,149.53
+1356,1689,821,45,2023-04-28,Medication,False,,False,2361.09
+1357,1690,706,8,2023-05-15,Diagnostic Test,True,7.0,False,292.19
+1358,1691,647,14,2023-01-22,Injection,True,7.0,True,2623.21
+1359,1692,61,22,2024-03-11,Physical Therapy,True,7.0,False,2058.59
+1360,1693,751,15,2024-05-23,Surgery,True,7.0,False,3569.64
+1361,1696,562,26,2023-03-08,Medication,True,7.0,True,4012.91
+1362,1697,357,49,2024-11-07,Counseling,True,5.0,False,4628.33
+1363,1698,290,19,2023-05-02,Counseling,True,4.0,False,2513.58
+1364,1699,562,26,2024-08-08,Diagnostic Test,True,8.0,False,2710.67
+1365,1701,671,11,2024-02-10,IV Therapy,True,4.0,False,4737.7
+1366,1702,299,10,2024-03-29,Monitoring,True,9.0,False,3953.96
+1367,1703,667,1,2024-10-18,Counseling,False,,False,965.9
+1368,1704,805,10,2024-08-07,Counseling,True,15.0,False,1242.08
+1369,1705,173,4,2023-08-05,Monitoring,True,7.0,False,3693.41
+1370,1707,445,10,2023-05-20,Medication,True,8.0,True,3495.34
+1371,1708,122,16,2023-07-10,Counseling,True,13.0,False,4490.96
+1372,1709,978,12,2024-04-08,Monitoring,True,6.0,True,1067.82
+1373,1710,815,43,2024-05-14,Counseling,True,5.0,False,3198.05
+1374,1711,666,25,2024-06-27,Counseling,True,1.0,False,1898.96
+1375,1712,12,8,2023-09-09,Surgery,True,8.0,False,3263.78
+1376,1713,685,33,2024-03-18,Medication,False,,False,1173.69
+1377,1714,587,31,2023-11-18,Injection,True,5.0,False,3466.71
+1378,1715,608,12,2024-08-22,IV Therapy,True,6.0,False,1989.65
+1379,1716,306,37,2023-01-30,IV Therapy,True,1.0,False,4236.34
+1380,1717,931,35,2023-04-13,Diagnostic Test,True,6.0,False,3486.69
+1381,1718,570,35,2023-07-02,Monitoring,True,3.0,False,2742.96
+1382,1719,532,38,2023-06-12,Physical Therapy,True,3.0,False,247.58
+1383,1721,614,45,2024-09-23,Physical Therapy,True,4.0,False,2306.48
+1384,1722,322,8,2023-09-12,IV Therapy,True,3.0,False,1877.03
+1385,1723,166,6,2024-09-21,Physical Therapy,True,12.0,False,2824.85
+1386,1724,128,33,2024-04-27,Medication,True,13.0,False,2338.39
+1387,1725,968,43,2024-12-05,Monitoring,False,,False,3417.0
+1388,1727,456,9,2024-11-25,Counseling,True,8.0,False,493.48
+1389,1728,933,23,2024-04-29,Counseling,True,18.0,False,3009.93
+1390,1731,617,36,2023-12-27,IV Therapy,True,6.0,False,4009.55
+1391,1732,747,40,2023-09-30,Medication,True,0.0,False,157.25
+1392,1734,968,17,2023-12-24,IV Therapy,True,4.0,False,3860.32
+1393,1735,209,5,2023-10-08,Monitoring,True,7.0,False,1558.56
+1394,1736,714,42,2023-12-13,Surgery,True,4.0,False,4161.31
+1395,1737,664,33,2024-09-05,IV Therapy,True,7.0,False,2841.62
+1396,1738,324,28,2024-04-27,Surgery,True,10.0,False,104.75
+1397,1739,277,8,2023-01-23,Physical Therapy,True,4.0,False,4296.93
+1398,1740,68,22,2023-06-03,Physical Therapy,True,16.0,False,1827.1
+1399,1741,797,18,2023-05-10,Counseling,True,22.0,False,2264.65
+1400,1743,108,8,2023-01-11,IV Therapy,True,19.0,False,3058.22
+1401,1744,603,32,2024-09-28,Diagnostic Test,True,2.0,True,2826.02
+1402,1745,887,19,2024-12-27,Diagnostic Test,True,5.0,False,2233.85
+1403,1746,50,11,2024-03-03,Injection,True,8.0,False,2402.66
+1404,1747,826,48,2024-02-13,Counseling,True,2.0,True,833.12
+1405,1748,904,26,2024-02-23,Medication,False,,False,3707.88
+1406,1749,704,33,2023-02-14,Counseling,False,,False,1942.61
+1407,1750,388,37,2024-09-09,Physical Therapy,True,3.0,False,2013.56
+1408,1751,655,24,2023-12-04,Counseling,True,1.0,False,4151.47
+1409,1752,429,46,2024-11-01,Counseling,True,7.0,False,2574.46
+1410,1753,818,30,2023-01-03,Counseling,True,9.0,False,420.03
+1411,1756,866,6,2023-08-08,Medication,True,13.0,False,2943.28
+1412,1757,968,6,2024-12-30,Medication,True,10.0,False,2645.05
+1413,1759,435,44,2023-12-28,Medication,True,11.0,False,1118.58
+1414,1760,510,33,2023-09-19,Physical Therapy,False,,False,1590.61
+1415,1761,715,8,2023-01-10,Counseling,True,2.0,False,2619.08
+1416,1762,852,48,2023-05-12,Diagnostic Test,True,8.0,True,4959.43
+1417,1763,768,23,2024-09-09,Medication,True,7.0,False,2528.68
+1418,1764,943,34,2024-07-24,Diagnostic Test,False,,False,3878.7
+1419,1765,988,11,2023-08-06,Injection,True,5.0,False,2840.21
+1420,1766,180,5,2023-04-05,Injection,True,6.0,False,4091.59
+1421,1767,976,4,2023-06-21,IV Therapy,True,9.0,False,2915.78
+1422,1768,994,8,2024-12-25,Monitoring,True,11.0,False,3474.46
+1423,1770,301,17,2023-02-06,Monitoring,False,,False,4422.7
+1424,1773,59,23,2024-04-30,Injection,True,20.0,False,4722.59
+1425,1774,363,7,2024-02-29,Injection,True,9.0,False,1789.38
+1426,1775,364,1,2023-11-25,Counseling,False,,False,4014.35
+1427,1777,500,1,2024-05-19,Monitoring,True,12.0,False,3007.73
+1428,1778,482,26,2023-09-29,Counseling,False,,False,1439.85
+1429,1780,673,29,2024-06-28,Injection,True,11.0,True,4115.11
+1430,1782,195,19,2024-01-12,Counseling,True,14.0,False,2035.85
+1431,1783,340,3,2023-09-10,Medication,True,3.0,False,320.89
+1432,1785,564,32,2024-06-14,IV Therapy,False,,False,4030.85
+1433,1786,770,49,2024-02-25,Physical Therapy,False,,False,1189.23
+1434,1788,981,7,2023-01-04,Counseling,True,7.0,False,2689.11
+1435,1789,513,1,2024-04-01,Physical Therapy,True,4.0,False,1014.66
+1436,1790,850,22,2023-09-21,Injection,True,4.0,False,4130.47
+1437,1791,445,31,2024-03-22,Surgery,True,9.0,True,2774.92
+1438,1792,440,16,2024-08-07,Diagnostic Test,True,9.0,False,1524.61
+1439,1793,256,18,2023-03-17,Diagnostic Test,True,9.0,False,387.13
+1440,1795,802,7,2023-09-18,Diagnostic Test,True,5.0,False,2351.82
+1441,1796,194,38,2023-02-03,Surgery,True,8.0,False,4418.57
+1442,1797,136,26,2023-08-19,Physical Therapy,True,6.0,False,4081.2
+1443,1798,437,2,2024-04-25,Counseling,True,9.0,False,4099.12
+1444,1799,390,27,2024-10-05,Injection,True,13.0,False,2801.12
+1445,1800,237,15,2024-12-06,Surgery,True,4.0,False,4524.41
+1446,1801,438,42,2023-12-07,Diagnostic Test,True,7.0,False,2653.56
+1447,1802,288,23,2023-05-17,Counseling,True,12.0,False,4240.95
+1448,1803,49,12,2024-12-01,IV Therapy,True,2.0,True,4093.12
+1449,1804,330,14,2023-07-12,Injection,True,12.0,False,3855.46
+1450,1805,104,28,2023-10-31,Injection,True,1.0,False,2461.41
+1451,1806,312,8,2023-11-17,Medication,True,3.0,False,4392.26
+1452,1807,789,9,2024-04-28,Physical Therapy,True,7.0,False,4072.17
+1453,1808,761,50,2023-08-15,Surgery,False,,False,553.95
+1454,1809,666,18,2024-06-09,Medication,True,6.0,False,4580.22
+1455,1810,109,9,2023-11-02,Diagnostic Test,True,5.0,False,3876.55
+1456,1812,948,7,2023-12-12,IV Therapy,True,19.0,False,3647.71
+1457,1813,309,47,2023-05-19,Injection,True,3.0,False,2920.38
+1458,1814,158,3,2024-01-25,Counseling,True,10.0,False,2924.3
+1459,1816,917,24,2023-09-21,Surgery,True,20.0,False,3995.27
+1460,1817,447,5,2023-03-23,Monitoring,True,12.0,True,156.19
+1461,1818,516,2,2024-02-24,Physical Therapy,True,9.0,False,1099.64
+1462,1819,133,19,2024-12-08,Injection,True,8.0,True,4600.2
+1463,1820,996,45,2023-04-07,IV Therapy,True,5.0,True,4817.91
+1464,1822,522,25,2024-08-18,Physical Therapy,True,5.0,True,1054.1
+1465,1823,279,14,2024-06-19,Physical Therapy,True,2.0,False,306.25
+1466,1824,607,45,2023-04-15,Diagnostic Test,False,,True,355.59
+1467,1825,725,47,2023-01-31,Counseling,False,,False,3413.49
+1468,1826,304,46,2023-08-28,Monitoring,False,,False,2658.54
+1469,1827,47,35,2024-09-08,Physical Therapy,True,13.0,False,1348.94
+1470,1830,2,42,2024-05-20,IV Therapy,True,3.0,False,3483.48
+1471,1834,989,18,2024-05-29,Physical Therapy,False,,False,3966.07
+1472,1836,764,45,2024-12-10,Medication,True,7.0,False,4592.57
+1473,1837,642,41,2023-02-05,Injection,False,,False,2203.7
+1474,1838,226,21,2024-06-13,Surgery,True,6.0,False,677.61
+1475,1839,879,49,2024-06-18,Surgery,True,8.0,False,4506.17
+1476,1840,744,28,2023-07-21,Physical Therapy,True,10.0,False,3581.23
+1477,1841,186,30,2024-12-05,Counseling,True,5.0,False,992.34
+1478,1842,503,47,2023-11-08,Monitoring,True,3.0,False,4584.85
+1479,1844,72,10,2023-03-24,Physical Therapy,True,4.0,False,3974.49
+1480,1845,661,26,2024-01-14,Injection,True,4.0,False,2819.36
+1481,1846,769,1,2024-11-11,Surgery,True,20.0,False,4419.22
+1482,1847,113,1,2023-10-27,Surgery,True,15.0,False,2082.35
+1483,1848,136,16,2023-07-22,Diagnostic Test,True,2.0,False,1784.52
+1484,1849,643,39,2024-05-29,Physical Therapy,True,6.0,False,4228.49
+1485,1850,109,35,2023-05-31,Medication,True,4.0,False,2084.25
+1486,1851,88,13,2024-12-22,Surgery,True,4.0,False,4460.79
+1487,1852,836,11,2023-08-18,Diagnostic Test,True,5.0,False,4001.61
+1488,1853,58,35,2024-04-14,Medication,True,4.0,False,3537.2
+1489,1854,22,3,2024-11-06,Monitoring,True,12.0,False,1357.61
+1490,1855,908,27,2023-06-06,Counseling,True,9.0,False,2863.22
+1491,1856,438,25,2024-10-28,Injection,True,8.0,True,2079.31
+1492,1857,944,44,2024-03-21,Injection,True,16.0,False,4567.44
+1493,1858,116,32,2024-12-03,Physical Therapy,True,12.0,False,2337.99
+1494,1859,980,19,2023-08-11,IV Therapy,True,7.0,False,1180.15
+1495,1861,439,34,2023-11-27,Injection,True,8.0,False,299.05
+1496,1862,154,43,2024-09-01,Diagnostic Test,True,13.0,True,801.07
+1497,1863,357,7,2024-11-13,Medication,True,12.0,False,1859.52
+1498,1866,151,21,2024-08-07,Monitoring,False,,False,977.79
+1499,1868,983,47,2023-10-21,Diagnostic Test,True,1.0,False,3788.47
+1500,1869,131,12,2023-12-15,Injection,True,9.0,False,569.06
+1501,1870,435,31,2023-07-19,Diagnostic Test,False,,False,2669.74
+1502,1871,652,22,2023-01-27,Surgery,True,8.0,False,1538.12
+1503,1872,393,27,2023-12-10,Injection,True,11.0,False,170.19
+1504,1874,733,27,2024-11-25,IV Therapy,False,,False,4052.53
+1505,1875,225,45,2024-06-11,Surgery,False,,False,2012.13
+1506,1876,872,2,2024-03-10,IV Therapy,True,2.0,False,3863.17
+1507,1877,944,8,2024-06-05,Physical Therapy,True,13.0,False,4712.02
+1508,1880,848,15,2023-11-22,IV Therapy,False,,False,325.27
+1509,1881,713,46,2024-03-13,IV Therapy,True,11.0,False,2538.42
+1510,1882,989,28,2024-02-01,Diagnostic Test,True,6.0,True,408.24
+1511,1883,596,5,2024-07-25,Monitoring,True,18.0,False,1110.78
+1512,1884,31,10,2024-10-09,Physical Therapy,True,3.0,False,1440.23
+1513,1886,187,31,2024-12-28,Injection,False,,False,4156.24
+1514,1887,972,20,2024-06-24,Medication,True,8.0,True,1673.04
+1515,1888,801,42,2024-11-28,Diagnostic Test,True,5.0,False,4404.99
+1516,1889,62,42,2024-10-11,Surgery,True,4.0,False,4261.2
+1517,1891,466,36,2024-02-18,Physical Therapy,True,7.0,True,1863.9
+1518,1892,514,20,2023-09-02,Counseling,True,2.0,False,3860.96
+1519,1893,279,6,2023-12-13,Surgery,True,11.0,False,1920.19
+1520,1894,411,40,2023-07-30,Injection,True,26.0,False,4163.67
+1521,1895,764,36,2024-04-27,Physical Therapy,True,3.0,False,721.69
+1522,1896,480,31,2023-02-28,Surgery,True,16.0,True,517.47
+1523,1897,390,11,2024-08-06,Diagnostic Test,True,13.0,False,4456.62
+1524,1898,200,18,2023-03-08,Surgery,True,2.0,False,1458.1
+1525,1899,798,22,2023-02-12,Surgery,True,3.0,False,251.75
+1526,1900,110,5,2023-11-04,Monitoring,False,,False,1399.67
+1527,1901,317,13,2024-05-16,Counseling,False,,False,3212.36
+1528,1902,247,18,2024-09-21,Monitoring,False,,False,2765.56
+1529,1903,578,31,2024-12-28,Diagnostic Test,True,8.0,True,828.08
+1530,1905,513,13,2023-12-22,IV Therapy,False,,False,821.63
+1531,1906,998,9,2024-05-12,Monitoring,True,11.0,False,2872.66
+1532,1907,919,48,2023-04-28,Surgery,True,14.0,False,3300.4
+1533,1908,154,2,2023-11-30,IV Therapy,False,,False,1622.59
+1534,1909,890,3,2023-08-14,Injection,False,,False,2644.66
+1535,1910,81,41,2023-03-13,IV Therapy,True,7.0,False,3428.49
+1536,1911,221,44,2024-01-27,Monitoring,True,7.0,False,1482.98
+1537,1912,987,33,2023-12-14,Injection,False,,False,2143.36
+1538,1913,536,50,2024-04-30,Diagnostic Test,True,2.0,False,4756.72
+1539,1915,730,50,2024-05-22,Monitoring,True,16.0,False,830.56
+1540,1916,626,39,2024-03-25,Physical Therapy,True,13.0,False,1677.46
+1541,1919,466,21,2024-04-19,Surgery,True,10.0,False,4852.99
+1542,1920,287,37,2024-11-24,Physical Therapy,True,7.0,False,1722.48
+1543,1921,728,50,2023-09-04,Diagnostic Test,False,,False,1228.97
+1544,1922,782,29,2023-06-18,Physical Therapy,True,16.0,False,2411.46
+1545,1923,996,37,2023-12-20,Diagnostic Test,True,3.0,False,2416.79
+1546,1926,699,27,2023-02-26,IV Therapy,True,8.0,False,2708.16
+1547,1927,699,3,2023-05-05,Monitoring,True,20.0,False,3563.17
+1548,1928,810,16,2023-08-05,Monitoring,True,3.0,True,3359.12
+1549,1929,874,7,2024-03-22,Monitoring,True,23.0,False,454.05
+1550,1930,875,5,2023-06-15,Counseling,True,13.0,False,2011.13
+1551,1931,358,30,2024-11-13,Counseling,True,11.0,False,3907.96
+1552,1932,477,7,2024-10-17,IV Therapy,True,15.0,False,3317.67
+1553,1933,983,26,2023-03-27,Diagnostic Test,True,14.0,False,4708.78
+1554,1934,67,21,2023-12-01,Diagnostic Test,True,2.0,False,3214.29
+1555,1935,720,48,2024-07-29,IV Therapy,True,2.0,True,4617.68
+1556,1937,328,37,2023-10-04,IV Therapy,True,5.0,False,1827.38
+1557,1938,64,24,2024-06-08,Diagnostic Test,True,9.0,False,1146.31
+1558,1940,259,41,2024-04-09,Monitoring,True,14.0,True,700.16
+1559,1941,415,6,2024-02-10,Counseling,False,,False,1290.89
+1560,1942,430,34,2023-04-25,Monitoring,True,6.0,False,2217.47
+1561,1944,772,20,2024-11-25,Medication,True,4.0,True,3775.03
+1562,1945,494,31,2023-07-20,Diagnostic Test,True,12.0,False,1577.49
+1563,1947,11,36,2024-12-28,Injection,True,6.0,False,2759.42
+1564,1948,741,43,2023-12-07,IV Therapy,True,9.0,False,3694.94
+1565,1949,844,47,2024-02-29,Surgery,True,7.0,False,2433.2
+1566,1951,325,8,2023-07-30,Physical Therapy,True,4.0,False,2906.17
+1567,1952,534,47,2023-12-09,Diagnostic Test,True,4.0,False,2241.81
+1568,1953,878,9,2023-01-03,Physical Therapy,False,,False,1513.48
+1569,1954,100,3,2023-08-16,Counseling,False,,False,884.87
+1570,1955,560,50,2023-01-31,Injection,True,3.0,False,300.69
+1571,1957,380,24,2024-05-02,Medication,False,,False,1113.02
+1572,1958,889,8,2024-04-02,Diagnostic Test,True,15.0,False,4404.05
+1573,1959,424,27,2023-06-06,Counseling,False,,False,2822.32
+1574,1960,998,49,2023-10-30,Monitoring,True,5.0,False,2532.21
+1575,1961,383,12,2023-09-25,Medication,True,4.0,False,1986.48
+1576,1963,650,19,2024-09-14,Injection,False,,False,118.29
+1577,1964,826,7,2024-01-31,IV Therapy,False,,False,782.32
+1578,1965,422,7,2024-10-12,Physical Therapy,False,,False,4838.56
+1579,1966,103,41,2023-12-14,Physical Therapy,True,2.0,False,4162.07
+1580,1968,466,36,2023-11-02,IV Therapy,True,1.0,False,2732.21
+1581,1969,974,8,2024-09-02,Diagnostic Test,True,3.0,False,754.95
+1582,1970,841,42,2024-03-26,Counseling,True,9.0,False,1068.05
+1583,1971,963,24,2023-05-19,Diagnostic Test,True,8.0,False,1864.75
+1584,1972,901,43,2023-12-02,IV Therapy,True,6.0,False,3345.06
+1585,1973,5,27,2024-11-30,IV Therapy,True,3.0,False,4836.45
+1586,1976,401,13,2024-04-02,Diagnostic Test,True,1.0,False,4943.83
+1587,1977,821,37,2023-04-19,Counseling,True,4.0,False,4579.31
+1588,1978,746,12,2024-08-10,Injection,True,6.0,False,3662.32
+1589,1979,448,15,2023-02-08,Surgery,True,11.0,False,2652.19
+1590,1980,647,37,2024-10-09,IV Therapy,True,2.0,False,854.7
+1591,1981,858,36,2024-08-23,Surgery,True,6.0,True,2005.11
+1592,1982,96,2,2024-08-26,Surgery,True,3.0,False,3566.85
+1593,1983,157,2,2023-06-21,Counseling,True,5.0,False,1336.86
+1594,1984,81,37,2024-06-03,Surgery,False,,True,2112.77
+1595,1985,465,41,2024-07-17,Injection,True,22.0,False,3716.75
+1596,1986,669,15,2023-05-04,Injection,True,4.0,False,1364.24
+1597,1988,676,4,2023-06-11,Counseling,True,3.0,False,3798.06
+1598,1990,611,8,2024-08-25,Counseling,False,,False,2109.55
+1599,1991,185,6,2024-01-21,IV Therapy,False,,False,2533.07
+1600,1992,213,26,2023-04-02,Monitoring,True,31.0,False,2512.62
+1601,1993,499,41,2023-04-20,Counseling,True,10.0,False,2839.1
+1602,1994,912,21,2023-10-10,Diagnostic Test,True,10.0,True,1358.51
+1603,1995,185,20,2023-10-30,Injection,True,4.0,False,4088.73
+1604,1998,163,34,2023-05-24,Diagnostic Test,True,22.0,False,3954.45
+1605,1999,31,35,2023-02-26,Counseling,False,,False,3073.97
+1606,2000,222,24,2023-04-30,Monitoring,True,2.0,False,663.41
+1607,2001,142,15,2024-10-24,Medication,False,,True,501.79
+1608,2002,275,18,2023-07-13,Injection,True,14.0,False,4838.39
+1609,2003,565,42,2023-01-04,Physical Therapy,True,15.0,False,2122.22
+1610,2006,403,7,2024-08-29,Physical Therapy,True,17.0,False,1381.59
+1611,2008,457,28,2023-12-22,Medication,True,18.0,True,4333.63
+1612,2009,638,7,2024-05-27,IV Therapy,True,6.0,True,4675.47
+1613,2013,544,23,2023-09-29,Diagnostic Test,True,9.0,False,3549.78
+1614,2014,331,28,2024-09-03,Surgery,True,8.0,False,4538.11
+1615,2015,221,43,2024-03-31,Medication,True,3.0,False,3104.17
+1616,2016,126,1,2023-03-31,Monitoring,True,6.0,False,1996.81
+1617,2017,219,30,2023-10-13,Medication,True,15.0,False,2032.58
+1618,2018,576,5,2023-07-01,Physical Therapy,True,2.0,False,2344.54
+1619,2019,223,7,2023-04-21,Counseling,True,12.0,False,379.96
+1620,2020,905,43,2024-07-02,IV Therapy,True,12.0,False,2250.28
+1621,2021,775,28,2023-08-25,Diagnostic Test,True,8.0,False,3140.2
+1622,2022,51,32,2023-05-22,Injection,True,13.0,False,3441.92
+1623,2023,128,29,2023-09-22,Physical Therapy,True,3.0,False,2495.57
+1624,2024,243,37,2024-08-25,Surgery,True,3.0,False,1610.45
+1625,2026,862,26,2023-10-23,Monitoring,True,5.0,False,1107.45
+1626,2027,41,22,2023-01-16,IV Therapy,True,9.0,True,4835.42
+1627,2028,850,27,2023-01-06,Injection,True,21.0,False,2803.94
+1628,2029,355,26,2024-03-26,IV Therapy,True,8.0,False,271.17
+1629,2030,49,26,2024-02-24,Injection,True,5.0,False,2423.99
+1630,2033,331,45,2024-10-25,IV Therapy,False,,False,2446.36
+1631,2036,804,3,2024-11-08,Diagnostic Test,True,15.0,False,4749.57
+1632,2037,338,45,2023-09-17,IV Therapy,False,,False,4430.17
+1633,2038,175,9,2024-12-13,IV Therapy,True,3.0,False,2501.01
+1634,2039,883,10,2024-01-17,IV Therapy,True,2.0,False,3849.55
+1635,2040,685,8,2024-09-22,IV Therapy,True,21.0,False,4012.63
+1636,2042,495,15,2023-06-15,Monitoring,True,4.0,False,1997.51
+1637,2044,753,14,2024-05-22,Diagnostic Test,True,17.0,False,3748.45
+1638,2045,62,14,2024-04-15,Counseling,True,16.0,False,2272.43
+1639,2046,395,13,2023-02-05,Injection,True,13.0,False,3612.82
+1640,2047,605,49,2024-06-25,Medication,True,15.0,False,1282.55
+1641,2048,320,46,2023-06-09,Medication,True,14.0,False,1437.18
+1642,2049,109,9,2023-01-24,IV Therapy,True,1.0,False,1212.25
+1643,2050,464,40,2023-06-07,Injection,True,9.0,False,1261.41
+1644,2051,285,28,2024-12-01,Injection,True,8.0,False,4347.81
+1645,2052,592,42,2024-12-07,Monitoring,True,5.0,False,1935.53
+1646,2053,763,8,2023-07-28,Counseling,True,6.0,False,1922.18
+1647,2054,30,31,2023-02-26,Counseling,True,7.0,False,3075.1
+1648,2055,122,36,2024-09-29,IV Therapy,True,6.0,False,3727.63
+1649,2056,407,33,2024-12-07,Diagnostic Test,True,16.0,False,242.96
+1650,2057,280,24,2023-07-10,Counseling,True,6.0,True,4034.36
+1651,2058,951,28,2024-09-30,Injection,True,30.0,True,4411.56
+1652,2059,609,18,2024-05-09,Diagnostic Test,True,5.0,False,1639.71
+1653,2060,112,44,2023-11-12,Physical Therapy,True,6.0,False,2630.97
+1654,2061,225,8,2023-09-20,Monitoring,False,,False,2216.22
+1655,2062,245,5,2024-05-23,Diagnostic Test,True,7.0,False,2389.67
+1656,2063,636,45,2023-05-27,Diagnostic Test,True,4.0,False,4989.24
+1657,2065,211,11,2024-04-01,IV Therapy,False,,False,3753.28
+1658,2066,723,39,2024-02-05,Physical Therapy,True,6.0,False,1063.17
+1659,2067,516,45,2023-09-09,Monitoring,True,5.0,False,1744.8
+1660,2068,929,45,2023-12-03,Medication,True,12.0,False,3813.74
+1661,2069,171,12,2024-07-22,Surgery,True,5.0,True,535.06
+1662,2070,14,43,2024-12-28,Monitoring,True,4.0,False,2466.4
+1663,2072,874,1,2023-07-27,Injection,True,6.0,False,1565.25
+1664,2073,501,16,2024-04-23,Monitoring,True,7.0,False,3205.85
+1665,2075,172,49,2024-06-11,Counseling,True,6.0,False,4328.91
+1666,2076,824,48,2024-04-12,Surgery,True,31.0,False,1153.32
+1667,2077,559,17,2024-10-29,Injection,True,10.0,False,4737.75
+1668,2078,14,23,2023-12-11,Counseling,True,3.0,False,212.34
+1669,2080,277,44,2024-07-13,Injection,True,11.0,False,3865.82
+1670,2081,421,15,2024-09-15,IV Therapy,True,9.0,True,3826.58
+1671,2082,32,16,2023-12-09,IV Therapy,True,10.0,False,2404.82
+1672,2083,369,14,2024-09-26,Monitoring,True,11.0,True,517.46
+1673,2084,387,41,2023-01-22,Surgery,True,17.0,False,3038.6
+1674,2086,898,34,2024-01-23,IV Therapy,True,7.0,False,4327.21
+1675,2087,340,26,2024-09-14,Physical Therapy,True,7.0,False,2362.43
+1676,2088,43,38,2023-02-03,Diagnostic Test,True,4.0,False,602.02
+1677,2089,126,28,2023-11-28,Counseling,True,9.0,False,1317.46
+1678,2090,812,23,2023-02-04,Monitoring,True,4.0,True,4591.67
+1679,2091,702,10,2023-01-20,Medication,True,3.0,False,424.08
+1680,2092,297,40,2024-01-23,IV Therapy,True,20.0,False,1880.49
+1681,2093,296,5,2023-07-31,IV Therapy,False,,False,2530.19
+1682,2095,314,1,2023-10-21,Counseling,False,,False,3435.58
+1683,2096,52,17,2023-03-19,Diagnostic Test,True,7.0,False,1061.76
+1684,2098,89,46,2023-08-04,Diagnostic Test,True,10.0,False,3866.97
+1685,2099,600,6,2024-09-03,IV Therapy,True,5.0,False,1709.96
+1686,2102,178,37,2024-11-08,Medication,True,23.0,False,4400.44
+1687,2103,143,44,2023-12-12,Monitoring,True,6.0,False,383.0
+1688,2104,568,13,2023-01-25,Surgery,True,18.0,False,2815.0
+1689,2105,950,41,2023-02-09,Counseling,True,10.0,False,3950.79
+1690,2106,897,28,2024-08-31,Diagnostic Test,True,8.0,False,4746.29
+1691,2108,363,28,2024-07-23,Injection,True,9.0,False,2562.62
+1692,2109,935,36,2024-04-04,Diagnostic Test,True,7.0,False,4454.91
+1693,2111,383,9,2024-07-20,Injection,True,7.0,False,2979.36
+1694,2114,56,6,2024-01-15,Physical Therapy,True,9.0,False,265.0
+1695,2116,340,4,2024-11-23,Injection,True,1.0,False,4239.23
+1696,2117,758,46,2023-08-09,Physical Therapy,True,5.0,False,3162.47
+1697,2121,118,5,2023-12-06,Injection,True,12.0,False,4183.68
+1698,2122,533,7,2023-03-06,Physical Therapy,True,13.0,False,3030.77
+1699,2123,853,33,2024-05-27,IV Therapy,True,27.0,False,204.52
+1700,2124,308,26,2024-07-19,Physical Therapy,True,14.0,False,1855.26
+1701,2125,862,35,2024-05-09,Injection,False,,False,115.76
+1702,2126,880,43,2024-10-03,Monitoring,True,13.0,False,3006.53
+1703,2127,23,12,2024-10-20,Diagnostic Test,True,9.0,False,4223.78
+1704,2128,175,33,2024-12-02,Monitoring,True,15.0,False,900.43
+1705,2129,492,19,2023-10-24,Injection,True,8.0,False,2836.29
+1706,2130,505,24,2023-07-05,Medication,False,,True,727.31
+1707,2131,820,7,2024-01-27,Physical Therapy,True,8.0,False,3814.51
+1708,2132,291,30,2024-12-08,IV Therapy,True,8.0,False,718.94
+1709,2133,311,3,2024-06-29,Diagnostic Test,False,,False,709.78
+1710,2135,470,18,2023-12-06,Counseling,True,15.0,False,373.99
+1711,2136,877,33,2023-05-25,Diagnostic Test,False,,False,3573.2
+1712,2137,526,5,2024-11-10,Injection,True,8.0,False,4140.32
+1713,2138,737,37,2023-03-03,Counseling,True,10.0,False,2674.63
+1714,2139,144,18,2024-12-05,Diagnostic Test,True,5.0,False,1714.59
+1715,2141,986,31,2024-11-23,Counseling,True,22.0,False,614.39
+1716,2142,950,33,2024-01-07,Physical Therapy,False,,False,4311.86
+1717,2143,715,21,2024-07-03,Physical Therapy,True,6.0,False,1444.99
+1718,2144,633,26,2024-01-16,Injection,True,8.0,False,582.49
+1719,2145,163,15,2024-09-13,Injection,True,13.0,False,2388.49
+1720,2146,696,31,2023-08-22,Surgery,True,17.0,False,1758.39
+1721,2147,828,47,2024-10-08,Medication,True,8.0,False,707.27
+1722,2149,64,40,2024-07-28,Injection,True,12.0,False,1382.83
+1723,2150,75,29,2023-09-10,IV Therapy,True,4.0,False,4016.12
+1724,2151,31,12,2023-07-18,Diagnostic Test,True,9.0,False,1480.45
+1725,2152,137,41,2023-10-19,Injection,True,12.0,False,2601.06
+1726,2153,503,29,2024-10-09,Diagnostic Test,True,18.0,False,3588.04
+1727,2158,748,47,2024-02-11,Injection,True,3.0,True,4670.6
+1728,2162,802,34,2024-02-23,Injection,True,4.0,False,1826.25
+1729,2163,53,39,2024-07-16,Counseling,True,2.0,False,1729.94
+1730,2166,77,35,2023-02-22,Medication,True,3.0,False,3587.85
+1731,2167,513,20,2023-08-01,Monitoring,True,13.0,False,1715.7
+1732,2168,914,8,2023-05-13,Monitoring,True,9.0,False,4675.48
+1733,2169,34,22,2024-01-15,Physical Therapy,True,4.0,False,4408.98
+1734,2170,784,4,2024-01-28,Counseling,True,15.0,False,827.09
+1735,2171,338,49,2023-10-08,Counseling,True,8.0,False,2402.69
+1736,2173,827,3,2023-07-01,Monitoring,True,13.0,True,1496.61
+1737,2174,613,48,2024-05-02,Injection,True,9.0,False,1492.62
+1738,2175,491,9,2023-02-19,IV Therapy,True,9.0,False,1399.24
+1739,2176,509,33,2023-07-14,Surgery,True,9.0,False,749.6
+1740,2177,311,15,2023-03-26,Injection,True,5.0,False,3329.06
+1741,2178,801,13,2024-07-17,Physical Therapy,True,15.0,False,2972.0
+1742,2179,756,2,2024-07-24,Medication,True,2.0,False,3904.96
+1743,2180,387,45,2024-04-14,Diagnostic Test,True,8.0,False,3977.05
+1744,2181,142,8,2024-01-26,Surgery,True,4.0,False,4565.21
+1745,2182,377,23,2024-01-24,Monitoring,False,,False,2465.11
+1746,2183,244,15,2024-01-01,Surgery,True,2.0,False,4103.48
+1747,2186,79,4,2023-06-10,Counseling,False,,False,2532.54
+1748,2187,322,23,2024-07-04,Medication,False,,True,1486.3
+1749,2188,133,39,2023-07-20,Counseling,True,8.0,False,1830.64
+1750,2189,79,5,2024-06-16,Injection,True,8.0,False,1881.3
+1751,2191,310,24,2023-05-14,Physical Therapy,True,4.0,False,2177.42
+1752,2193,516,7,2024-05-06,Counseling,True,24.0,False,3992.23
+1753,2194,637,32,2023-05-06,Monitoring,False,,False,4317.15
+1754,2195,862,34,2023-04-16,Medication,True,15.0,False,3933.36
+1755,2196,126,24,2023-06-09,Medication,True,10.0,False,4037.31
+1756,2197,241,45,2024-07-08,Medication,True,12.0,False,3819.75
+1757,2200,876,40,2024-11-06,Counseling,True,7.0,True,535.09
+1758,2201,394,29,2024-03-30,Monitoring,False,,False,3853.2
+1759,2202,676,28,2024-10-10,Monitoring,True,8.0,False,1193.03
+1760,2203,555,49,2024-09-14,Medication,True,9.0,False,3118.71
+1761,2205,606,14,2024-11-27,Surgery,False,,False,2159.15
+1762,2208,739,44,2024-12-14,Injection,True,9.0,False,219.77
+1763,2209,587,47,2023-05-04,Injection,True,14.0,False,3836.11
+1764,2210,984,25,2023-04-06,Surgery,True,11.0,True,1910.18
+1765,2211,16,18,2023-09-01,Medication,True,12.0,False,1496.67
+1766,2212,256,50,2024-03-13,Counseling,True,6.0,False,3694.48
+1767,2213,40,40,2024-09-02,IV Therapy,True,8.0,False,2978.43
+1768,2215,315,37,2023-01-12,Medication,True,8.0,False,4458.42
+1769,2216,455,30,2023-12-25,Monitoring,True,6.0,False,4723.82
+1770,2217,990,23,2024-06-26,Surgery,False,,False,3113.2
+1771,2220,785,18,2023-06-14,Diagnostic Test,True,2.0,False,2303.99
+1772,2221,646,12,2024-10-30,IV Therapy,True,1.0,False,2218.16
+1773,2222,239,8,2023-04-18,Diagnostic Test,True,3.0,False,4041.49
+1774,2223,882,29,2024-05-29,Counseling,True,4.0,False,3526.86
+1775,2226,46,39,2023-08-13,Physical Therapy,True,5.0,False,2083.31
+1776,2227,455,8,2024-07-11,Diagnostic Test,True,8.0,False,4099.24
+1777,2230,622,24,2023-07-20,Medication,True,15.0,False,3276.4
+1778,2232,165,24,2024-08-29,Physical Therapy,True,2.0,False,3036.43
+1779,2233,27,7,2023-09-30,Counseling,True,6.0,False,3945.99
+1780,2234,800,48,2023-11-23,Surgery,True,11.0,False,2793.36
+1781,2235,963,14,2023-12-19,Diagnostic Test,True,12.0,False,2875.74
+1782,2236,744,10,2024-12-18,Monitoring,True,10.0,False,1599.18
+1783,2237,80,15,2024-09-09,IV Therapy,False,,False,1164.41
+1784,2238,752,27,2024-01-11,Injection,True,7.0,False,4070.83
+1785,2239,541,4,2023-02-25,IV Therapy,True,11.0,False,3302.61
+1786,2240,452,21,2023-10-10,Diagnostic Test,True,3.0,True,847.72
+1787,2241,250,22,2024-10-06,Medication,True,10.0,False,4699.84
+1788,2243,751,27,2024-06-01,Diagnostic Test,True,12.0,False,2986.83
+1789,2244,79,24,2023-07-26,Surgery,True,11.0,False,696.5
+1790,2245,806,27,2023-03-27,Physical Therapy,False,,False,2925.04
+1791,2247,142,39,2023-12-27,Counseling,True,7.0,False,3284.64
+1792,2248,121,6,2024-05-19,Physical Therapy,False,,False,2844.91
+1793,2249,590,32,2024-06-24,Medication,True,7.0,False,1118.16
+1794,2250,898,30,2023-10-23,Diagnostic Test,True,3.0,True,1995.35
+1795,2251,784,36,2023-10-31,Counseling,True,7.0,False,2510.51
+1796,2253,75,9,2023-08-19,Injection,True,9.0,False,1298.58
+1797,2254,926,28,2023-09-03,Injection,False,,False,1986.71
+1798,2255,248,46,2023-11-21,Injection,True,10.0,False,2301.84
+1799,2256,920,22,2024-03-01,Injection,True,8.0,False,2355.84
+1800,2257,740,3,2024-04-02,Medication,True,0.0,True,1827.55
+1801,2258,933,27,2024-10-12,Physical Therapy,True,5.0,False,3222.29
+1802,2259,297,49,2023-06-29,IV Therapy,True,10.0,False,1351.7
+1803,2260,742,50,2024-03-23,Counseling,True,14.0,False,4585.89
+1804,2261,918,1,2023-03-07,Medication,True,5.0,False,626.12
+1805,2262,465,25,2024-11-23,Injection,False,,False,1331.42
+1806,2264,506,22,2023-11-09,Medication,True,18.0,True,839.54
+1807,2266,394,21,2024-09-27,IV Therapy,False,,False,2333.97
+1808,2268,532,18,2023-08-29,Injection,True,7.0,False,1322.85
+1809,2269,356,19,2023-10-15,Surgery,True,7.0,False,2685.64
+1810,2271,266,39,2024-05-22,Medication,True,4.0,False,2103.35
+1811,2272,145,7,2023-11-08,Counseling,True,5.0,False,4407.71
+1812,2274,200,1,2024-12-16,Medication,True,2.0,False,3166.95
+1813,2275,289,37,2024-09-03,Physical Therapy,False,,False,3576.9
+1814,2276,851,30,2024-09-28,Monitoring,True,6.0,False,2112.71
+1815,2277,942,8,2024-06-02,Physical Therapy,False,,False,3390.93
+1816,2280,745,5,2024-09-24,Medication,True,20.0,False,731.4
+1817,2281,465,41,2023-11-07,Surgery,True,8.0,True,298.73
+1818,2282,724,45,2024-12-25,Surgery,False,,False,2506.22
+1819,2283,955,46,2023-10-17,Physical Therapy,True,3.0,False,499.46
+1820,2285,650,41,2024-01-04,Monitoring,True,7.0,False,3306.14
+1821,2286,894,15,2024-07-12,Diagnostic Test,True,9.0,False,3856.45
+1822,2287,497,12,2023-12-03,Medication,True,7.0,False,750.26
+1823,2289,4,28,2023-11-08,Physical Therapy,True,3.0,False,3140.14
+1824,2290,728,12,2024-10-31,Surgery,True,7.0,False,1156.29
+1825,2291,390,41,2023-07-15,Counseling,False,,True,4716.66
+1826,2293,897,19,2023-11-03,Monitoring,True,9.0,False,4494.56
+1827,2294,402,39,2023-02-06,Surgery,True,12.0,False,2197.72
+1828,2296,458,21,2023-10-02,Physical Therapy,True,14.0,False,4893.95
+1829,2297,476,21,2023-04-08,Monitoring,True,10.0,False,4037.52
+1830,2298,722,9,2023-01-07,Monitoring,True,12.0,False,4991.88
+1831,2299,885,32,2024-01-24,Physical Therapy,True,4.0,True,1304.56
+1832,2300,298,18,2024-06-05,Monitoring,True,11.0,False,4019.26
+1833,2301,791,21,2024-07-26,IV Therapy,True,13.0,False,2050.9
+1834,2302,829,29,2024-12-22,Counseling,True,3.0,False,523.59
+1835,2303,275,32,2023-09-23,Injection,True,12.0,False,208.64
+1836,2304,47,20,2024-10-22,Diagnostic Test,True,14.0,False,1725.61
+1837,2305,171,35,2024-05-12,Monitoring,True,11.0,False,4481.81
+1838,2306,992,40,2023-04-19,IV Therapy,True,5.0,False,2418.04
+1839,2307,21,47,2024-03-31,Monitoring,True,12.0,False,652.4
+1840,2309,51,34,2023-08-30,Injection,True,11.0,False,4242.75
+1841,2310,161,35,2023-09-13,IV Therapy,False,,False,304.18
+1842,2312,567,47,2023-09-07,Injection,True,6.0,False,472.48
+1843,2314,811,32,2023-05-24,Physical Therapy,True,28.0,True,2660.5
+1844,2315,236,41,2023-02-24,Monitoring,True,2.0,False,3034.26
+1845,2318,517,47,2023-02-18,Counseling,True,10.0,False,3999.13
+1846,2320,98,48,2024-03-21,Counseling,True,1.0,False,4603.31
+1847,2321,621,20,2024-04-29,Injection,True,9.0,False,1481.19
+1848,2322,24,20,2024-02-22,Injection,True,6.0,False,4367.28
+1849,2323,993,42,2024-02-08,Monitoring,True,13.0,False,4492.28
+1850,2325,292,45,2024-02-16,Counseling,True,7.0,False,630.54
+1851,2326,509,47,2023-04-15,Medication,True,11.0,False,965.52
+1852,2327,732,7,2024-04-05,IV Therapy,True,7.0,False,3942.19
+1853,2328,407,50,2024-03-09,Injection,True,10.0,False,2910.33
+1854,2329,112,42,2024-01-25,Medication,True,15.0,False,4295.35
+1855,2330,1000,6,2024-01-14,Surgery,True,9.0,False,1593.43
+1856,2331,965,32,2023-04-22,Injection,True,5.0,True,3073.28
+1857,2332,632,31,2023-12-30,IV Therapy,True,6.0,False,3644.68
+1858,2333,61,50,2023-10-08,IV Therapy,True,1.0,False,1266.77
+1859,2334,346,10,2023-08-21,Injection,True,12.0,False,1048.19
+1860,2335,417,1,2024-07-29,Medication,True,6.0,True,4116.2
+1861,2336,814,32,2023-08-03,Surgery,False,,False,4955.18
+1862,2337,242,21,2023-04-21,Monitoring,True,8.0,True,3269.12
+1863,2339,436,45,2023-01-04,Monitoring,True,1.0,True,4836.62
+1864,2340,166,34,2023-12-01,Medication,True,7.0,False,1001.29
+1865,2341,891,8,2023-03-01,Physical Therapy,True,15.0,False,3431.81
+1866,2342,642,34,2024-06-17,Counseling,True,9.0,False,3175.17
+1867,2343,429,26,2024-06-27,Monitoring,True,28.0,True,3245.52
+1868,2346,145,19,2024-06-21,Injection,True,6.0,False,631.36
+1869,2347,975,46,2023-02-01,Monitoring,True,9.0,False,1837.57
+1870,2349,873,9,2024-11-22,Counseling,True,8.0,False,3893.73
+1871,2350,11,21,2024-04-16,Surgery,True,13.0,False,3459.59
+1872,2351,6,20,2023-05-13,Surgery,True,8.0,False,3072.22
+1873,2352,551,30,2024-04-07,Counseling,True,5.0,False,460.82
+1874,2353,609,11,2024-10-04,IV Therapy,True,8.0,False,2547.88
+1875,2354,232,23,2024-02-21,Diagnostic Test,True,9.0,False,311.49
+1876,2355,841,28,2023-12-30,Diagnostic Test,True,11.0,False,4363.56
+1877,2357,676,13,2024-06-11,Injection,True,9.0,False,4663.84
+1878,2358,222,18,2023-06-30,Medication,True,18.0,False,4277.21
+1879,2359,817,34,2024-05-16,Injection,False,,True,1378.7
+1880,2360,791,38,2024-02-13,Medication,True,24.0,False,4415.61
+1881,2361,685,31,2023-12-02,Physical Therapy,True,6.0,False,3634.07
+1882,2364,994,4,2023-08-03,Physical Therapy,True,13.0,False,3824.43
+1883,2365,484,21,2023-01-27,IV Therapy,False,,False,4113.5
+1884,2366,403,25,2023-02-17,IV Therapy,True,12.0,False,4339.05
+1885,2367,320,34,2023-10-23,Medication,True,1.0,False,4442.14
+1886,2370,712,17,2023-04-19,IV Therapy,True,16.0,False,2979.41
+1887,2371,668,23,2023-08-26,Diagnostic Test,True,4.0,False,117.09
+1888,2372,790,43,2023-11-19,Monitoring,True,4.0,True,4374.55
+1889,2373,574,13,2024-10-30,Monitoring,False,,False,3367.18
+1890,2374,11,13,2023-12-02,Injection,True,9.0,False,4031.11
+1891,2375,601,20,2023-06-07,Monitoring,True,11.0,False,2505.64
+1892,2376,515,1,2024-03-29,Medication,True,11.0,True,3388.02
+1893,2377,658,31,2023-01-30,IV Therapy,True,8.0,False,4416.61
+1894,2378,281,41,2023-07-10,Injection,True,8.0,False,3314.59
+1895,2380,503,12,2024-09-13,IV Therapy,True,8.0,False,238.04
+1896,2381,827,7,2024-11-04,Counseling,True,8.0,False,4812.6
+1897,2382,731,10,2023-03-10,Surgery,True,10.0,False,4105.43
+1898,2383,135,6,2023-07-19,Injection,True,14.0,False,4517.74
+1899,2384,653,46,2023-07-11,Counseling,True,12.0,False,1276.77
+1900,2385,285,13,2023-02-13,Monitoring,False,,False,3679.97
+1901,2387,174,38,2023-03-11,Physical Therapy,True,13.0,False,338.67
+1902,2388,964,43,2024-02-27,IV Therapy,True,10.0,False,1401.85
+1903,2390,274,6,2023-05-28,IV Therapy,True,12.0,False,1026.77
+1904,2391,204,45,2024-03-16,Physical Therapy,True,9.0,False,2501.32
+1905,2392,863,1,2024-09-29,Monitoring,True,12.0,False,1482.55
+1906,2393,350,30,2024-11-28,Counseling,True,9.0,False,4926.03
+1907,2394,953,30,2023-07-05,Injection,False,,False,1603.79
+1908,2395,89,12,2023-07-07,Injection,True,2.0,False,2935.58
+1909,2396,786,11,2024-09-29,Surgery,True,3.0,False,808.52
+1910,2399,756,9,2023-03-03,Surgery,True,8.0,False,401.75
+1911,2400,183,18,2023-03-26,Diagnostic Test,True,3.0,False,2931.86
+1912,2401,856,13,2024-12-16,Monitoring,True,9.0,False,536.33
+1913,2402,303,17,2023-03-29,Counseling,True,11.0,False,1270.98
+1914,2403,364,38,2024-09-14,Surgery,True,11.0,False,2820.05
+1915,2404,850,41,2024-11-05,Medication,True,8.0,False,2027.24
+1916,2405,855,38,2024-01-30,Monitoring,True,11.0,False,1253.57
+1917,2406,720,28,2023-07-24,Physical Therapy,True,13.0,False,941.16
+1918,2407,213,22,2024-06-03,Diagnostic Test,True,14.0,False,4784.91
+1919,2408,761,18,2023-01-17,Surgery,True,13.0,False,2836.8
+1920,2409,479,17,2023-11-08,Counseling,True,10.0,False,1905.11
+1921,2410,647,12,2023-10-02,Physical Therapy,True,5.0,False,773.48
+1922,2411,382,37,2023-07-15,Monitoring,True,3.0,False,2602.35
+1923,2412,331,45,2024-01-25,Medication,True,8.0,False,2881.52
+1924,2413,9,11,2024-02-18,Monitoring,True,7.0,False,3814.37
+1925,2414,925,7,2023-09-09,Injection,True,13.0,False,2463.54
+1926,2415,479,35,2023-09-24,Monitoring,True,5.0,False,2856.47
+1927,2416,632,30,2024-02-11,Counseling,True,10.0,True,715.14
+1928,2418,616,22,2023-09-06,Diagnostic Test,True,2.0,False,1111.34
+1929,2419,995,15,2023-10-16,Surgery,True,8.0,True,1719.08
+1930,2420,437,50,2023-04-14,Physical Therapy,True,8.0,False,2351.19
+1931,2421,30,11,2024-06-25,Diagnostic Test,True,5.0,False,3692.06
+1932,2423,582,49,2023-10-04,Injection,True,2.0,False,1826.46
+1933,2425,145,23,2024-03-18,Diagnostic Test,True,5.0,False,2925.43
+1934,2426,675,10,2023-11-02,IV Therapy,True,19.0,False,3975.86
+1935,2427,83,12,2023-03-23,Injection,False,,False,2058.71
+1936,2428,742,16,2023-09-24,Counseling,True,5.0,False,2938.13
+1937,2429,384,1,2023-02-28,Diagnostic Test,False,,False,396.17
+1938,2430,564,44,2023-08-03,Medication,True,23.0,False,4304.73
+1939,2432,939,7,2023-11-17,Monitoring,True,6.0,False,1045.46
+1940,2433,137,26,2024-04-17,Physical Therapy,True,3.0,False,4792.85
+1941,2434,748,28,2023-12-22,Surgery,True,5.0,False,4398.73
+1942,2435,501,43,2024-12-28,Surgery,True,5.0,False,862.56
+1943,2436,907,39,2023-07-16,Counseling,True,3.0,False,4858.54
+1944,2438,408,5,2023-12-20,Diagnostic Test,True,7.0,False,4449.92
+1945,2439,46,14,2024-07-03,Surgery,True,4.0,False,2547.47
+1946,2440,670,12,2024-02-11,Diagnostic Test,False,,False,2038.55
+1947,2441,692,31,2023-06-13,IV Therapy,True,8.0,False,4671.8
+1948,2442,408,44,2023-09-04,IV Therapy,True,5.0,False,4177.63
+1949,2443,85,23,2023-02-26,Injection,True,18.0,False,4946.8
+1950,2444,415,1,2024-12-29,Physical Therapy,True,20.0,False,4169.59
+1951,2445,394,44,2023-12-18,Diagnostic Test,True,32.0,False,3152.62
+1952,2446,687,26,2024-03-20,Physical Therapy,True,10.0,False,2891.12
+1953,2447,265,48,2024-11-14,Surgery,True,11.0,False,1305.99
+1954,2448,931,29,2024-02-29,Diagnostic Test,True,9.0,False,4574.04
+1955,2450,435,35,2024-05-19,Injection,False,,False,1370.02
+1956,2453,446,4,2024-07-07,Medication,True,5.0,False,4000.92
+1957,2454,502,30,2024-12-19,Surgery,True,9.0,True,2932.64
+1958,2455,259,28,2023-03-11,Surgery,True,13.0,False,1752.76
+1959,2456,25,35,2024-05-25,Surgery,True,12.0,False,102.23
+1960,2457,18,29,2023-07-07,Diagnostic Test,True,8.0,False,2489.26
+1961,2458,115,23,2023-09-12,IV Therapy,True,9.0,False,4536.69
+1962,2459,255,12,2023-09-29,Diagnostic Test,True,3.0,False,520.88
+1963,2460,149,41,2023-11-05,Injection,True,8.0,False,1039.55
+1964,2461,470,45,2023-11-26,IV Therapy,True,4.0,False,3681.01
+1965,2462,583,30,2024-12-10,Injection,True,12.0,False,3026.68
+1966,2464,104,25,2023-12-02,Injection,False,,False,3513.55
+1967,2465,950,41,2024-11-12,Surgery,False,,False,3101.86
+1968,2466,189,48,2023-07-12,Monitoring,True,12.0,False,2872.52
+1969,2468,311,40,2023-06-07,Physical Therapy,True,16.0,False,1589.69
+1970,2469,51,24,2024-09-19,Surgery,True,5.0,False,4327.66
+1971,2470,448,18,2024-10-15,Surgery,True,1.0,False,884.16
+1972,2471,688,3,2024-02-26,Diagnostic Test,True,9.0,False,1521.95
+1973,2472,280,1,2024-07-07,Surgery,True,11.0,False,2614.82
+1974,2473,673,9,2024-09-17,IV Therapy,True,10.0,False,2947.3
+1975,2474,1000,41,2024-03-22,Diagnostic Test,True,2.0,False,2119.72
+1976,2475,727,21,2023-10-04,Surgery,True,21.0,False,4121.88
+1977,2477,610,22,2024-11-18,Monitoring,True,12.0,False,310.5
+1978,2478,13,22,2024-08-01,Diagnostic Test,True,12.0,False,2235.62
+1979,2480,715,11,2023-12-06,IV Therapy,False,,False,3158.78
+1980,2482,354,6,2023-07-14,Physical Therapy,True,12.0,False,4703.53
+1981,2483,299,49,2023-02-23,Counseling,True,6.0,False,2339.6
+1982,2484,160,40,2023-12-27,Surgery,True,1.0,False,1629.64
+1983,2486,291,36,2024-02-19,Surgery,True,10.0,False,4836.65
+1984,2487,551,9,2024-12-18,Physical Therapy,True,8.0,False,2842.76
+1985,2489,886,11,2023-09-12,Surgery,True,15.0,True,402.02
+1986,2490,564,27,2024-06-14,Physical Therapy,True,10.0,False,1860.59
+1987,2491,614,18,2023-10-28,Physical Therapy,True,0.0,False,1255.53
+1988,2493,549,35,2023-02-05,Diagnostic Test,True,5.0,False,4866.95
+1989,2495,895,12,2023-04-06,Physical Therapy,True,3.0,False,4396.02
+1990,2496,343,49,2024-04-11,IV Therapy,False,,False,2026.02
+1991,2497,101,25,2024-04-22,Counseling,True,5.0,False,874.68
+1992,2498,421,13,2024-08-05,Injection,False,,False,4191.66
+1993,2499,625,40,2024-03-28,Diagnostic Test,True,14.0,False,2730.79
+1994,2501,171,37,2024-08-24,Medication,True,12.0,False,2423.03
+1995,2502,380,2,2024-09-30,Physical Therapy,True,4.0,False,3685.53
+1996,2504,741,16,2024-07-24,Monitoring,True,5.0,False,4558.65
+1997,2505,331,9,2023-12-02,IV Therapy,True,12.0,False,1581.68
+1998,2506,473,30,2023-04-11,Monitoring,False,,False,757.06
+1999,2509,740,5,2023-11-26,Injection,True,13.0,False,1531.35
+2000,2512,796,39,2023-08-27,Medication,True,9.0,False,1171.45
+2001,2514,408,47,2024-01-01,Injection,True,6.0,False,191.48
+2002,2515,950,33,2023-11-23,Monitoring,True,18.0,False,808.74
+2003,2516,128,7,2024-06-30,Physical Therapy,True,11.0,False,995.95
+2004,2517,594,49,2023-05-11,Surgery,True,2.0,False,4073.03
+2005,2518,423,43,2024-04-04,Counseling,False,,False,2478.44
+2006,2519,216,17,2023-06-02,Counseling,True,37.0,False,1663.41
+2007,2520,470,46,2023-11-02,Surgery,True,23.0,False,929.37
+2008,2521,351,19,2024-09-14,Counseling,False,,False,3275.71
+2009,2522,717,17,2024-11-18,Physical Therapy,False,,False,2351.16
+2010,2523,144,10,2024-06-15,Medication,True,12.0,False,4920.61
+2011,2524,380,37,2024-12-27,Diagnostic Test,False,,False,4394.38
+2012,2525,734,11,2024-02-21,Monitoring,True,9.0,False,1231.83
+2013,2526,451,44,2023-08-09,Injection,True,8.0,False,446.8
+2014,2527,132,10,2023-04-17,IV Therapy,True,5.0,False,3006.54
+2015,2529,599,1,2024-02-12,Counseling,True,13.0,False,1631.06
+2016,2530,892,34,2024-10-29,Medication,True,5.0,False,4093.97
+2017,2531,996,23,2023-10-09,Medication,False,,False,1937.29
+2018,2532,322,34,2024-10-11,Diagnostic Test,True,3.0,False,3327.25
+2019,2533,892,34,2023-04-01,IV Therapy,True,10.0,False,1797.87
+2020,2535,212,15,2024-04-03,IV Therapy,True,4.0,False,2131.56
+2021,2536,809,8,2023-12-22,Counseling,True,5.0,False,156.28
+2022,2539,681,3,2024-01-09,Injection,True,13.0,True,3927.6
+2023,2540,520,5,2024-03-14,Diagnostic Test,True,11.0,False,1461.73
+2024,2542,536,16,2024-10-13,Injection,True,4.0,False,1749.57
+2025,2544,468,12,2024-11-19,Counseling,True,21.0,False,3738.23
+2026,2545,285,6,2023-02-07,Injection,True,9.0,False,2950.99
+2027,2546,66,9,2023-03-12,Injection,True,6.0,False,3763.53
+2028,2547,250,38,2024-09-23,Surgery,False,,True,2112.53
+2029,2548,550,4,2024-11-12,Surgery,True,5.0,False,4888.9
+2030,2549,490,8,2023-01-04,IV Therapy,True,4.0,False,3805.92
+2031,2550,556,38,2023-04-12,Medication,True,11.0,False,1742.36
+2032,2551,10,38,2024-05-23,Surgery,True,5.0,False,2533.48
+2033,2552,454,50,2024-12-23,Physical Therapy,False,,False,1377.99
+2034,2553,630,49,2024-09-26,Monitoring,True,8.0,False,3955.55
+2035,2554,417,39,2024-10-21,Medication,True,7.0,False,1073.74
+2036,2555,520,31,2024-01-20,Physical Therapy,False,,False,4145.13
+2037,2556,889,35,2024-09-23,Surgery,True,5.0,False,4445.53
+2038,2557,516,20,2023-03-01,Counseling,False,,False,4317.53
+2039,2558,969,12,2024-04-16,Injection,True,5.0,False,4775.67
+2040,2559,522,31,2024-08-12,Physical Therapy,True,3.0,False,1654.15
+2041,2560,443,44,2023-02-15,Counseling,True,13.0,False,2540.41
+2042,2562,782,15,2024-09-02,Surgery,True,10.0,True,3071.0
+2043,2563,785,34,2024-04-26,Counseling,False,,False,615.26
+2044,2564,625,14,2023-08-31,IV Therapy,True,7.0,False,1279.62
+2045,2565,197,50,2024-10-26,Injection,True,4.0,False,2949.18
+2046,2566,625,43,2024-07-13,Medication,True,12.0,True,4088.79
+2047,2567,670,39,2024-07-29,Medication,True,11.0,False,2145.66
+2048,2568,956,17,2024-06-09,Injection,True,16.0,False,3419.8
+2049,2569,314,22,2024-11-01,Physical Therapy,False,,True,850.02
+2050,2570,316,28,2023-04-09,Diagnostic Test,True,12.0,True,527.5
+2051,2571,963,26,2024-10-11,Diagnostic Test,True,4.0,False,407.14
+2052,2573,722,13,2023-05-26,Monitoring,True,6.0,False,3243.49
+2053,2574,853,24,2024-02-24,Physical Therapy,True,16.0,False,1479.59
+2054,2575,334,36,2024-05-27,Monitoring,True,3.0,False,4284.78
+2055,2576,633,33,2023-12-19,Physical Therapy,True,10.0,False,1472.51
+2056,2577,249,11,2023-05-04,Monitoring,True,12.0,False,3648.76
+2057,2580,287,39,2023-04-10,Physical Therapy,True,12.0,False,2115.66
+2058,2581,655,22,2023-04-07,Medication,True,4.0,False,1541.72
+2059,2582,292,8,2024-08-25,Surgery,True,7.0,True,1532.25
+2060,2583,794,47,2024-10-30,Counseling,True,4.0,False,1736.39
+2061,2584,604,20,2024-09-14,Diagnostic Test,True,5.0,False,3631.68
+2062,2585,252,21,2023-10-11,Physical Therapy,True,8.0,False,726.73
+2063,2586,544,19,2024-05-09,Injection,True,12.0,False,4317.06
+2064,2587,70,45,2023-02-28,Physical Therapy,True,11.0,False,2496.69
+2065,2588,370,50,2024-03-20,Surgery,True,9.0,False,4023.61
+2066,2589,480,15,2023-02-02,Monitoring,True,7.0,False,4540.49
+2067,2590,995,46,2024-05-07,Monitoring,True,9.0,False,3704.19
+2068,2591,24,9,2023-08-01,Surgery,False,,False,2453.88
+2069,2592,826,32,2024-11-29,Physical Therapy,True,9.0,False,3071.71
+2070,2593,525,24,2023-10-01,Counseling,True,7.0,False,3251.79
+2071,2595,504,19,2024-09-10,Medication,True,0.0,False,2435.1
+2072,2596,78,37,2023-10-25,Injection,True,5.0,False,1339.27
+2073,2597,545,11,2023-05-14,IV Therapy,True,8.0,False,4061.59
+2074,2598,480,40,2024-10-03,Monitoring,True,12.0,False,1194.4
+2075,2599,786,44,2023-08-25,Medication,True,6.0,False,4874.96
+2076,2600,911,48,2024-09-25,Diagnostic Test,True,5.0,False,296.25
+2077,2601,664,37,2024-07-15,Surgery,True,1.0,False,2473.85
+2078,2604,331,28,2024-06-18,Injection,True,8.0,False,4545.15
+2079,2605,787,21,2023-05-23,Injection,True,8.0,False,2017.36
+2080,2607,157,13,2023-01-28,Injection,True,3.0,False,4153.47
+2081,2608,104,2,2023-03-14,Counseling,True,11.0,False,2295.49
+2082,2610,951,15,2023-09-19,Injection,True,8.0,False,4721.46
+2083,2611,435,18,2023-11-27,Injection,True,3.0,False,4492.39
+2084,2613,971,25,2023-06-18,Medication,True,6.0,False,4821.32
+2085,2614,214,25,2024-05-06,Injection,True,7.0,False,2838.72
+2086,2615,211,50,2024-09-07,Medication,True,4.0,False,1797.19
+2087,2617,167,49,2024-04-12,Injection,True,15.0,False,3803.23
+2088,2619,93,33,2024-06-10,Diagnostic Test,True,5.0,False,3820.67
+2089,2620,968,30,2023-10-02,IV Therapy,True,2.0,False,3522.86
+2090,2621,410,7,2023-01-29,Physical Therapy,True,3.0,False,4497.69
+2091,2622,445,42,2024-02-10,Surgery,True,9.0,False,253.29
+2092,2624,282,47,2023-08-12,Physical Therapy,True,11.0,False,144.83
+2093,2625,868,16,2023-05-27,Diagnostic Test,True,9.0,False,4852.52
+2094,2626,160,9,2024-07-22,Physical Therapy,False,,False,617.69
+2095,2630,685,12,2023-09-08,Monitoring,True,11.0,False,176.56
+2096,2631,31,32,2023-07-06,Surgery,False,,False,212.63
+2097,2632,931,17,2024-06-07,Diagnostic Test,True,6.0,False,2103.39
+2098,2634,148,27,2023-03-12,IV Therapy,True,1.0,False,1439.76
+2099,2635,740,34,2023-08-03,Physical Therapy,False,,False,1573.03
+2100,2636,919,15,2023-01-12,Monitoring,False,,True,1367.93
+2101,2639,481,17,2024-05-14,Monitoring,True,0.0,True,4045.5
+2102,2640,980,40,2024-01-20,Monitoring,False,,False,167.52
+2103,2641,767,37,2023-09-01,Injection,True,23.0,False,330.33
+2104,2642,825,10,2023-09-01,Diagnostic Test,True,9.0,False,3798.12
+2105,2643,735,26,2024-10-26,Physical Therapy,True,7.0,False,1943.42
+2106,2644,232,17,2024-04-07,Monitoring,True,8.0,False,1356.2
+2107,2645,728,30,2024-08-10,Medication,True,22.0,False,3231.53
+2108,2646,905,18,2024-02-14,Counseling,True,4.0,False,595.39
+2109,2647,384,43,2024-10-13,Physical Therapy,True,7.0,False,4223.26
+2110,2650,35,16,2024-06-06,Monitoring,True,12.0,True,4289.86
+2111,2652,837,37,2024-11-25,Counseling,True,8.0,True,2607.12
+2112,2653,270,35,2023-05-04,Diagnostic Test,True,2.0,False,1312.56
+2113,2655,191,17,2023-04-20,Injection,True,19.0,False,4096.39
+2114,2656,468,43,2024-11-17,Surgery,True,19.0,False,1899.3
+2115,2657,270,5,2023-08-08,Monitoring,True,10.0,True,1304.08
+2116,2658,988,35,2024-02-16,Monitoring,True,24.0,False,3671.3
+2117,2659,850,8,2023-08-20,IV Therapy,True,8.0,False,2398.08
+2118,2660,895,23,2023-05-28,Injection,True,9.0,False,776.55
+2119,2662,840,33,2023-09-27,Physical Therapy,True,1.0,False,457.89
+2120,2663,18,13,2023-02-08,Surgery,True,7.0,False,656.36
+2121,2664,799,10,2024-01-14,Medication,True,8.0,False,236.06
+2122,2665,820,35,2023-08-06,Surgery,True,15.0,False,2069.86
+2123,2666,544,11,2023-10-14,Medication,True,7.0,False,1866.36
+2124,2668,770,46,2024-08-13,Surgery,True,6.0,False,1615.53
+2125,2669,208,18,2024-08-02,IV Therapy,True,4.0,False,2244.92
+2126,2672,726,36,2024-07-26,Counseling,False,,False,1891.13
+2127,2674,144,10,2023-07-11,Diagnostic Test,True,4.0,False,1648.22
+2128,2675,827,16,2023-05-23,Surgery,True,3.0,False,632.47
+2129,2676,401,38,2024-02-05,Diagnostic Test,True,8.0,False,794.18
+2130,2677,987,18,2023-02-12,Surgery,True,9.0,False,4269.99
+2131,2679,146,44,2024-03-29,Counseling,True,9.0,False,3892.5
+2132,2680,121,34,2024-05-11,Physical Therapy,False,,False,723.54
+2133,2681,613,31,2024-11-16,Injection,True,6.0,True,621.69
+2134,2682,128,35,2024-03-14,Diagnostic Test,False,,False,996.56
+2135,2684,973,3,2024-09-06,Counseling,True,8.0,False,1915.15
+2136,2685,478,28,2023-12-28,Injection,True,9.0,False,3498.96
+2137,2686,814,32,2023-01-19,Injection,False,,False,939.83
+2138,2687,91,47,2023-04-19,Injection,True,8.0,True,4048.74
+2139,2688,248,43,2023-07-25,Monitoring,True,8.0,False,2591.55
+2140,2689,432,4,2023-07-29,Monitoring,True,8.0,False,1867.49
+2141,2693,227,38,2024-09-03,Diagnostic Test,True,20.0,False,1854.83
+2142,2694,800,46,2023-06-07,Monitoring,True,4.0,False,2463.88
+2143,2695,385,39,2023-03-08,Diagnostic Test,True,15.0,False,1396.26
+2144,2696,617,7,2023-01-19,Medication,True,1.0,False,1483.33
+2145,2697,590,7,2024-12-05,IV Therapy,True,13.0,True,2884.67
+2146,2699,736,48,2023-01-10,Physical Therapy,False,,False,2777.05
+2147,2700,873,30,2023-12-30,Monitoring,True,5.0,False,1888.53
+2148,2701,409,41,2024-01-12,Monitoring,True,11.0,False,3947.27
+2149,2702,27,14,2023-03-16,Injection,True,4.0,False,4340.18
+2150,2703,337,7,2024-06-03,IV Therapy,True,11.0,True,593.31
+2151,2705,700,23,2023-05-16,Diagnostic Test,True,5.0,True,870.08
+2152,2706,803,4,2023-07-03,Injection,True,14.0,False,3054.96
+2153,2707,270,50,2024-06-10,IV Therapy,True,6.0,True,4185.92
+2154,2708,885,36,2023-09-13,Counseling,True,8.0,False,3197.94
+2155,2710,342,23,2024-06-19,Medication,True,0.0,False,802.29
+2156,2711,990,15,2023-07-07,Injection,False,,False,4474.5
+2157,2712,740,6,2024-12-30,Monitoring,True,4.0,False,709.44
+2158,2713,655,12,2024-12-22,Medication,True,16.0,False,1921.49
+2159,2714,725,32,2023-04-11,Counseling,True,5.0,False,4894.79
+2160,2716,195,38,2024-11-06,Diagnostic Test,True,3.0,False,3209.64
+2161,2717,574,19,2024-01-15,Diagnostic Test,True,10.0,False,4695.37
+2162,2718,634,45,2024-01-04,Injection,True,8.0,False,4630.77
+2163,2719,613,43,2024-05-04,Monitoring,True,23.0,False,1396.52
+2164,2720,349,35,2024-05-14,Diagnostic Test,True,5.0,False,4012.35
+2165,2722,995,6,2024-01-16,Injection,True,9.0,False,1834.79
+2166,2723,42,16,2023-12-05,Surgery,True,11.0,False,3653.17
+2167,2724,27,32,2023-10-03,Monitoring,True,5.0,False,1510.69
+2168,2725,252,15,2023-09-24,Physical Therapy,True,23.0,False,621.7
+2169,2727,450,27,2023-12-09,Physical Therapy,True,7.0,False,1471.31
+2170,2728,191,34,2023-11-06,Counseling,True,3.0,False,1122.48
+2171,2729,924,25,2023-02-20,Physical Therapy,False,,False,601.57
+2172,2730,373,17,2023-12-06,Diagnostic Test,True,1.0,False,3855.58
+2173,2731,960,16,2023-04-09,Medication,True,9.0,False,4622.78
+2174,2732,710,9,2023-12-11,Injection,True,4.0,True,900.52
+2175,2733,552,38,2023-10-05,Surgery,True,16.0,False,4827.64
+2176,2734,549,21,2024-01-05,Physical Therapy,True,10.0,False,4042.82
+2177,2735,357,46,2023-06-24,Physical Therapy,True,2.0,True,3897.23
+2178,2736,230,30,2023-09-20,Injection,True,6.0,False,931.57
+2179,2737,449,32,2023-09-06,Physical Therapy,False,,False,4663.14
+2180,2738,176,2,2023-08-29,Monitoring,True,8.0,False,994.55
+2181,2739,918,23,2024-03-08,Injection,True,7.0,False,1163.41
+2182,2740,699,23,2024-12-20,Monitoring,True,13.0,False,3958.93
+2183,2741,259,47,2023-03-24,Counseling,True,8.0,False,3871.71
+2184,2743,463,20,2023-12-30,Surgery,True,3.0,False,1789.09
+2185,2744,239,37,2024-12-29,Physical Therapy,True,6.0,False,2499.61
+2186,2745,148,50,2023-03-17,Surgery,True,8.0,False,4480.77
+2187,2747,367,38,2024-12-07,IV Therapy,True,8.0,False,2889.33
+2188,2748,543,27,2023-10-30,Injection,True,4.0,False,2533.92
+2189,2749,616,50,2023-11-12,Injection,True,9.0,False,645.85
+2190,2753,142,22,2024-11-23,Physical Therapy,True,4.0,True,2882.19
+2191,2755,267,26,2023-07-11,Monitoring,True,12.0,False,3359.8
+2192,2756,649,6,2024-03-26,Injection,True,13.0,True,3151.21
+2193,2757,21,39,2023-06-18,Monitoring,True,10.0,False,4165.05
+2194,2758,383,7,2024-09-12,Physical Therapy,True,12.0,False,4945.63
+2195,2759,335,25,2024-08-22,Diagnostic Test,False,,False,3736.18
+2196,2761,511,12,2024-08-01,Medication,True,10.0,False,3859.25
+2197,2762,700,10,2024-11-06,Monitoring,True,6.0,False,4988.65
+2198,2764,834,29,2024-04-16,Medication,True,4.0,False,2118.68
+2199,2766,111,23,2023-05-20,Medication,True,9.0,False,2413.14
+2200,2767,922,7,2023-12-26,Monitoring,True,9.0,True,867.45
+2201,2770,347,16,2024-10-08,Diagnostic Test,True,10.0,False,1302.02
+2202,2771,503,13,2023-04-18,Injection,False,,False,3884.89
+2203,2773,860,38,2023-09-26,Counseling,True,6.0,True,1706.48
+2204,2775,545,34,2024-12-26,Monitoring,True,17.0,False,663.44
+2205,2776,290,21,2024-05-13,Medication,True,11.0,False,1063.4
+2206,2777,642,28,2023-03-18,Medication,True,10.0,False,4332.25
+2207,2778,25,32,2023-06-11,Diagnostic Test,False,,False,2377.8
+2208,2779,399,20,2024-11-18,Diagnostic Test,True,3.0,False,1183.07
+2209,2780,716,4,2023-07-17,Monitoring,True,3.0,False,2776.67
+2210,2782,556,12,2024-10-25,Injection,True,12.0,False,3928.71
+2211,2784,988,35,2024-05-09,Injection,True,9.0,False,123.94
+2212,2785,757,33,2023-07-13,Surgery,True,10.0,False,311.16
+2213,2786,698,45,2024-03-18,Monitoring,True,11.0,False,1315.73
+2214,2788,732,14,2023-12-06,Diagnostic Test,True,8.0,False,726.89
+2215,2790,120,19,2024-01-03,IV Therapy,True,3.0,False,611.48
+2216,2792,381,26,2024-10-25,Diagnostic Test,False,,False,758.23
+2217,2793,637,43,2024-07-29,Counseling,True,3.0,False,1424.91
+2218,2794,728,41,2024-02-24,Medication,True,9.0,False,3475.0
+2219,2795,280,27,2024-04-21,Physical Therapy,False,,False,4396.03
+2220,2797,500,17,2024-11-18,Counseling,True,20.0,False,3063.39
+2221,2798,43,45,2023-09-14,Diagnostic Test,True,5.0,False,3942.15
+2222,2799,229,5,2024-01-27,IV Therapy,False,,False,4846.4
+2223,2800,811,32,2023-05-21,IV Therapy,True,4.0,False,3705.3
+2224,2801,967,48,2024-11-23,Injection,False,,False,2287.94
+2225,2802,712,26,2023-08-12,Surgery,True,2.0,True,3263.58
+2226,2803,584,17,2024-09-22,Monitoring,False,,False,4893.85
+2227,2805,206,9,2024-01-03,Surgery,True,6.0,False,3161.59
+2228,2806,112,8,2023-05-27,Monitoring,True,13.0,False,4474.56
+2229,2808,380,29,2024-07-01,Monitoring,True,5.0,True,4838.37
+2230,2810,743,21,2024-10-08,Counseling,True,6.0,False,636.62
+2231,2812,924,42,2023-02-24,Injection,True,11.0,False,3028.42
+2232,2813,299,33,2024-10-07,Diagnostic Test,False,,False,4934.17
+2233,2814,344,43,2023-04-13,Medication,True,2.0,False,113.44
+2234,2815,72,16,2024-04-13,Counseling,True,15.0,False,434.53
+2235,2817,67,27,2024-04-13,Monitoring,True,4.0,False,3953.2
+2236,2819,924,7,2023-02-03,IV Therapy,True,10.0,False,4523.56
+2237,2821,230,49,2023-12-16,Medication,True,3.0,False,3889.93
+2238,2823,661,25,2023-03-28,Counseling,False,,False,4747.89
+2239,2824,933,48,2024-06-18,Counseling,True,3.0,False,3903.94
+2240,2825,354,41,2024-04-11,Injection,True,9.0,False,2470.46
+2241,2826,901,24,2023-03-27,Surgery,True,5.0,False,1320.92
+2242,2830,129,41,2024-04-10,Injection,True,17.0,False,2579.14
+2243,2831,428,30,2023-07-08,Surgery,True,5.0,False,795.12
+2244,2832,475,24,2024-03-16,Injection,True,12.0,False,1965.22
+2245,2833,741,34,2024-06-25,Medication,True,12.0,False,1734.86
+2246,2836,812,27,2023-09-02,Counseling,True,10.0,False,3068.17
+2247,2837,145,31,2023-12-25,Counseling,True,6.0,True,4519.18
+2248,2839,223,22,2024-12-15,Counseling,True,8.0,False,2087.75
+2249,2840,960,34,2023-03-09,Physical Therapy,True,5.0,False,1683.57
+2250,2841,212,25,2023-08-12,Diagnostic Test,True,6.0,False,3430.3
+2251,2842,764,44,2024-09-14,Monitoring,False,,False,4033.24
+2252,2843,589,13,2023-05-21,Medication,True,10.0,False,4026.21
+2253,2844,889,48,2023-03-07,Medication,True,6.0,False,4699.34
+2254,2845,956,49,2024-09-05,Diagnostic Test,True,10.0,False,1312.85
+2255,2846,37,44,2024-07-28,Medication,True,9.0,False,3692.95
+2256,2847,9,4,2023-03-11,Monitoring,True,2.0,False,4469.51
+2257,2848,924,23,2023-11-24,IV Therapy,True,13.0,False,504.0
+2258,2849,315,5,2024-06-06,IV Therapy,True,2.0,False,4561.08
+2259,2850,849,29,2023-05-26,Physical Therapy,True,7.0,False,4542.07
+2260,2852,156,11,2023-01-27,Monitoring,False,,False,4179.0
+2261,2853,420,11,2024-10-09,Diagnostic Test,True,11.0,False,4183.37
+2262,2856,139,25,2023-11-01,Surgery,True,6.0,False,1523.3
+2263,2857,21,38,2024-10-27,Monitoring,True,11.0,False,1442.86
+2264,2858,599,37,2024-05-22,Injection,True,2.0,False,3176.06
+2265,2859,970,43,2024-07-14,Monitoring,True,14.0,False,1115.48
+2266,2860,908,24,2024-06-06,Physical Therapy,True,9.0,True,889.06
+2267,2862,810,43,2024-04-09,Counseling,True,12.0,False,2967.63
+2268,2863,729,6,2023-03-11,Physical Therapy,True,3.0,False,2859.62
+2269,2864,913,38,2023-02-05,Monitoring,True,4.0,False,702.33
+2270,2865,259,13,2023-01-03,Physical Therapy,False,,False,132.93
+2271,2866,25,32,2024-07-11,Diagnostic Test,True,12.0,False,1820.42
+2272,2867,245,45,2023-08-03,Monitoring,True,3.0,True,4167.23
+2273,2868,346,3,2024-10-09,Surgery,True,11.0,False,2376.83
+2274,2869,83,22,2023-07-15,IV Therapy,True,0.0,True,1646.69
+2275,2870,949,40,2023-05-28,Counseling,True,3.0,False,4470.52
+2276,2872,712,44,2023-07-15,Diagnostic Test,True,17.0,False,3299.25
+2277,2875,198,32,2023-11-01,Monitoring,True,6.0,False,2057.54
+2278,2876,941,43,2023-07-27,Monitoring,True,7.0,False,1985.85
+2279,2878,826,49,2023-07-14,Monitoring,False,,False,329.66
+2280,2879,67,10,2023-06-13,Medication,True,2.0,False,3713.22
+2281,2880,885,5,2024-10-01,Physical Therapy,True,10.0,False,1623.17
+2282,2881,350,40,2023-05-05,Physical Therapy,False,,True,1882.41
+2283,2882,893,30,2024-08-04,Monitoring,True,11.0,False,3007.09
+2284,2883,109,40,2024-08-27,Physical Therapy,True,4.0,False,1565.52
+2285,2885,975,6,2024-09-19,Physical Therapy,True,7.0,True,477.32
+2286,2886,52,46,2024-09-09,Injection,True,4.0,False,2129.36
+2287,2888,620,46,2024-04-01,Monitoring,True,19.0,False,1237.58
+2288,2889,607,4,2023-03-14,Diagnostic Test,True,5.0,True,1961.53
+2289,2890,181,13,2023-07-16,Diagnostic Test,True,4.0,False,4804.45
+2290,2891,194,45,2023-04-25,Medication,True,8.0,False,4020.49
+2291,2892,869,21,2023-05-02,Counseling,True,1.0,True,535.91
+2292,2893,651,38,2024-06-19,Counseling,True,13.0,False,197.11
+2293,2894,293,14,2024-08-13,Surgery,True,4.0,False,2590.72
+2294,2895,544,1,2024-12-18,IV Therapy,True,7.0,False,2558.66
+2295,2896,773,11,2024-07-03,Monitoring,True,2.0,False,753.81
+2296,2897,925,47,2023-01-06,Physical Therapy,True,7.0,False,611.28
+2297,2898,783,46,2024-05-05,Counseling,True,16.0,False,2341.55
+2298,2899,327,38,2023-02-13,Monitoring,True,1.0,False,2664.08
+2299,2901,860,21,2024-05-03,Monitoring,True,9.0,False,4410.5
+2300,2902,380,32,2023-04-27,Monitoring,True,5.0,False,536.06
+2301,2903,763,13,2023-05-09,Injection,True,15.0,False,4780.68
+2302,2904,362,27,2024-12-15,IV Therapy,False,,False,1312.47
+2303,2905,816,26,2024-11-21,Injection,False,,False,3748.29
+2304,2906,146,48,2023-12-09,Diagnostic Test,True,3.0,True,3301.3
+2305,2907,895,9,2023-11-06,Injection,False,,False,1996.67
+2306,2908,648,10,2024-07-11,Surgery,True,9.0,False,3774.86
+2307,2910,189,14,2023-07-05,IV Therapy,False,,False,4317.49
+2308,2911,278,22,2023-09-05,Diagnostic Test,False,,False,2162.44
+2309,2912,311,36,2023-05-03,Counseling,False,,False,4438.09
+2310,2913,742,32,2023-12-25,Diagnostic Test,False,,False,2673.53
+2311,2914,682,4,2024-01-31,Surgery,True,8.0,False,2990.29
+2312,2915,332,46,2023-02-06,Monitoring,True,14.0,False,4208.44
+2313,2917,980,20,2024-05-02,Medication,False,,True,4400.86
+2314,2918,701,40,2024-01-30,Monitoring,True,12.0,False,3072.92
+2315,2919,543,19,2024-12-01,Injection,True,6.0,False,3731.91
+2316,2920,885,9,2024-11-16,Medication,False,,False,4780.03
+2317,2921,458,24,2024-12-15,Surgery,True,7.0,False,708.58
+2318,2923,924,31,2024-12-16,Injection,False,,False,2903.44
+2319,2924,813,22,2024-02-28,Injection,True,11.0,False,1975.18
+2320,2925,801,41,2023-09-06,Diagnostic Test,True,3.0,False,996.07
+2321,2927,482,2,2024-01-10,IV Therapy,True,7.0,False,2099.37
+2322,2928,152,40,2023-03-24,Counseling,True,5.0,False,4928.51
+2323,2929,618,47,2023-02-13,Physical Therapy,True,3.0,False,3685.79
+2324,2930,198,50,2024-04-12,Injection,True,8.0,False,2738.45
+2325,2931,797,4,2024-12-12,Medication,False,,False,3251.7
+2326,2934,620,35,2024-02-24,Diagnostic Test,True,11.0,True,1440.91
+2327,2935,946,39,2024-08-06,Physical Therapy,True,5.0,False,2693.18
+2328,2936,754,13,2023-10-17,Injection,True,10.0,True,1472.1
+2329,2937,810,25,2023-06-19,Counseling,True,10.0,False,1309.08
+2330,2938,210,10,2023-01-31,Medication,True,11.0,False,3234.29
+2331,2939,781,27,2023-01-12,Monitoring,False,,True,1398.49
+2332,2940,152,29,2023-02-03,Counseling,True,11.0,True,4545.76
+2333,2941,455,49,2024-04-01,Monitoring,True,15.0,True,2830.58
+2334,2942,203,46,2023-02-03,Injection,True,9.0,False,1283.48
+2335,2944,335,36,2023-02-16,Monitoring,False,,False,3251.04
+2336,2945,738,25,2024-05-31,Injection,True,12.0,False,2260.1
+2337,2946,332,26,2023-11-25,Physical Therapy,True,1.0,False,2431.49
+2338,2947,36,42,2023-06-14,Injection,True,16.0,False,4641.09
+2339,2948,41,33,2024-05-07,Surgery,True,2.0,False,2009.21
+2340,2951,369,23,2024-02-04,Injection,True,20.0,False,1310.61
+2341,2952,72,32,2024-07-21,Physical Therapy,True,4.0,False,978.24
+2342,2953,658,26,2024-10-30,Physical Therapy,True,8.0,False,1794.15
+2343,2954,834,14,2023-11-26,Surgery,False,,False,1347.95
+2344,2955,890,17,2024-05-16,Counseling,False,,False,2239.65
+2345,2956,572,2,2024-01-05,Injection,True,4.0,False,4469.03
+2346,2957,44,3,2024-12-24,Monitoring,True,14.0,False,3553.79
+2347,2958,978,9,2023-12-13,Surgery,True,7.0,False,3054.8
+2348,2959,650,43,2024-11-18,Medication,True,7.0,False,4602.9
+2349,2960,505,2,2023-09-14,Surgery,True,10.0,False,2263.86
+2350,2961,70,3,2023-08-09,Injection,True,10.0,False,3372.99
+2351,2962,597,32,2023-11-09,Diagnostic Test,True,5.0,False,512.95
+2352,2963,903,24,2023-10-15,IV Therapy,True,8.0,False,1016.17
+2353,2964,156,35,2024-03-04,IV Therapy,True,8.0,False,3636.06
+2354,2965,289,18,2023-11-17,Surgery,True,2.0,True,3613.99
+2355,2966,855,13,2023-04-04,Counseling,True,7.0,False,4395.11
+2356,2967,335,17,2024-01-08,Diagnostic Test,True,17.0,False,4136.19
+2357,2968,30,29,2023-05-09,IV Therapy,True,11.0,False,1339.12
+2358,2969,789,26,2024-03-05,Medication,True,4.0,False,2370.6
+2359,2970,824,7,2024-05-26,Monitoring,True,10.0,False,2551.11
+2360,2971,584,48,2023-08-29,Monitoring,True,12.0,False,4251.17
+2361,2973,664,41,2024-05-23,Monitoring,True,19.0,False,1666.08
+2362,2974,25,20,2023-01-22,Medication,True,9.0,False,1169.67
+2363,2976,469,26,2023-08-13,Injection,True,13.0,False,169.9
+2364,2977,492,36,2023-08-01,Medication,True,14.0,False,1137.36
+2365,2978,255,5,2024-09-16,Injection,False,,False,4316.29
+2366,2980,311,29,2024-05-10,Monitoring,True,5.0,False,4435.07
+2367,2981,100,4,2023-06-18,Injection,True,4.0,False,690.92
+2368,2983,670,2,2023-05-23,Diagnostic Test,True,3.0,False,3305.69
+2369,2984,310,10,2024-07-06,Diagnostic Test,True,10.0,False,3224.84
+2370,2986,955,31,2024-09-28,Diagnostic Test,True,3.0,False,1833.16
+2371,2988,280,18,2023-10-02,IV Therapy,True,4.0,False,2688.97
+2372,2989,749,45,2024-05-18,Surgery,False,,False,3767.97
+2373,2990,387,2,2024-09-04,Injection,True,11.0,False,1631.78
+2374,2993,737,31,2023-11-17,Surgery,True,6.0,False,2621.9
+2375,2994,279,13,2024-10-26,Monitoring,True,12.0,False,3405.63
+2376,2996,720,32,2024-02-15,Injection,True,13.0,False,2101.1
+2377,2997,49,19,2023-08-10,Medication,True,4.0,True,4650.19
+2378,2998,841,31,2024-12-29,Counseling,False,,False,2293.75
+2379,2999,381,47,2024-09-30,Physical Therapy,True,7.0,False,2036.29
+2380,3000,655,23,2024-08-22,Diagnostic Test,True,13.0,False,532.55
+2381,3001,479,23,2023-02-20,Physical Therapy,True,8.0,False,726.62
+2382,3002,770,32,2023-09-17,Diagnostic Test,True,20.0,False,2451.79
+2383,3003,443,6,2023-08-19,Injection,True,12.0,False,1070.0
+2384,3004,368,42,2024-08-04,Counseling,True,5.0,False,2124.74
+2385,3005,169,3,2023-11-16,Diagnostic Test,True,14.0,False,2205.25
+2386,3006,350,35,2024-07-24,Physical Therapy,True,13.0,False,2412.13
+2387,3007,818,37,2023-06-05,Counseling,True,7.0,False,860.75
+2388,3009,558,3,2023-04-05,Physical Therapy,True,14.0,False,3137.67
+2389,3010,957,36,2023-12-28,Physical Therapy,True,13.0,False,4896.81
+2390,3011,701,46,2023-08-31,Physical Therapy,True,10.0,False,3226.01
+2391,3012,750,24,2024-01-20,Diagnostic Test,True,10.0,False,4499.07
+2392,3013,840,26,2023-06-08,Medication,True,10.0,False,2219.34
+2393,3016,915,33,2023-02-22,Injection,True,12.0,False,366.73
+2394,3018,311,14,2024-02-04,Counseling,True,9.0,False,3315.73
+2395,3019,196,2,2023-10-12,IV Therapy,True,4.0,False,3156.14
+2396,3020,191,50,2023-03-26,Monitoring,True,7.0,False,1622.45
+2397,3021,974,8,2024-09-03,IV Therapy,True,4.0,False,1612.18
+2398,3022,11,45,2024-07-20,IV Therapy,True,11.0,False,4115.95
+2399,3023,214,20,2024-10-16,Diagnostic Test,True,9.0,False,2101.53
+2400,3024,651,40,2024-01-24,Injection,True,14.0,False,180.36
+2401,3025,33,32,2023-11-04,Physical Therapy,True,3.0,False,3202.74
+2402,3026,485,25,2024-03-17,Monitoring,True,15.0,False,1947.32
+2403,3028,28,25,2023-10-28,Physical Therapy,True,1.0,False,4574.21
+2404,3029,89,31,2023-10-06,Monitoring,True,4.0,False,878.31
+2405,3030,742,46,2024-06-30,Diagnostic Test,True,3.0,False,4421.65
+2406,3031,768,22,2024-09-26,Physical Therapy,False,,False,368.78
+2407,3032,318,36,2024-03-15,Monitoring,True,9.0,False,3926.69
+2408,3033,421,7,2023-10-08,Diagnostic Test,True,5.0,False,4388.67
+2409,3034,692,50,2024-12-10,IV Therapy,False,,False,325.27
+2410,3035,515,12,2024-03-26,Diagnostic Test,True,8.0,False,3743.87
+2411,3036,821,35,2023-11-14,Medication,True,3.0,False,4363.44
+2412,3037,121,45,2023-09-12,IV Therapy,True,9.0,False,3756.43
+2413,3038,301,11,2024-09-04,Monitoring,True,4.0,False,3118.76
+2414,3039,113,44,2023-11-16,Diagnostic Test,True,9.0,False,4926.4
+2415,3040,498,16,2023-01-10,Counseling,False,,False,4001.94
+2416,3041,928,12,2023-02-02,Injection,True,8.0,True,4789.67
+2417,3043,235,46,2024-12-22,Injection,True,3.0,False,524.72
+2418,3044,119,7,2024-05-12,Diagnostic Test,True,2.0,True,2851.09
+2419,3045,970,39,2024-12-16,Counseling,True,8.0,False,2767.87
+2420,3046,814,45,2024-08-20,Surgery,True,9.0,False,3731.89
+2421,3047,711,24,2024-12-14,IV Therapy,True,10.0,False,4042.05
+2422,3048,35,18,2024-12-22,Counseling,True,2.0,False,2519.79
+2423,3049,67,6,2023-06-27,Counseling,False,,False,3088.61
+2424,3051,166,6,2023-06-20,Surgery,True,16.0,False,4395.62
+2425,3052,676,35,2023-12-14,Medication,True,7.0,True,1153.8
+2426,3053,995,43,2024-07-31,Injection,True,8.0,False,128.93
+2427,3054,41,15,2023-09-02,Surgery,True,1.0,False,1159.62
+2428,3055,719,26,2023-04-30,Counseling,False,,False,2035.39
+2429,3056,13,8,2023-05-22,Counseling,True,2.0,False,1526.34
+2430,3059,490,31,2023-11-03,Physical Therapy,True,10.0,True,2476.67
+2431,3060,649,41,2024-07-26,Surgery,True,9.0,False,4584.18
+2432,3061,131,33,2023-07-31,Medication,True,6.0,False,996.37
+2433,3062,75,37,2024-02-05,Medication,True,12.0,False,4748.04
+2434,3063,860,41,2023-07-19,Monitoring,True,6.0,False,1668.98
+2435,3064,417,4,2024-05-10,Medication,False,,True,127.95
+2436,3065,800,26,2023-04-19,Surgery,True,7.0,False,1943.47
+2437,3066,383,26,2023-03-10,Counseling,True,14.0,False,953.4
+2438,3067,131,31,2023-01-07,Diagnostic Test,True,2.0,False,1360.18
+2439,3068,662,49,2024-03-14,Monitoring,True,7.0,False,4574.41
+2440,3069,295,32,2023-05-05,Monitoring,True,13.0,False,3132.15
+2441,3070,428,5,2023-05-23,Medication,True,19.0,False,3480.76
+2442,3071,150,50,2024-11-20,Physical Therapy,True,5.0,False,2711.89
+2443,3072,288,30,2023-04-10,Medication,True,11.0,False,360.82
+2444,3073,549,39,2023-09-11,Medication,True,14.0,False,2772.05
+2445,3074,482,33,2023-03-13,Diagnostic Test,True,11.0,False,2882.72
+2446,3075,574,44,2024-07-22,Counseling,True,14.0,False,1964.15
+2447,3076,141,31,2023-07-26,Medication,True,2.0,False,3041.49
+2448,3077,351,35,2023-09-20,Physical Therapy,True,9.0,False,472.79
+2449,3080,580,13,2024-12-13,Injection,True,6.0,False,2309.25
+2450,3081,344,34,2024-04-01,Physical Therapy,True,10.0,False,310.36
+2451,3082,435,43,2024-05-07,Counseling,True,12.0,False,2239.6
+2452,3083,143,50,2023-10-14,Diagnostic Test,True,6.0,False,4777.38
+2453,3084,371,46,2024-10-13,Physical Therapy,True,5.0,False,2521.13
+2454,3085,474,38,2024-07-13,Surgery,True,4.0,False,2577.13
+2455,3086,898,19,2023-06-03,IV Therapy,True,5.0,False,2394.58
+2456,3087,649,22,2023-12-18,IV Therapy,True,10.0,False,4770.12
+2457,3088,384,16,2024-05-13,Injection,True,3.0,True,1025.13
+2458,3089,582,30,2023-04-12,Diagnostic Test,True,11.0,False,2218.32
+2459,3090,74,17,2023-06-28,Medication,True,17.0,False,299.9
+2460,3091,403,1,2024-01-12,Surgery,True,9.0,False,4053.91
+2461,3092,466,36,2023-11-04,Counseling,False,,False,213.46
+2462,3093,431,13,2023-11-17,Medication,False,,False,1067.19
+2463,3094,502,39,2023-02-05,Diagnostic Test,True,13.0,False,397.18
+2464,3095,123,9,2023-08-01,Monitoring,True,7.0,False,1666.67
+2465,3097,549,18,2023-08-10,Injection,True,12.0,False,1526.95
+2466,3098,704,28,2023-04-22,Monitoring,False,,True,3930.18
+2467,3099,11,8,2024-12-27,IV Therapy,True,2.0,False,2511.47
+2468,3100,292,28,2023-11-30,Counseling,True,5.0,False,3287.02
+2469,3101,585,49,2023-08-27,Diagnostic Test,True,13.0,False,1764.74
+2470,3102,243,10,2023-06-16,Injection,True,20.0,False,4489.41
+2471,3106,866,27,2024-10-19,Physical Therapy,True,11.0,False,2327.36
+2472,3108,245,43,2023-02-05,Monitoring,True,4.0,False,3652.91
+2473,3109,870,25,2024-02-28,Medication,True,17.0,False,3479.06
+2474,3110,84,27,2023-03-02,Physical Therapy,False,,True,628.91
+2475,3112,784,18,2024-09-05,Surgery,True,6.0,False,1352.53
+2476,3113,809,34,2024-01-14,Counseling,True,9.0,False,2717.4
+2477,3115,148,46,2023-05-19,Medication,True,11.0,False,975.97
+2478,3116,173,26,2024-04-03,Injection,True,11.0,True,3404.6
+2479,3117,281,16,2024-03-10,Diagnostic Test,True,18.0,False,2425.63
+2480,3119,250,42,2023-04-05,Surgery,True,11.0,False,3374.64
+2481,3120,23,25,2023-01-13,Injection,True,4.0,False,4303.26
+2482,3121,503,28,2024-04-26,IV Therapy,True,14.0,False,3190.7
+2483,3122,262,23,2024-08-28,Diagnostic Test,True,12.0,False,2294.37
+2484,3123,267,31,2023-06-05,Medication,True,2.0,False,1559.04
+2485,3124,661,34,2023-10-08,Counseling,True,6.0,False,3322.46
+2486,3125,391,24,2024-05-10,Medication,True,5.0,False,589.01
+2487,3126,938,11,2024-08-11,Diagnostic Test,True,4.0,False,1742.81
+2488,3127,257,6,2023-04-26,IV Therapy,True,8.0,False,2138.86
+2489,3129,191,15,2024-11-24,Injection,True,9.0,False,2866.02
+2490,3130,238,6,2024-06-05,Surgery,True,5.0,False,2884.4
+2491,3131,804,48,2023-05-28,Monitoring,True,14.0,False,1722.42
+2492,3132,434,11,2024-04-15,Monitoring,False,,False,2386.84
+2493,3133,79,5,2023-04-29,Physical Therapy,True,4.0,False,3360.86
+2494,3134,184,35,2023-05-10,Diagnostic Test,True,5.0,False,1815.03
+2495,3135,378,47,2024-04-16,Monitoring,True,6.0,False,894.6
+2496,3136,252,1,2024-05-10,Physical Therapy,True,11.0,False,1029.02
+2497,3137,526,2,2023-10-14,Injection,True,14.0,False,3257.23
+2498,3138,172,4,2023-01-26,Diagnostic Test,True,4.0,False,2822.58
+2499,3139,624,24,2023-03-09,Injection,True,10.0,False,2544.37
+2500,3140,466,12,2024-07-10,Physical Therapy,False,,False,4394.4
+2501,3141,656,39,2024-06-07,Injection,True,11.0,False,4469.57
+2502,3142,140,1,2024-06-02,Physical Therapy,True,14.0,False,1349.19
+2503,3143,694,49,2024-12-27,Counseling,False,,False,2064.33
+2504,3144,911,34,2023-08-26,Diagnostic Test,True,6.0,False,1502.29
+2505,3145,363,39,2024-03-16,Physical Therapy,True,7.0,False,1317.46
+2506,3148,377,20,2023-04-14,Injection,True,6.0,False,2025.2
+2507,3149,307,24,2024-03-08,Physical Therapy,True,6.0,False,3053.77
+2508,3150,17,14,2023-07-22,IV Therapy,True,5.0,False,2085.78
+2509,3151,461,38,2023-01-20,Physical Therapy,True,8.0,False,1734.1
+2510,3152,813,20,2023-12-24,Counseling,False,,False,4298.75
+2511,3153,233,29,2024-09-17,IV Therapy,False,,False,376.95
+2512,3155,983,4,2024-06-09,IV Therapy,True,1.0,False,1423.83
+2513,3156,945,7,2024-05-17,Diagnostic Test,True,4.0,False,752.64
+2514,3159,957,31,2024-09-21,Counseling,True,5.0,False,3476.27
+2515,3160,945,33,2023-09-13,IV Therapy,True,8.0,False,939.5
+2516,3161,729,36,2023-06-03,IV Therapy,False,,False,1164.03
+2517,3162,646,34,2024-04-13,Medication,True,12.0,False,1405.09
+2518,3163,818,40,2023-02-12,Surgery,True,16.0,False,4431.74
+2519,3165,449,49,2024-02-28,Counseling,False,,False,1523.4
+2520,3166,799,36,2023-12-30,Surgery,True,6.0,False,1763.72
+2521,3168,732,29,2024-12-26,Diagnostic Test,False,,False,2881.38
+2522,3170,283,26,2024-05-27,Diagnostic Test,True,14.0,False,4083.46
+2523,3171,977,9,2024-05-24,Diagnostic Test,True,7.0,False,3164.75
+2524,3172,819,10,2023-08-17,Counseling,True,20.0,False,4506.23
+2525,3173,939,14,2024-08-06,Surgery,True,7.0,False,4558.27
+2526,3174,39,17,2024-01-23,Monitoring,True,14.0,False,950.82
+2527,3178,562,48,2024-04-29,IV Therapy,True,5.0,False,2974.52
+2528,3179,160,43,2023-01-19,Monitoring,False,,False,2260.54
+2529,3181,23,28,2023-12-07,Counseling,True,5.0,False,3146.68
+2530,3184,152,36,2023-08-30,Monitoring,True,4.0,False,3261.22
+2531,3186,518,24,2023-11-07,Injection,True,4.0,False,110.29
+2532,3187,340,20,2023-12-01,Surgery,True,14.0,False,4909.7
+2533,3188,972,43,2023-11-01,Counseling,True,11.0,False,2452.52
+2534,3189,59,28,2023-10-21,Counseling,True,3.0,True,4793.52
+2535,3190,485,2,2024-04-16,Physical Therapy,True,5.0,False,3726.74
+2536,3192,406,38,2024-06-18,Medication,False,,False,549.77
+2537,3193,294,16,2024-03-12,Diagnostic Test,True,3.0,False,1269.2
+2538,3194,613,21,2023-06-22,IV Therapy,True,16.0,False,1611.84
+2539,3195,85,48,2023-12-02,Surgery,True,7.0,False,3196.33
+2540,3197,53,1,2024-06-15,IV Therapy,True,10.0,False,2992.66
+2541,3198,864,24,2024-09-28,Medication,True,11.0,False,4338.1
+2542,3199,586,6,2023-01-04,Counseling,True,4.0,False,4574.36
+2543,3200,40,38,2024-06-12,Physical Therapy,True,4.0,False,3999.43
+2544,3201,842,13,2024-03-14,Monitoring,True,4.0,False,3530.26
+2545,3202,503,7,2024-05-07,Injection,True,9.0,True,479.88
+2546,3205,717,33,2024-02-07,Monitoring,True,2.0,True,2948.41
+2547,3206,291,3,2023-11-14,Physical Therapy,True,16.0,False,780.09
+2548,3208,314,19,2023-05-04,Surgery,False,,False,108.07
+2549,3209,953,16,2024-11-13,Medication,True,3.0,False,4915.94
+2550,3210,216,16,2024-06-13,IV Therapy,True,3.0,False,4814.98
+2551,3211,82,4,2024-07-31,Counseling,True,13.0,False,652.82
+2552,3212,460,9,2023-10-04,IV Therapy,True,16.0,False,1394.94
+2553,3213,341,45,2024-12-04,Diagnostic Test,True,19.0,False,279.76
+2554,3214,446,27,2024-07-20,IV Therapy,True,13.0,False,3127.64
+2555,3215,688,36,2023-01-13,Monitoring,True,1.0,False,1380.22
+2556,3216,215,31,2024-02-16,Medication,True,11.0,False,1501.0
+2557,3217,197,23,2023-09-11,Diagnostic Test,True,4.0,False,2022.06
+2558,3218,823,17,2023-09-18,Counseling,True,10.0,False,930.94
+2559,3219,990,26,2024-03-25,IV Therapy,True,4.0,True,4900.8
+2560,3220,836,21,2023-05-21,Physical Therapy,True,7.0,False,4640.37
+2561,3221,323,49,2023-09-17,Diagnostic Test,True,14.0,False,1685.98
+2562,3223,897,22,2024-05-06,IV Therapy,True,5.0,False,3792.26
+2563,3225,428,3,2023-05-09,Physical Therapy,True,9.0,False,240.7
+2564,3226,352,40,2024-03-19,Monitoring,True,8.0,False,3334.38
+2565,3227,791,33,2024-01-06,Counseling,True,6.0,False,2229.29
+2566,3228,675,48,2024-09-07,Surgery,True,13.0,True,2974.49
+2567,3230,202,28,2023-10-20,Surgery,True,7.0,False,3882.22
+2568,3231,466,47,2023-10-23,Counseling,True,8.0,False,4878.68
+2569,3232,774,30,2024-03-15,IV Therapy,True,8.0,False,4385.41
+2570,3237,594,17,2024-09-18,IV Therapy,True,10.0,False,4822.77
+2571,3239,3,28,2024-08-27,Medication,True,3.0,False,2153.8
+2572,3242,656,20,2023-12-14,Monitoring,True,11.0,False,2024.7
+2573,3243,595,14,2024-07-24,Injection,False,,False,4006.27
+2574,3245,337,12,2023-05-04,Surgery,True,2.0,False,734.7
+2575,3246,440,6,2024-01-14,Physical Therapy,True,2.0,False,4208.46
+2576,3247,22,7,2023-07-10,Surgery,True,12.0,False,4394.6
+2577,3248,174,43,2024-05-05,Diagnostic Test,True,12.0,False,1537.63
+2578,3249,928,28,2023-08-25,Counseling,True,4.0,False,1930.16
+2579,3250,784,19,2024-07-11,Diagnostic Test,True,24.0,False,2406.08
+2580,3251,655,5,2024-10-05,Injection,True,12.0,True,2291.58
+2581,3254,463,22,2024-12-16,Injection,False,,False,1681.44
+2582,3255,126,31,2024-02-24,Monitoring,False,,False,1334.84
+2583,3256,365,6,2024-09-28,Injection,True,4.0,False,3774.57
+2584,3257,559,17,2024-07-11,Physical Therapy,True,3.0,False,1721.69
+2585,3258,813,50,2024-04-15,Diagnostic Test,True,6.0,False,3986.24
+2586,3259,351,11,2024-07-06,Medication,True,21.0,True,2509.69
+2587,3260,491,49,2023-05-09,Physical Therapy,True,11.0,False,4274.4
+2588,3261,399,49,2024-01-03,Physical Therapy,True,5.0,False,2856.78
+2589,3262,413,14,2023-02-12,IV Therapy,True,5.0,False,894.33
+2590,3263,793,38,2024-07-19,IV Therapy,True,3.0,False,3425.35
+2591,3265,469,25,2023-07-30,Medication,True,7.0,False,4117.67
+2592,3266,43,3,2023-12-30,Injection,True,6.0,False,2244.52
+2593,3269,864,7,2024-08-29,Diagnostic Test,True,4.0,False,1778.19
+2594,3270,608,9,2024-06-05,Physical Therapy,True,6.0,False,2132.77
+2595,3271,744,49,2024-06-12,Monitoring,True,4.0,False,1184.74
+2596,3272,806,41,2023-07-07,Injection,True,6.0,True,4966.63
+2597,3273,436,19,2023-07-16,Monitoring,True,15.0,False,1313.52
+2598,3277,316,48,2024-11-12,Diagnostic Test,True,19.0,False,1630.24
+2599,3278,292,21,2023-12-01,Physical Therapy,True,21.0,True,391.8
+2600,3279,954,34,2023-11-20,Medication,True,16.0,False,1305.73
+2601,3280,98,17,2023-11-05,IV Therapy,True,9.0,True,2683.33
+2602,3281,188,37,2023-03-23,Monitoring,True,18.0,False,805.22
+2603,3284,892,45,2023-03-19,IV Therapy,True,14.0,False,4983.34
+2604,3285,103,26,2024-12-29,Counseling,False,,False,3488.56
+2605,3286,900,27,2023-08-20,Surgery,True,4.0,False,3103.56
+2606,3287,54,9,2024-04-10,IV Therapy,True,8.0,True,1301.52
+2607,3288,913,31,2024-07-20,Counseling,False,,True,4094.49
+2608,3289,110,17,2024-07-31,Surgery,True,3.0,False,1576.67
+2609,3290,254,6,2023-10-28,IV Therapy,True,10.0,True,985.6
+2610,3292,482,14,2024-02-29,Counseling,True,4.0,True,2409.01
+2611,3293,981,44,2023-02-07,Medication,True,19.0,False,3452.35
+2612,3294,536,18,2023-10-21,Counseling,True,3.0,False,2479.06
+2613,3295,193,32,2024-11-06,IV Therapy,False,,False,2342.66
+2614,3296,628,43,2024-02-03,Counseling,True,4.0,False,1776.13
+2615,3298,295,18,2023-05-12,IV Therapy,False,,False,1808.11
+2616,3299,262,42,2024-01-26,Medication,True,8.0,False,4507.62
+2617,3300,416,38,2024-09-24,Injection,True,13.0,False,3509.47
+2618,3302,688,16,2023-10-27,Surgery,True,7.0,False,347.56
+2619,3303,256,48,2024-08-11,Counseling,True,17.0,False,1920.17
+2620,3304,137,14,2024-07-27,Medication,True,4.0,False,3684.76
+2621,3305,668,14,2024-08-02,Counseling,True,5.0,False,4736.36
+2622,3306,110,22,2024-02-08,Injection,True,7.0,False,4918.65
+2623,3308,388,43,2024-02-10,Injection,True,7.0,False,3948.78
+2624,3309,207,41,2024-01-01,Physical Therapy,True,9.0,False,185.08
+2625,3311,501,18,2023-05-12,IV Therapy,True,8.0,True,2256.08
+2626,3312,475,11,2023-07-31,Injection,True,2.0,False,704.15
+2627,3313,537,19,2023-07-14,Diagnostic Test,True,6.0,False,2439.81
+2628,3314,145,19,2024-04-14,IV Therapy,True,2.0,False,2856.19
+2629,3315,485,49,2024-11-25,Diagnostic Test,True,3.0,False,2320.51
+2630,3316,311,42,2023-07-17,Monitoring,False,,False,953.9
+2631,3319,661,32,2024-08-08,IV Therapy,True,8.0,False,4142.76
+2632,3320,957,10,2023-07-10,Injection,False,,False,264.53
+2633,3321,261,45,2024-06-12,Injection,True,13.0,False,1110.6
+2634,3322,318,48,2024-12-27,Surgery,True,12.0,False,2776.37
+2635,3323,907,7,2024-09-10,Surgery,True,2.0,False,4462.66
+2636,3326,542,1,2024-06-08,Diagnostic Test,True,14.0,False,1855.36
+2637,3327,707,50,2024-12-07,Injection,True,14.0,False,429.38
+2638,3328,493,13,2024-04-28,Diagnostic Test,True,7.0,False,4100.85
+2639,3329,783,28,2023-10-07,Diagnostic Test,True,8.0,False,2219.54
+2640,3330,644,26,2023-03-06,Physical Therapy,True,15.0,False,2962.48
+2641,3331,366,7,2024-02-09,Surgery,True,19.0,False,932.39
+2642,3332,251,21,2023-11-28,IV Therapy,False,,False,1890.84
+2643,3333,778,16,2024-04-27,Medication,True,12.0,False,2560.32
+2644,3334,981,36,2024-07-03,Monitoring,True,4.0,False,1798.58
+2645,3335,918,9,2023-09-09,Diagnostic Test,True,9.0,False,4700.54
+2646,3337,1000,36,2024-09-13,Counseling,True,9.0,False,801.94
+2647,3338,220,14,2023-03-09,Injection,True,10.0,False,3740.23
+2648,3339,941,38,2023-06-28,Medication,False,,True,3486.84
+2649,3341,243,40,2023-08-21,Monitoring,True,3.0,False,3584.32
+2650,3342,550,48,2023-08-01,Monitoring,True,8.0,False,3535.16
+2651,3343,706,18,2023-02-06,Counseling,True,4.0,False,578.95
+2652,3348,169,2,2024-06-24,Medication,True,10.0,False,2978.29
+2653,3349,684,18,2024-05-24,Surgery,True,3.0,False,1414.15
+2654,3350,47,47,2023-07-02,Physical Therapy,True,7.0,False,1514.05
+2655,3351,303,30,2024-11-05,Counseling,True,5.0,False,3825.38
+2656,3352,138,3,2023-03-20,Monitoring,True,9.0,False,2560.4
+2657,3354,443,10,2023-07-12,Injection,False,,False,2172.23
+2658,3355,8,11,2024-02-27,Surgery,False,,False,3739.31
+2659,3356,864,27,2023-01-22,Injection,True,11.0,False,2137.81
+2660,3357,158,27,2023-04-05,IV Therapy,True,4.0,False,4930.24
+2661,3358,171,18,2023-11-03,Medication,False,,False,2160.83
+2662,3361,609,35,2023-05-29,IV Therapy,True,6.0,False,3232.21
+2663,3362,436,12,2023-07-28,Injection,True,6.0,False,3508.45
+2664,3363,267,39,2023-12-31,Surgery,True,11.0,False,2976.36
+2665,3364,856,2,2023-11-23,Counseling,True,12.0,False,1377.92
+2666,3367,547,8,2024-09-16,Surgery,True,4.0,False,1928.64
+2667,3368,595,46,2023-04-16,Surgery,True,3.0,False,499.47
+2668,3371,248,35,2024-09-05,IV Therapy,True,2.0,False,2310.14
+2669,3372,96,17,2024-12-14,Diagnostic Test,True,14.0,False,3823.08
+2670,3373,183,3,2023-06-08,Monitoring,False,,False,2675.41
+2671,3374,809,15,2024-01-19,IV Therapy,True,12.0,False,517.85
+2672,3375,640,29,2024-01-19,Counseling,True,8.0,True,893.98
+2673,3376,83,48,2024-04-12,Diagnostic Test,True,16.0,False,2004.54
+2674,3377,283,22,2024-09-01,Physical Therapy,False,,False,1802.97
+2675,3378,794,43,2023-07-12,Surgery,True,5.0,False,752.42
+2676,3379,331,11,2024-05-05,Surgery,True,6.0,False,1479.68
+2677,3380,85,45,2024-04-18,Medication,True,12.0,False,2013.22
+2678,3381,916,35,2024-03-04,Surgery,False,,False,2561.81
+2679,3382,767,39,2024-09-18,Monitoring,True,4.0,False,3292.77
+2680,3383,321,25,2023-01-02,Injection,True,5.0,False,1208.49
+2681,3384,771,19,2023-03-12,IV Therapy,True,9.0,False,951.51
+2682,3385,152,39,2024-08-25,Counseling,True,10.0,False,2405.2
+2683,3387,845,49,2024-11-11,Injection,True,9.0,False,1931.2
+2684,3388,322,25,2023-05-03,Diagnostic Test,True,4.0,False,3079.13
+2685,3389,27,3,2023-05-05,Surgery,True,14.0,True,1560.05
+2686,3390,908,16,2024-12-23,Medication,True,16.0,False,3748.01
+2687,3391,371,47,2024-09-13,Medication,True,7.0,False,724.56
+2688,3392,387,37,2023-01-22,Physical Therapy,True,7.0,False,1592.57
+2689,3393,276,33,2023-03-01,IV Therapy,True,17.0,False,3989.64
+2690,3394,51,24,2023-10-27,Counseling,True,2.0,False,4211.36
+2691,3395,385,47,2023-06-17,Physical Therapy,True,7.0,True,1289.89
+2692,3396,482,4,2023-03-16,Medication,False,,False,2203.41
+2693,3397,877,40,2024-01-25,Injection,True,3.0,False,4926.34
+2694,3398,18,50,2024-08-16,Surgery,False,,False,1079.37
+2695,3399,877,34,2023-10-13,Surgery,True,15.0,False,560.05
+2696,3402,268,41,2023-01-05,Surgery,False,,False,3996.33
+2697,3403,972,31,2024-05-02,Counseling,True,11.0,False,2177.1
+2698,3404,388,46,2023-04-30,IV Therapy,True,11.0,False,4698.71
+2699,3405,410,18,2023-07-06,Physical Therapy,True,10.0,False,3285.22
+2700,3406,714,26,2024-03-26,Injection,True,17.0,False,1471.42
+2701,3407,535,37,2023-03-19,Counseling,True,7.0,False,2507.54
+2702,3408,418,20,2023-10-10,Physical Therapy,True,11.0,False,3045.97
+2703,3409,775,46,2023-04-28,Medication,False,,False,2503.78
+2704,3410,542,28,2023-06-17,Counseling,True,12.0,False,627.51
+2705,3411,258,6,2023-02-26,Diagnostic Test,True,7.0,False,718.11
+2706,3412,299,41,2024-12-21,Injection,True,9.0,False,4169.29
+2707,3413,383,49,2023-06-01,Injection,True,6.0,True,4050.57
+2708,3414,808,15,2023-07-08,Counseling,True,10.0,True,2073.76
+2709,3415,700,12,2024-09-24,Medication,True,8.0,False,428.59
+2710,3416,87,31,2024-10-03,IV Therapy,True,9.0,False,1491.79
+2711,3417,884,19,2023-11-03,Diagnostic Test,False,,False,3057.8
+2712,3418,941,2,2024-05-09,Physical Therapy,True,12.0,False,3037.03
+2713,3419,248,36,2024-08-13,Physical Therapy,True,17.0,False,4543.98
+2714,3420,283,22,2024-06-16,Surgery,True,9.0,False,2387.34
+2715,3421,852,45,2023-06-18,Diagnostic Test,True,5.0,False,1305.85
+2716,3422,297,44,2024-06-11,IV Therapy,True,12.0,False,2258.27
+2717,3423,939,14,2023-02-21,Physical Therapy,True,1.0,False,4976.09
+2718,3424,539,17,2023-08-15,IV Therapy,False,,False,2880.73
+2719,3426,729,39,2023-01-04,Diagnostic Test,True,0.0,False,2861.41
+2720,3427,807,8,2024-04-06,Physical Therapy,True,16.0,False,2853.3
+2721,3428,247,38,2024-03-05,Diagnostic Test,True,3.0,False,4277.04
+2722,3429,222,9,2023-05-18,Injection,True,4.0,False,4184.91
+2723,3431,86,49,2023-05-11,IV Therapy,False,,True,4418.91
+2724,3433,513,27,2023-02-05,IV Therapy,False,,False,1765.69
+2725,3434,914,1,2023-05-23,Medication,True,5.0,False,2954.84
+2726,3435,28,2,2023-07-09,Injection,True,13.0,False,3629.29
+2727,3436,115,36,2023-04-05,Counseling,True,2.0,False,1120.61
+2728,3437,14,16,2024-03-02,Injection,True,3.0,False,3808.28
+2729,3438,720,32,2024-04-06,IV Therapy,True,16.0,False,4626.04
+2730,3440,904,40,2023-11-28,Diagnostic Test,True,7.0,True,3221.88
+2731,3441,812,23,2024-01-11,IV Therapy,True,9.0,False,3897.51
+2732,3443,589,19,2023-01-28,IV Therapy,True,20.0,True,2702.16
+2733,3444,407,34,2024-10-09,Monitoring,True,7.0,False,3377.81
+2734,3445,775,27,2023-03-29,Counseling,True,7.0,False,3588.59
+2735,3446,221,39,2023-05-23,Surgery,True,9.0,False,873.92
+2736,3447,463,18,2024-04-28,IV Therapy,True,13.0,False,2436.01
+2737,3448,262,3,2023-09-28,Monitoring,False,,False,185.52
+2738,3449,533,35,2024-04-14,Counseling,True,7.0,False,1326.08
+2739,3450,376,41,2023-01-15,IV Therapy,True,13.0,False,2466.76
+2740,3451,959,26,2024-11-28,Surgery,True,8.0,False,3512.95
+2741,3452,711,7,2024-10-20,Injection,True,1.0,False,1506.31
+2742,3455,906,39,2024-05-30,Counseling,False,,False,2496.68
+2743,3456,702,30,2024-08-23,Diagnostic Test,True,3.0,False,2307.9
+2744,3457,976,12,2023-12-21,Surgery,True,6.0,False,3656.44
+2745,3459,447,37,2024-05-08,Injection,True,2.0,False,2185.96
+2746,3460,435,49,2023-09-06,Monitoring,True,10.0,False,1281.33
+2747,3461,538,17,2023-11-06,Injection,True,5.0,False,2562.81
+2748,3462,312,36,2024-12-03,Medication,True,5.0,False,1719.53
+2749,3463,799,13,2024-03-22,Physical Therapy,False,,False,4023.94
+2750,3464,684,36,2024-06-25,IV Therapy,True,6.0,False,1433.4
+2751,3465,48,14,2024-06-19,Medication,True,2.0,False,2861.4
+2752,3466,128,4,2023-01-11,Diagnostic Test,True,10.0,True,544.06
+2753,3467,711,2,2023-01-07,Surgery,True,15.0,False,3081.14
+2754,3468,579,38,2024-06-27,Medication,True,9.0,True,444.66
+2755,3469,187,2,2023-01-05,Medication,True,14.0,False,4633.56
+2756,3470,597,11,2024-06-20,Injection,True,2.0,False,2261.04
+2757,3471,639,41,2023-03-23,Counseling,True,11.0,False,3669.47
+2758,3472,385,50,2024-05-24,IV Therapy,True,11.0,False,1236.69
+2759,3473,778,39,2024-03-27,Medication,True,11.0,False,1453.84
+2760,3474,875,30,2024-05-11,Injection,True,10.0,False,1952.02
+2761,3475,549,24,2024-08-06,Counseling,True,9.0,False,1085.53
+2762,3476,255,10,2024-08-04,Diagnostic Test,True,22.0,False,3335.45
+2763,3481,984,4,2023-09-24,Physical Therapy,True,2.0,False,432.04
+2764,3482,572,31,2024-10-16,Medication,True,19.0,False,1831.53
+2765,3484,179,48,2023-06-15,Medication,True,12.0,False,913.66
+2766,3485,742,15,2024-09-29,Surgery,True,8.0,False,1636.22
+2767,3487,973,34,2023-05-16,Medication,True,10.0,False,1218.52
+2768,3489,909,43,2023-08-17,Counseling,True,2.0,False,3577.58
+2769,3490,580,40,2024-10-22,Monitoring,True,5.0,False,2208.01
+2770,3491,870,10,2023-08-28,IV Therapy,False,,False,4223.56
+2771,3492,151,28,2024-02-16,Injection,True,10.0,False,4203.9
+2772,3493,392,37,2023-07-05,Diagnostic Test,False,,True,1141.02
+2773,3494,946,14,2023-07-19,Monitoring,True,15.0,False,2715.39
+2774,3496,827,34,2024-09-01,Counseling,True,7.0,True,589.61
+2775,3497,769,8,2024-11-01,Counseling,True,4.0,False,3805.51
+2776,3498,409,35,2024-02-01,Monitoring,True,6.0,False,983.77
+2777,3499,319,33,2024-12-07,Counseling,True,6.0,False,4399.54
+2778,3500,853,11,2024-08-27,Injection,True,6.0,False,2840.28
+2779,3501,684,33,2024-01-09,Surgery,True,2.0,False,4142.03
+2780,3503,782,25,2023-10-17,Monitoring,True,17.0,False,376.75
+2781,3504,198,40,2024-12-10,Monitoring,True,12.0,False,2316.37
+2782,3505,68,25,2023-02-26,Physical Therapy,True,12.0,False,3932.95
+2783,3506,83,19,2023-08-31,Physical Therapy,True,9.0,False,4385.4
+2784,3507,330,4,2023-08-10,Physical Therapy,True,8.0,False,4914.57
+2785,3509,643,10,2024-01-18,Monitoring,True,14.0,False,1851.86
+2786,3510,287,18,2023-08-25,Physical Therapy,True,11.0,False,4196.21
+2787,3511,614,19,2023-12-05,Medication,True,7.0,False,2495.14
+2788,3512,460,9,2024-04-25,Physical Therapy,True,21.0,False,3025.78
+2789,3513,611,9,2023-03-31,Physical Therapy,True,12.0,False,1773.86
+2790,3514,764,32,2023-03-30,Surgery,False,,False,2083.89
+2791,3516,617,5,2024-05-01,IV Therapy,True,8.0,False,1367.94
+2792,3517,960,34,2023-02-15,Diagnostic Test,True,8.0,False,2317.78
+2793,3518,200,13,2024-11-28,Injection,True,1.0,False,1572.2
+2794,3519,136,21,2024-07-09,Physical Therapy,True,4.0,False,1683.38
+2795,3520,938,26,2024-06-19,Medication,True,2.0,False,4100.22
+2796,3521,476,1,2024-03-05,Surgery,True,5.0,False,604.83
+2797,3522,81,39,2023-12-18,IV Therapy,True,10.0,False,1323.31
+2798,3523,769,28,2023-01-09,Injection,True,5.0,True,2353.74
+2799,3524,326,9,2023-04-14,IV Therapy,True,6.0,False,281.68
+2800,3525,354,25,2024-01-10,IV Therapy,True,7.0,False,4247.46
+2801,3526,913,43,2023-04-20,Counseling,True,20.0,False,1126.64
+2802,3528,145,26,2023-05-25,Counseling,True,3.0,False,1685.69
+2803,3529,97,28,2024-12-04,Monitoring,True,4.0,False,4770.05
+2804,3530,210,44,2023-01-26,Diagnostic Test,True,16.0,False,4509.75
+2805,3532,512,43,2023-07-17,Counseling,True,6.0,False,3909.39
+2806,3533,854,11,2023-02-11,Counseling,True,5.0,False,4860.69
+2807,3536,560,22,2023-07-04,Diagnostic Test,True,1.0,False,2315.14
+2808,3537,704,39,2024-05-25,Injection,True,10.0,False,4381.57
+2809,3538,238,35,2024-07-23,Physical Therapy,True,4.0,False,2723.53
+2810,3539,182,35,2024-07-12,Counseling,True,8.0,False,4811.42
+2811,3540,347,15,2024-02-08,Physical Therapy,False,,False,1949.93
+2812,3541,24,32,2023-01-08,IV Therapy,True,12.0,False,3604.76
+2813,3542,652,28,2024-10-30,IV Therapy,True,7.0,False,2367.2
+2814,3543,717,4,2024-11-06,Monitoring,True,16.0,False,4046.62
+2815,3544,415,34,2024-02-28,Counseling,False,,False,220.47
+2816,3545,16,24,2024-12-25,Injection,True,6.0,False,1467.64
+2817,3547,358,21,2023-06-06,Monitoring,True,6.0,False,3505.81
+2818,3548,696,43,2023-08-08,Surgery,True,16.0,False,4352.29
+2819,3549,459,7,2024-05-02,Physical Therapy,False,,False,2902.37
+2820,3550,751,5,2024-07-08,Physical Therapy,True,14.0,False,3538.32
+2821,3551,585,9,2024-03-17,Medication,True,7.0,False,3845.03
+2822,3553,792,44,2023-03-30,Physical Therapy,False,,False,3457.5
+2823,3554,555,19,2023-05-19,Surgery,True,16.0,False,1866.6
+2824,3556,709,47,2023-06-09,Diagnostic Test,True,9.0,True,2741.87
+2825,3557,737,39,2023-05-11,Counseling,True,5.0,True,3852.53
+2826,3558,299,42,2023-03-29,Counseling,True,16.0,False,1200.82
+2827,3559,754,40,2023-10-23,Physical Therapy,True,4.0,False,2212.35
+2828,3560,87,19,2024-06-01,Diagnostic Test,True,3.0,False,144.45
+2829,3563,412,29,2023-01-20,IV Therapy,False,,False,591.28
+2830,3564,996,43,2023-10-19,IV Therapy,True,20.0,False,552.65
+2831,3565,390,50,2024-10-30,Injection,True,4.0,True,2147.35
+2832,3567,505,25,2024-11-07,IV Therapy,False,,False,1637.27
+2833,3568,447,33,2024-07-05,Counseling,True,12.0,False,1994.35
+2834,3569,133,21,2023-06-16,Physical Therapy,True,21.0,False,2925.44
+2835,3570,768,3,2023-05-19,Monitoring,False,,False,3030.13
+2836,3571,537,1,2023-07-26,Diagnostic Test,True,5.0,False,4671.25
+2837,3572,812,16,2024-06-26,IV Therapy,True,7.0,False,2043.47
+2838,3574,400,25,2024-02-29,Diagnostic Test,True,11.0,False,605.33
+2839,3575,583,3,2023-07-01,IV Therapy,True,11.0,False,846.02
+2840,3576,922,35,2023-04-18,Counseling,True,19.0,False,3534.89
+2841,3577,384,18,2024-06-14,Medication,True,3.0,False,4068.71
+2842,3578,608,26,2024-07-25,Monitoring,True,13.0,False,495.61
+2843,3579,627,19,2024-08-08,Counseling,True,6.0,False,3294.79
+2844,3580,137,44,2023-09-30,Medication,True,15.0,False,565.58
+2845,3583,349,26,2023-12-17,Surgery,True,10.0,False,1250.86
+2846,3584,938,21,2023-10-26,Physical Therapy,True,4.0,False,4858.36
+2847,3585,955,31,2023-05-05,Injection,True,8.0,False,1599.53
+2848,3586,992,37,2023-10-08,Medication,True,2.0,False,1723.32
+2849,3587,712,15,2023-04-25,IV Therapy,True,12.0,False,4485.82
+2850,3588,379,7,2024-05-24,Surgery,True,3.0,False,2606.11
+2851,3589,728,26,2024-11-05,Surgery,True,9.0,True,3682.46
+2852,3590,502,34,2023-02-03,Medication,True,12.0,False,3972.87
+2853,3591,573,21,2024-11-17,IV Therapy,True,7.0,False,1551.35
+2854,3592,792,44,2023-05-08,Surgery,True,8.0,False,3101.17
+2855,3593,199,20,2023-03-10,Surgery,True,13.0,False,3623.37
+2856,3595,116,31,2023-03-28,Physical Therapy,False,,False,1459.54
+2857,3596,535,46,2023-03-18,IV Therapy,False,,False,2508.87
+2858,3598,91,21,2023-12-29,Injection,True,10.0,False,4380.84
+2859,3599,336,13,2024-03-14,Physical Therapy,True,6.0,False,2209.81
+2860,3601,974,34,2024-07-17,Physical Therapy,True,4.0,False,1441.65
+2861,3602,325,3,2023-08-14,Counseling,False,,False,3738.43
+2862,3603,867,10,2023-05-09,Medication,True,15.0,False,4021.24
+2863,3604,291,50,2024-02-15,Medication,True,8.0,False,3804.15
+2864,3605,182,30,2024-12-04,Injection,True,5.0,True,1295.03
+2865,3606,125,45,2024-08-01,Injection,True,2.0,False,3770.24
+2866,3608,370,9,2023-05-11,IV Therapy,True,8.0,False,1337.65
+2867,3609,878,50,2024-11-22,Counseling,True,7.0,False,3903.4
+2868,3610,958,22,2023-10-28,Surgery,True,4.0,False,2917.06
+2869,3612,812,49,2024-06-11,Diagnostic Test,True,10.0,False,423.34
+2870,3613,884,11,2023-01-21,Physical Therapy,True,4.0,False,3816.34
+2871,3615,348,47,2024-08-04,Medication,True,17.0,False,981.52
+2872,3618,832,45,2023-11-08,Surgery,False,,False,3302.52
+2873,3620,315,24,2024-01-28,Injection,True,6.0,False,4239.24
+2874,3622,846,8,2023-03-29,Medication,False,,False,4095.2
+2875,3623,6,21,2024-09-15,IV Therapy,True,2.0,False,4827.82
+2876,3624,649,41,2023-12-03,Medication,False,,False,1217.07
+2877,3625,103,19,2024-12-17,Diagnostic Test,True,8.0,False,3040.7
+2878,3626,393,25,2023-12-30,Diagnostic Test,True,13.0,False,1310.62
+2879,3628,921,41,2024-10-06,Physical Therapy,False,,False,3735.16
+2880,3629,659,27,2024-07-30,Diagnostic Test,True,3.0,False,4089.01
+2881,3631,378,19,2023-11-16,Counseling,True,11.0,False,2578.56
+2882,3632,825,12,2024-07-26,Medication,True,12.0,False,4664.93
+2883,3633,195,5,2023-04-16,Counseling,False,,False,2025.62
+2884,3634,862,42,2024-04-09,Diagnostic Test,True,8.0,False,3683.58
+2885,3635,61,25,2023-01-06,Medication,True,18.0,False,4928.16
+2886,3636,426,17,2023-05-20,Diagnostic Test,True,4.0,False,1508.66
+2887,3637,475,23,2023-09-06,Counseling,True,4.0,False,2994.84
+2888,3638,414,34,2023-03-16,Injection,True,5.0,False,1730.23
+2889,3641,496,9,2024-01-29,Diagnostic Test,True,6.0,False,2604.67
+2890,3642,334,10,2023-11-05,Surgery,True,6.0,False,235.89
+2891,3643,876,43,2024-11-10,Physical Therapy,True,4.0,False,2386.46
+2892,3644,568,16,2023-07-19,Medication,True,6.0,False,2468.18
+2893,3645,890,12,2024-08-08,Monitoring,True,7.0,False,1234.37
+2894,3646,180,5,2023-05-12,Surgery,True,11.0,False,2473.68
+2895,3647,807,46,2023-12-02,Medication,True,9.0,True,3579.12
+2896,3649,177,10,2023-07-01,Diagnostic Test,True,11.0,False,2696.79
+2897,3650,220,48,2024-08-28,Monitoring,True,5.0,False,2446.43
+2898,3651,751,28,2023-01-13,IV Therapy,True,7.0,False,4733.58
+2899,3652,78,41,2023-05-13,Counseling,True,6.0,False,3675.09
+2900,3653,243,11,2023-05-13,Monitoring,True,3.0,False,825.1
+2901,3655,570,20,2024-04-22,Medication,True,1.0,False,2632.11
+2902,3656,661,30,2024-03-21,Physical Therapy,True,5.0,False,4302.18
+2903,3657,828,26,2023-08-21,Diagnostic Test,True,10.0,True,1158.13
+2904,3658,268,17,2023-03-06,Injection,True,8.0,False,189.25
+2905,3659,743,8,2024-01-11,Injection,True,8.0,False,2261.67
+2906,3660,869,38,2024-06-16,IV Therapy,True,15.0,False,1519.38
+2907,3661,451,5,2024-09-18,Medication,True,4.0,False,3728.77
+2908,3662,923,39,2024-12-24,IV Therapy,True,9.0,False,440.54
+2909,3663,737,8,2023-09-20,Diagnostic Test,True,6.0,False,2812.03
+2910,3664,335,9,2023-06-12,Counseling,True,9.0,False,4443.39
+2911,3665,532,16,2024-05-12,Counseling,True,12.0,False,1179.05
+2912,3666,771,7,2024-10-27,Injection,True,3.0,False,1896.81
+2913,3668,39,3,2023-08-08,IV Therapy,True,11.0,True,3301.97
+2914,3670,885,37,2023-01-10,Counseling,False,,False,4048.39
+2915,3671,758,47,2023-10-08,Counseling,True,9.0,False,4338.87
+2916,3672,366,12,2024-09-07,Diagnostic Test,True,5.0,False,3051.81
+2917,3673,63,49,2023-06-03,Diagnostic Test,True,1.0,False,1712.31
+2918,3674,285,20,2023-03-02,Counseling,True,8.0,False,3305.6
+2919,3676,472,5,2024-02-10,Medication,False,,False,2983.47
+2920,3677,893,47,2023-08-07,IV Therapy,True,25.0,False,432.48
+2921,3678,153,42,2024-08-28,IV Therapy,True,2.0,False,1748.32
+2922,3679,768,23,2023-02-27,Monitoring,True,3.0,False,1986.24
+2923,3680,490,18,2023-02-17,Medication,True,9.0,False,3889.24
+2924,3682,482,6,2023-09-24,Injection,True,3.0,False,4551.77
+2925,3683,624,8,2023-01-22,Surgery,True,11.0,False,2642.56
+2926,3684,750,10,2023-12-14,Diagnostic Test,True,8.0,False,3558.23
+2927,3686,677,9,2024-09-09,Injection,True,3.0,False,3231.72
+2928,3687,690,6,2023-09-06,Medication,False,,False,3595.71
+2929,3688,133,12,2023-01-03,Surgery,True,4.0,False,2564.01
+2930,3689,458,9,2024-02-14,Monitoring,True,2.0,False,4029.2
+2931,3690,542,49,2023-07-21,IV Therapy,True,13.0,False,2923.25
+2932,3691,638,48,2024-01-25,Injection,True,13.0,False,987.09
+2933,3692,198,28,2023-09-06,Diagnostic Test,True,15.0,False,681.7
+2934,3693,677,12,2023-05-08,Injection,True,5.0,False,2824.07
+2935,3694,796,34,2024-03-01,Monitoring,True,4.0,False,640.84
+2936,3695,93,19,2023-08-15,Injection,True,8.0,False,3501.77
+2937,3696,641,34,2023-11-17,Surgery,True,12.0,False,803.5
+2938,3697,591,43,2024-12-22,Surgery,True,4.0,False,2503.67
+2939,3698,294,25,2024-01-16,Injection,True,3.0,False,906.56
+2940,3701,825,14,2023-06-30,Surgery,True,11.0,False,2081.24
+2941,3702,132,50,2024-08-30,Diagnostic Test,True,3.0,True,3508.87
+2942,3703,795,7,2024-01-21,Injection,True,9.0,False,1047.18
+2943,3704,283,13,2024-01-27,Medication,True,6.0,False,1462.69
+2944,3705,553,24,2023-07-14,IV Therapy,True,5.0,False,2695.1
+2945,3708,371,40,2024-04-18,IV Therapy,True,7.0,False,206.81
+2946,3709,285,4,2024-01-18,IV Therapy,True,6.0,False,4189.59
+2947,3711,605,2,2024-07-23,Surgery,True,9.0,False,1596.59
+2948,3712,289,34,2023-01-06,Diagnostic Test,True,10.0,True,2278.36
+2949,3714,8,15,2024-05-23,Physical Therapy,True,1.0,False,4321.11
+2950,3715,61,8,2024-07-17,IV Therapy,True,15.0,False,3899.96
+2951,3716,416,32,2023-06-26,Monitoring,True,8.0,False,2114.51
+2952,3717,434,20,2023-01-19,Physical Therapy,True,11.0,False,2566.18
+2953,3721,3,8,2023-07-31,Diagnostic Test,False,,False,4627.26
+2954,3722,817,33,2024-05-27,Diagnostic Test,True,11.0,False,3584.79
+2955,3723,934,48,2023-08-17,Physical Therapy,True,15.0,False,1936.69
+2956,3724,461,26,2024-10-07,Monitoring,True,13.0,False,4080.99
+2957,3725,434,34,2023-02-01,Injection,True,13.0,False,2282.24
+2958,3726,832,47,2023-09-21,Monitoring,False,,False,3541.01
+2959,3728,722,4,2024-02-01,Counseling,False,,False,2473.14
+2960,3729,419,29,2023-06-30,Medication,True,3.0,False,1680.81
+2961,3730,235,22,2023-09-08,Physical Therapy,False,,False,3598.34
+2962,3732,205,26,2024-07-11,IV Therapy,True,10.0,False,2528.27
+2963,3733,18,37,2024-11-26,Injection,True,1.0,False,2066.38
+2964,3734,541,44,2023-01-07,Surgery,True,13.0,False,4649.09
+2965,3735,611,17,2023-03-07,Diagnostic Test,True,6.0,True,4631.15
+2966,3736,6,22,2024-01-22,Medication,True,7.0,True,692.5
+2967,3737,796,13,2024-12-02,IV Therapy,False,,False,4248.94
+2968,3739,448,10,2023-12-10,Physical Therapy,True,9.0,False,4998.34
+2969,3740,247,9,2023-05-10,Physical Therapy,True,12.0,False,2920.7
+2970,3741,59,18,2023-12-20,Monitoring,True,16.0,False,2206.87
+2971,3742,989,22,2024-05-13,Injection,True,16.0,True,4379.4
+2972,3743,815,8,2024-04-07,Physical Therapy,True,2.0,False,2346.74
+2973,3745,671,17,2023-07-08,Medication,True,8.0,False,1132.23
+2974,3747,879,46,2024-07-17,Surgery,True,3.0,False,3624.52
+2975,3748,323,16,2023-04-17,Physical Therapy,True,4.0,False,922.96
+2976,3749,804,12,2024-03-02,Medication,False,,False,1803.93
+2977,3750,39,38,2023-05-26,Surgery,True,16.0,False,4921.69
+2978,3751,952,26,2024-03-14,Surgery,True,19.0,False,1614.01
+2979,3752,655,15,2023-01-21,Monitoring,True,10.0,False,2150.85
+2980,3753,450,44,2023-04-02,IV Therapy,True,9.0,False,4945.26
+2981,3754,570,48,2024-10-19,Medication,True,10.0,False,2235.6
+2982,3755,979,7,2024-06-19,Surgery,True,15.0,False,3998.14
+2983,3756,51,32,2024-02-29,Physical Therapy,True,10.0,False,416.87
+2984,3757,851,12,2024-12-06,Monitoring,True,3.0,False,4339.17
+2985,3759,297,38,2023-04-12,Medication,True,7.0,False,3589.84
+2986,3760,457,1,2023-01-09,IV Therapy,True,6.0,False,1682.56
+2987,3761,442,43,2023-10-08,Injection,True,4.0,False,3211.13
+2988,3763,109,6,2023-03-11,Surgery,True,12.0,False,2118.18
+2989,3764,676,2,2024-08-06,Counseling,True,15.0,False,3536.25
+2990,3766,701,45,2023-02-19,IV Therapy,False,,False,2385.17
+2991,3767,517,50,2024-10-03,Injection,True,5.0,False,432.13
+2992,3769,516,41,2023-07-18,Medication,False,,False,2320.11
+2993,3772,165,49,2024-11-26,Counseling,True,2.0,False,4051.63
+2994,3773,756,15,2023-06-01,IV Therapy,False,,False,1728.02
+2995,3775,832,2,2023-10-25,IV Therapy,True,5.0,False,683.8
+2996,3776,328,31,2024-02-19,Injection,True,8.0,False,4910.71
+2997,3777,390,37,2023-01-25,Physical Therapy,True,8.0,False,1930.06
+2998,3778,783,42,2023-02-26,Monitoring,True,10.0,False,1407.99
+2999,3780,615,43,2024-04-24,Counseling,True,11.0,False,3400.79
+3000,3781,744,49,2024-04-08,IV Therapy,True,15.0,False,4670.61

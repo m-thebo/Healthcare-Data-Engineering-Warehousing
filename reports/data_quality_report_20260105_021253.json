@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-01-05T02:12:53.095271",
+  "summary": {
+    "total_checks": 18,
+    "passed_checks": 18,
+    "failed_checks": 0,
+    "overall_quality_score": 1.0
+  },
+  "detailed_results": {
+    "doctors_completeness": {
+      "table": "doctors",
+      "check": "completeness",
+      "score": 1.0,
+      "threshold": 0.95,
+      "passed": 

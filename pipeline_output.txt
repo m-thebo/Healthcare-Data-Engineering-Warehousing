@@ -1,0 +1,162 @@
+
+======================================================================
+  HOSPITAL DATA ENGINEERING PIPELINE
+  End-to-End Analysis of Hospital & Doctor Performance
+======================================================================
+  Started at: 2026-01-05 02:12:51
+======================================================================
+
+======================================================================
+  STEP 1: DATA GENERATION
+======================================================================
+
+
+============================================================
+GENERATING HOSPITAL DUMMY DATA
+============================================================
+
+Generating doctors data...
+Generating patients data...
+Generating appointments data...
+Generating admissions data...
+Generating treatments data...
+Generating patient feedbacks data...
+
+Saving data to c:\Users\Khaleel\Downloads\DWH\data\raw...
+
+============================================================
+DATA GENERATION SUMMARY
+============================================================
+Doctors:      50 records
+Patients:     1,000 records
+Appointments: 5,000 records
+Admissions:   800 records
+Treatments:   3,000 records
+Feedbacks:    1,990 records
+============================================================
+
+[SUCCESS] Data generation completed
+
+======================================================================
+  STEP 2: DATA QUALITY VALIDATION
+======================================================================
+
+
+Loading data from c:\Users\Khaleel\Downloads\DWH\data\raw
+
+Validating completeness for doctors...
+
+Validating completeness for patients...
+
+Validating completeness for appointments...
+
+Validating completeness for admissions...
+
+Validating completeness for treatments...
+
+Validating completeness for feedbacks...
+Validating uniqueness for doctors.doctor_id...
+Validating uniqueness for patients.patient_id...
+Validating uniqueness for appointments.appointment_id...
+Validating uniqueness for admissions.admission_id...
+Validating uniqueness for treatments.treatment_id...
+Validating uniqueness for feedbacks.feedback_id...
+Validating referential integrity: appointments.doctor_id -> doctors.doctor_id...
+Validating referential integrity: appointments.patient_id -> patients.patient_id...
+Validating referential integrity: treatments.appointment_id -> appointments.appointment_id...
+Validating referential integrity: feedbacks.appointment_id -> appointments.appointment_id...
+Validating value ranges for feedbacks...
+Validating value ranges for appointments...
+
+============================================================
+DATA QUALITY VALIDATION REPORT
+============================================================
+
+Total Checks: 18
+Passed: 18
+Failed: 0
+Overall Quality Score: 100.00%
+
+[WARNING] Found 2 issues:
+  [HIGH] treatments: Low completeness: 85.67%
+  [HIGH] feedbacks: Low completeness: 81.71%
+[FAILED] Data quality validation failed: Object of type bool_ is not JSON serializable
+
+[WARNING] Data Quality Validation failed, but continuing with pipeline...
+
+======================================================================
+  STEP 3: ETL - BUILD STAR SCHEMA
+======================================================================
+
+
+============================================================
+BUILDING STAR SCHEMA
+============================================================
+
+Loading OLTP data...
+[FAILED] ETL failed: 'charmap' codec can't encode character '\u2713' in position 0: character maps to <undefined>
+
+[WARNING] ETL & Star Schema Build failed, but continuing with pipeline...
+
+======================================================================
+  STEP 4: EXPLORATORY DATA ANALYSIS (EDA)
+======================================================================
+
+Loading star schema data...
+[FAILED] EDA failed: [Errno 2] No such file or directory: 'c:\\Users\\Khaleel\\Downloads\\DWH\\data\\processed\\dim_doctor.csv'
+
+[WARNING] Exploratory Data Analysis failed, but continuing with pipeline...
+
+======================================================================
+  STEP 5: TIME SERIES ANALYSIS
+======================================================================
+
+Loading data for time series analysis...
+[FAILED] Time series analysis failed: [Errno 2] No such file or directory: 'c:\\Users\\Khaleel\\Downloads\\DWH\\data\\processed\\dim_doctor.csv'
+
+[WARNING] Time Series Analysis failed, but continuing with pipeline...
+
+======================================================================
+  STEP 6: PREDICTIVE MODELING (ML)
+======================================================================
+
+
+============================================================
+TRAINING ALL PREDICTIVE MODELS
+============================================================
+Loading data for modeling...
+[FAILED] Predictive modeling failed: [Errno 2] No such file or directory: 'c:\\Users\\Khaleel\\Downloads\\DWH\\data\\processed\\dim_doctor.csv'
+
+[WARNING] Predictive Modeling failed, but continuing with pipeline...
+
+======================================================================
+  PIPELINE EXECUTION SUMMARY
+======================================================================
+
+Start Time: 2026-01-05 02:12:51
+End Time: 2026-01-05 02:12:53
+Total Duration: 2.10 seconds (0.04 minutes)
+
+Pipeline Status:
+----------------------------------------------------------------------
+  [OK] Data Generation: SUCCESS
+  [X] Data Quality: FAILED
+  [X] Etl: FAILED
+  [X] Eda: FAILED
+  [X] Time Series: FAILED
+  [X] Predictive Models: FAILED
+
+Overall Success Rate: 1/6 steps completed
+
+======================================================================
+OUTPUT LOCATIONS
+======================================================================
+Raw Data: c:\Users\Khaleel\Downloads\DWH\data\raw
+Processed Data (Star Schema): c:\Users\Khaleel\Downloads\DWH\data\processed
+Trained Models: c:\Users\Khaleel\Downloads\DWH\data\models
+Reports & Visualizations: c:\Users\Khaleel\Downloads\DWH\reports
+
+======================================================================
+PIPELINE EXECUTION COMPLETE!
+======================================================================
+

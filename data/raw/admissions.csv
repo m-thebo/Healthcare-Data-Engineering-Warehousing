@@ -1,0 +1,801 @@
+admission_id,patient_id,room_id,admission_date,discharge_date,length_of_stay_days,reason_for_admission,discharge_status,is_readmission
+1,916,R297,2023-07-05,2023-07-08,3.0,Emergency,Recovered,False
+2,402,R167,2024-10-02,2024-10-07,5.0,Surgery,Recovered,False
+3,861,R108,2024-03-29,2024-04-10,12.0,Treatment,Improved,False
+4,651,R487,2023-01-05,2023-01-17,12.0,Observation,Deceased,False
+5,689,R561,2023-01-24,2023-01-30,6.0,Cardiac Event,Recovered,False
+6,823,R404,2023-07-20,2023-07-23,3.0,Infection,Improved,False
+7,260,R271,2023-02-26,2023-03-06,8.0,Maternity,Transferred,False
+8,12,R476,2023-10-15,2023-10-19,4.0,Cardiac Event,Improved,True
+9,147,R252,2023-05-12,2023-05-14,2.0,Observation,Improved,False
+10,418,R405,2023-08-24,2023-08-26,2.0,Surgery,Recovered,False
+11,160,R589,2024-11-09,2024-11-12,3.0,Treatment,Recovered,False
+12,188,R382,2023-05-02,2023-05-09,7.0,Cardiac Event,Recovered,False
+13,836,R574,2024-11-11,2024-11-13,2.0,Surgery,Recovered,False
+14,780,R329,2024-11-13,2024-11-16,3.0,Surgery,Recovered,False
+15,249,R292,2024-10-25,2024-11-04,10.0,Trauma,Recovered,False
+16,707,R257,2024-07-26,2024-07-31,5.0,Surgery,Recovered,False
+17,783,R317,2024-02-13,2024-02-18,5.0,Cardiac Event,Recovered,False
+18,546,R517,2023-10-19,2023-10-26,7.0,Maternity,Improved,True
+19,286,R447,2024-01-20,2024-01-23,3.0,Surgery,Against Medical Advice,False
+20,847,R459,2024-02-23,2024-03-04,10.0,Cardiac Event,Improved,False
+21,560,R175,2023-10-11,2023-10-17,6.0,Emergency,Recovered,False
+22,463,R355,2023-09-14,2023-09-18,4.0,Treatment,Recovered,False
+23,730,R304,2023-07-18,2023-07-27,9.0,Infection,Recovered,False
+24,131,R218,2024-01-19,2024-01-25,6.0,Infection,Recovered,False
+25,475,R409,2024-11-22,2024-11-26,4.0,Infection,Recovered,False
+26,382,R397,2023-01-08,2023-01-14,6.0,Cardiac Event,Recovered,True
+27,934,R537,2024-09-03,2024-09-05,2.0,Observation,Recovered,False
+28,263,R195,2023-02-23,2023-03-03,8.0,Infection,Recovered,True
+29,578,R417,2024-01-25,2024-02-06,12.0,Observation,Recovered,False
+30,75,R594,2024-04-01,2024-04-02,1.0,Maternity,Against Medical Advice,False
+31,418,R190,2024-01-01,2024-01-04,3.0,Treatment,Transferred,False
+32,605,R565,2024-08-14,2024-08-16,2.0,Observation,Recovered,False
+33,811,R587,2024-01-15,2024-01-21,6.0,Treatment,Recovered,False
+34,753,R344,2024-04-10,2024-04-15,5.0,Infection,Recovered,False
+35,508,R330,2024-06-17,2024-06-20,3.0,Observation,Recovered,False
+36,13,R254,2023-09-27,2023-09-30,3.0,Emergency,Recovered,False
+37,51,R367,2024-08-16,2024-08-19,3.0,Cardiac Event,Transferred,False
+38,98,R267,2023-02-04,2023-02-10,6.0,Treatment,Improved,False
+39,1000,R491,2023-04-08,2023-04-12,4.0,Emergency,Recovered,False
+40,11,R115,2024-11-24,2024-11-27,3.0,Surgery,Transferred,False
+41,51,R434,2024-06-15,2024-06-18,3.0,Maternity,Transferred,False
+42,632,R470,2023-08-22,2023-08-31,9.0,Emergency,Against Medical Advice,False
+43,668,R438,2023-10-19,2023-10-27,8.0,Treatment,Transferred,False
+44,749,R579,2023-12-17,2023-12-23,6.0,Emergency,Recovered,False
+45,210,R364,2024-12-30,,,Maternity,In Progress,False
+46,923,R425,2023-02-03,2023-02-05,2.0,Maternity,Recovered,False
+47,554,R322,2024-08-04,2024-08-06,2.0,Trauma,Improved,False
+48,164,R480,2024-12-25,2024-12-27,2.0,Observation,Recovered,False
+49,636,R596,2024-04-23,2024-04-27,4.0,Observation,Recovered,True
+50,345,R525,2024-06-11,2024-06-19,8.0,Treatment,Recovered,False
+51,437,R319,2024-08-08,2024-08-11,3.0,Emergency,Improved,False
+52,928,R417,2023-06-27,2023-07-05,8.0,Infection,Recovered,False
+53,963,R523,2023-11-25,2023-11-28,3.0,Surgery,Improved,False
+54,412,R373,2024-01-16,2024-01-20,4.0,Observation,Transferred,False
+55,675,R286,2023-04-22,2023-04-25,3.0,Treatment,Improved,True
+56,631,R309,2024-08-12,2024-08-15,3.0,Infection,Recovered,True
+57,586,R270,2024-05-13,2024-05-17,4.0,Maternity,Recovered,False
+58,938,R475,2023-09-24,2023-09-25,1.0,Cardiac Event,Improved,False
+59,254,R507,2024-12-02,2024-12-07,5.0,Cardiac Event,Recovered,True
+60,168,R262,2023-02-04,2023-02-08,4.0,Treatment,Against Medical Advice,False
+61,494,R438,2024-07-31,2024-08-10,10.0,Trauma,Transferred,False
+62,54,R354,2023-04-10,2023-04-16,6.0,Maternity,Recovered,True
+63,76,R354,2024-12-05,2024-12-10,5.0,Trauma,Recovered,False
+64,776,R394,2024-01-27,2024-02-06,10.0,Observation,Against Medical Advice,False
+65,342,R526,2024-06-25,2024-07-04,9.0,Emergency,Recovered,False
+66,199,R207,2023-01-22,2023-02-01,10.0,Maternity,Recovered,False
+67,189,R514,2023-02-14,2023-02-17,3.0,Cardiac Event,Transferred,False
+68,867,R329,2024-09-11,2024-09-13,2.0,Cardiac Event,Recovered,False
+69,278,R352,2024-06-20,2024-06-21,1.0,Infection,Recovered,True
+70,548,R312,2023-08-29,2023-09-05,7.0,Observation,Improved,False
+71,68,R572,2024-06-01,2024-06-02,1.0,Surgery,Improved,False
+72,330,R139,2023-03-01,2023-03-06,5.0,Emergency,Improved,False
+73,941,R452,2023-12-25,2023-12-26,1.0,Trauma,Recovered,False
+74,985,R436,2024-01-11,2024-01-19,8.0,Observation,Transferred,False
+75,81,R237,2024-11-30,2024-12-05,5.0,Trauma,Recovered,False
+76,38,R409,2024-07-06,2024-07-14,8.0,Emergency,Recovered,False
+77,2,R276,2023-01-26,2023-01-31,5.0,Trauma,Recovered,False
+78,755,R513,2024-10-05,2024-10-07,2.0,Emergency,Recovered,True
+79,267,R238,2024-05-08,2024-05-11,3.0,Infection,Improved,False
+80,683,R159,2024-01-20,2024-01-27,7.0,Infection,Recovered,False
+81,485,R101,2023-07-07,2023-07-08,1.0,Surgery,Recovered,False
+82,914,R524,2023-07-29,2023-08-01,3.0,Surgery,Improved,False
+83,320,R160,2024-06-28,2024-06-30,2.0,Cardiac Event,Deceased,False
+84,255,R409,2024-10-22,2024-10-26,4.0,Observation,Recovered,False
+85,25,R448,2023-11-25,2023-12-01,6.0,Treatment,Recovered,False
+86,165,R492,2023-02-03,2023-02-11,8.0,Surgery,Recovered,False
+87,841,R378,2024-06-06,2024-06-07,1.0,Infection,Improved,False
+88,996,R455,2023-07-12,2023-07-14,2.0,Surgery,Improved,False
+89,13,R177,2023-03-24,2023-03-26,2.0,Infection,Recovered,False
+90,347,R146,2023-11-18,2023-11-22,4.0,Infection,Recovered,False
+91,615,R205,2023-03-17,2023-03-19,2.0,Treatment,Improved,False
+92,428,R167,2023-06-22,2023-06-27,5.0,Treatment,Recovered,False
+93,480,R253,2024-05-30,2024-06-08,9.0,Cardiac Event,Transferred,False
+94,520,R560,2023-08-20,2023-08-21,1.0,Surgery,Improved,False
+95,500,R121,2023-01-10,2023-01-12,2.0,Maternity,Deceased,False
+96,173,R121,2024-08-02,2024-08-12,10.0,Emergency,Recovered,True
+97,554,R529,2024-01-14,2024-01-18,4.0,Cardiac Event,Transferred,False
+98,205,R448,2024-04-01,2024-04-04,3.0,Observation,Improved,True
+99,99,R271,2024-04-25,2024-05-12,17.0,Cardiac Event,Recovered,False
+100,352,R183,2023-04-10,2023-04-13,3.0,Infection,Recovered,False
+101,115,R404,2024-09-14,2024-09-20,6.0,Infection,Recovered,False
+102,818,R450,2024-06-16,2024-06-18,2.0,Observation,Recovered,False
+103,616,R563,2024-08-02,2024-08-04,2.0,Maternity,Improved,False
+104,975,R239,2023-03-10,2023-03-16,6.0,Trauma,Improved,False
+105,744,R457,2023-10-27,2023-11-07,11.0,Surgery,Transferred,False
+106,696,R495,2024-11-18,2024-11-21,3.0,Observation,Transferred,False
+107,82,R327,2023-07-28,2023-07-30,2.0,Emergency,Recovered,False
+108,843,R416,2023-09-29,2023-10-06,7.0,Trauma,Improved,False
+109,432,R548,2024-01-09,2024-01-12,3.0,Maternity,Improved,False
+110,136,R546,2023-09-09,2023-09-14,5.0,Infection,Recovered,False
+111,778,R395,2024-10-16,2024-10-19,3.0,Infection,Transferred,False
+112,1000,R106,2023-05-18,2023-05-21,3.0,Observation,Improved,False
+113,548,R254,2024-01-14,2024-01-16,2.0,Surgery,Recovered,True
+114,569,R564,2023-09-26,2023-10-02,6.0,Maternity,Recovered,False
+115,530,R305,2023-08-13,2023-08-18,5.0,Surgery,Recovered,False
+116,403,R221,2024-05-18,2024-05-23,5.0,Surgery,Recovered,False
+117,850,R104,2023-05-20,2023-05-22,2.0,Trauma,Recovered,False
+118,909,R428,2024-07-11,2024-07-16,5.0,Emergency,Improved,False
+119,858,R104,2024-01-26,2024-02-07,12.0,Emergency,Recovered,False
+120,45,R403,2024-07-06,2024-07-08,2.0,Emergency,Deceased,False
+121,759,R221,2024-12-16,2024-12-18,2.0,Surgery,Recovered,True
+122,623,R234,2024-06-01,2024-06-03,2.0,Trauma,Recovered,False
+123,966,R335,2024-11-09,2024-11-13,4.0,Trauma,Recovered,False
+124,376,R218,2023-06-06,2023-06-08,2.0,Emergency,Recovered,False
+125,993,R300,2024-11-06,2024-11-11,5.0,Surgery,Recovered,False
+126,441,R122,2023-04-08,2023-04-09,1.0,Observation,Transferred,False
+127,940,R517,2024-08-13,2024-08-19,6.0,Maternity,Against Medical Advice,False
+128,264,R515,2024-03-12,2024-03-17,5.0,Cardiac Event,Deceased,False
+129,141,R122,2024-08-08,2024-08-20,12.0,Trauma,Recovered,False
+130,620,R244,2023-11-07,2023-11-09,2.0,Cardiac Event,Transferred,False
+131,93,R163,2024-01-16,2024-01-23,7.0,Surgery,Improved,False
+132,562,R404,2024-06-17,2024-06-21,4.0,Infection,Recovered,False
+133,217,R245,2024-11-29,2024-12-02,3.0,Cardiac Event,Improved,False
+134,416,R180,2024-01-26,2024-01-28,2.0,Observation,Recovered,False
+135,153,R163,2023-09-20,2023-09-23,3.0,Maternity,Improved,False
+136,717,R308,2024-12-15,2024-12-18,3.0,Infection,Recovered,True
+137,419,R152,2023-03-12,2023-03-13,1.0,Infection,Improved,False
+138,434,R115,2023-10-03,2023-10-08,5.0,Maternity,Recovered,False
+139,656,R178,2024-06-12,2024-06-16,4.0,Infection,Transferred,False
+140,135,R200,2023-02-10,2023-02-16,6.0,Trauma,Improved,False
+141,517,R286,2023-11-25,2023-11-28,3.0,Surgery,Recovered,True
+142,698,R102,2024-12-05,2024-12-12,7.0,Emergency,Recovered,False
+143,651,R586,2024-11-18,2024-11-27,9.0,Emergency,Recovered,False
+144,324,R316,2023-10-31,2023-11-03,3.0,Surgery,Recovered,False
+145,64,R291,2024-02-09,2024-02-11,2.0,Observation,Recovered,False
+146,215,R225,2024-12-27,,,Trauma,In Progress,False
+147,581,R235,2024-01-30,2024-02-03,4.0,Surgery,Improved,False
+148,750,R481,2023-02-24,2023-02-27,3.0,Trauma,Recovered,False
+149,328,R455,2023-09-27,2023-10-03,6.0,Maternity,Recovered,False
+150,472,R163,2023-10-06,2023-10-09,3.0,Emergency,Improved,False
+151,653,R394,2024-07-30,2024-08-01,2.0,Infection,Recovered,False
+152,308,R533,2023-12-30,2024-01-03,4.0,Infection,Recovered,False
+153,398,R553,2023-03-27,2023-04-02,6.0,Emergency,Recovered,False
+154,331,R465,2024-06-21,2024-06-27,6.0,Maternity,Recovered,False
+155,472,R302,2023-09-10,2023-09-13,3.0,Surgery,Recovered,False
+156,791,R195,2023-10-11,2023-10-16,5.0,Treatment,Deceased,False
+157,868,R342,2024-10-11,2024-10-20,9.0,Emergency,Recovered,False
+158,7,R512,2023-11-20,2023-11-28,8.0,Emergency,Recovered,False
+159,618,R284,2024-06-10,2024-06-11,1.0,Infection,Recovered,False
+160,871,R518,2023-11-20,2023-11-23,3.0,Observation,Improved,False
+161,491,R208,2023-03-04,2023-03-13,9.0,Observation,Recovered,False
+162,415,R248,2024-10-29,2024-10-30,1.0,Cardiac Event,Recovered,False
+163,944,R168,2023-11-24,2023-11-28,4.0,Trauma,Recovered,False
+164,405,R578,2023-11-19,2023-11-22,3.0,Maternity,Recovered,False
+165,669,R195,2024-03-10,2024-03-15,5.0,Cardiac Event,Recovered,False
+166,243,R418,2024-03-28,2024-03-29,1.0,Observation,Recovered,False
+167,347,R433,2024-11-23,2024-12-01,8.0,Observation,Recovered,False
+168,187,R111,2023-08-23,2023-08-27,4.0,Emergency,Recovered,False
+169,67,R316,2023-02-03,2023-02-05,2.0,Treatment,Recovered,False
+170,529,R242,2024-03-15,2024-03-17,2.0,Cardiac Event,Recovered,False
+171,507,R437,2023-07-06,2023-07-11,5.0,Emergency,Improved,False
+172,911,R411,2023-11-23,2023-11-25,2.0,Surgery,Improved,False
+173,840,R264,2024-12-26,,,Emergency,In Progress,False
+174,276,R453,2024-08-02,2024-08-06,4.0,Trauma,Recovered,False
+175,937,R574,2023-07-05,2023-07-14,9.0,Maternity,Recovered,False
+176,624,R418,2023-10-29,2023-11-02,4.0,Emergency,Recovered,False
+177,128,R115,2023-07-14,2023-07-20,6.0,Surgery,Improved,False
+178,292,R225,2023-11-13,2023-11-19,6.0,Treatment,Improved,False
+179,777,R321,2024-05-11,2024-05-14,3.0,Observation,Transferred,False
+180,479,R339,2023-01-11,2023-01-17,6.0,Treatment,Recovered,False
+181,908,R471,2023-09-23,2023-09-26,3.0,Surgery,Against Medical Advice,True
+182,306,R473,2024-03-17,2024-03-18,1.0,Maternity,Recovered,False
+183,4,R206,2024-11-16,2024-11-19,3.0,Trauma,Recovered,False
+184,36,R271,2023-10-15,2023-10-17,2.0,Trauma,Recovered,False
+185,312,R169,2023-09-01,2023-09-04,3.0,Cardiac Event,Recovered,False
+186,656,R342,2023-04-03,2023-04-07,4.0,Cardiac Event,Improved,False
+187,508,R238,2024-06-24,2024-06-26,2.0,Surgery,Improved,False
+188,485,R500,2023-11-18,2023-11-23,5.0,Trauma,Recovered,False
+189,431,R170,2023-04-01,2023-04-04,3.0,Trauma,Recovered,False
+190,949,R320,2024-11-01,2024-11-03,2.0,Observation,Recovered,True
+191,724,R307,2024-12-05,2024-12-07,2.0,Treatment,Improved,True
+192,366,R424,2023-02-25,2023-03-01,4.0,Infection,Transferred,False
+193,969,R310,2023-06-20,2023-06-23,3.0,Emergency,Recovered,False
+194,323,R404,2023-06-10,2023-06-15,5.0,Maternity,Improved,False
+195,536,R573,2024-03-31,2024-04-04,4.0,Treatment,Deceased,False
+196,585,R447,2023-09-17,2023-09-19,2.0,Maternity,Improved,False
+197,726,R242,2023-11-19,2023-11-21,2.0,Emergency,Recovered,False
+198,519,R318,2023-05-26,2023-06-02,7.0,Surgery,Recovered,False
+199,323,R516,2023-05-26,2023-05-28,2.0,Trauma,Recovered,False
+200,720,R509,2023-04-13,2023-04-23,10.0,Treatment,Recovered,False
+201,894,R323,2023-07-22,2023-07-23,1.0,Cardiac Event,Recovered,False
+202,228,R599,2024-12-04,2024-12-10,6.0,Cardiac Event,Transferred,False
+203,104,R180,2023-10-16,2023-10-20,4.0,Emergency,Improved,False
+204,338,R415,2024-12-24,2024-12-26,2.0,Cardiac Event,Recovered,False
+205,258,R108,2023-02-27,2023-03-03,4.0,Surgery,Improved,False
+206,462,R323,2024-02-01,2024-02-03,2.0,Observation,Recovered,False
+207,606,R597,2023-04-26,2023-04-29,3.0,Cardiac Event,Against Medical Advice,False
+208,847,R555,2023-10-17,2023-10-20,3.0,Observation,Recovered,False
+209,765,R358,2023-11-03,2023-11-09,6.0,Maternity,Recovered,False
+210,514,R369,2024-04-16,2024-04-18,2.0,Observation,Transferred,False
+211,462,R369,2023-11-10,2023-11-14,4.0,Maternity,Recovered,False
+212,996,R534,2023-02-22,2023-02-28,6.0,Cardiac Event,Recovered,False
+213,394,R457,2024-04-05,2024-04-09,4.0,Emergency,Deceased,False
+214,741,R230,2023-04-10,2023-04-15,5.0,Trauma,Recovered,False
+215,589,R406,2023-03-05,2023-03-09,4.0,Cardiac Event,Recovered,False
+216,333,R363,2023-04-23,2023-04-28,5.0,Infection,Improved,False
+217,581,R496,2024-05-13,2024-05-15,2.0,Infection,Recovered,False
+218,248,R597,2024-07-04,2024-07-13,9.0,Surgery,Transferred,False
+219,456,R178,2023-11-30,2023-12-02,2.0,Treatment,Recovered,False
+220,860,R378,2024-12-02,2024-12-06,4.0,Surgery,Recovered,False
+221,86,R296,2024-03-16,2024-03-17,1.0,Infection,Recovered,False
+222,331,R282,2023-12-17,2023-12-20,3.0,Trauma,Improved,True
+223,417,R586,2024-10-18,2024-10-23,5.0,Cardiac Event,Recovered,False
+224,536,R584,2024-07-28,2024-08-07,10.0,Infection,Recovered,False
+225,368,R554,2024-11-23,2024-11-29,6.0,Maternity,Recovered,False
+226,177,R230,2023-08-31,2023-09-03,3.0,Maternity,Recovered,False
+227,54,R297,2024-03-09,2024-03-10,1.0,Maternity,Recovered,True
+228,425,R513,2024-10-14,2024-10-22,8.0,Observation,Recovered,False
+229,74,R312,2024-08-13,2024-08-16,3.0,Infection,Recovered,True
+230,158,R189,2024-06-27,2024-07-02,5.0,Cardiac Event,Transferred,False
+231,789,R362,2024-11-12,2024-11-15,3.0,Maternity,Against Medical Advice,False
+232,821,R534,2023-10-29,2023-11-03,5.0,Treatment,Recovered,True
+233,548,R318,2024-03-26,2024-04-03,8.0,Surgery,Recovered,False
+234,326,R520,2024-01-13,2024-01-19,6.0,Maternity,Transferred,False
+235,464,R110,2024-03-05,2024-03-08,3.0,Treatment,Recovered,False
+236,638,R252,2023-08-25,2023-09-03,9.0,Cardiac Event,Recovered,True
+237,659,R310,2024-02-13,2024-02-24,11.0,Surgery,Recovered,False
+238,341,R474,2024-01-10,2024-01-17,7.0,Surgery,Recovered,False
+239,229,R115,2024-03-19,2024-03-22,3.0,Cardiac Event,Improved,False
+240,685,R396,2024-08-08,2024-08-14,6.0,Surgery,Recovered,False
+241,68,R521,2024-10-04,2024-10-11,7.0,Maternity,Recovered,False
+242,942,R520,2024-01-30,2024-02-02,3.0,Maternity,Recovered,False
+243,157,R384,2024-05-02,2024-05-13,11.0,Cardiac Event,Recovered,False
+244,625,R238,2024-04-16,2024-04-24,8.0,Surgery,Recovered,False
+245,476,R204,2023-11-14,2023-11-17,3.0,Trauma,Improved,False
+246,708,R351,2024-07-28,2024-07-31,3.0,Cardiac Event,Deceased,False
+247,15,R393,2023-06-03,2023-06-10,7.0,Trauma,Recovered,False
+248,229,R393,2023-03-08,2023-03-21,13.0,Cardiac Event,Improved,False
+249,599,R524,2024-03-20,2024-03-22,2.0,Surgery,Recovered,False
+250,2,R186,2023-11-26,2023-12-01,5.0,Cardiac Event,Recovered,False
+251,829,R538,2024-12-23,2024-12-29,6.0,Surgery,Improved,False
+252,363,R566,2023-06-24,2023-07-02,8.0,Observation,Recovered,False
+253,862,R545,2023-02-15,2023-02-21,6.0,Surgery,Recovered,False
+254,158,R120,2023-09-27,2023-09-30,3.0,Treatment,Recovered,False
+255,681,R335,2023-05-06,2023-05-07,1.0,Maternity,Recovered,False
+256,372,R412,2024-01-20,2024-01-23,3.0,Trauma,Against Medical Advice,False
+257,317,R134,2024-05-01,2024-05-07,6.0,Infection,Improved,False
+258,704,R367,2023-02-09,2023-02-12,3.0,Observation,Recovered,False
+259,773,R470,2023-07-21,2023-07-30,9.0,Observation,Improved,False
+260,657,R366,2024-07-04,2024-07-08,4.0,Infection,Improved,False
+261,284,R154,2023-06-09,2023-06-11,2.0,Infection,Recovered,False
+262,226,R186,2023-10-29,2023-11-03,5.0,Infection,Recovered,False
+263,740,R380,2024-03-19,2024-03-22,3.0,Infection,Improved,False
+264,170,R335,2024-11-10,2024-11-13,3.0,Infection,Improved,False
+265,529,R207,2024-10-07,2024-10-19,12.0,Emergency,Improved,False
+266,717,R101,2023-05-23,2023-05-26,3.0,Infection,Recovered,False
+267,219,R436,2023-05-21,2023-05-24,3.0,Emergency,Recovered,False
+268,543,R572,2024-08-14,2024-08-20,6.0,Emergency,Recovered,False
+269,302,R498,2023-09-27,2023-10-06,9.0,Observation,Transferred,False
+270,842,R274,2024-09-24,2024-09-29,5.0,Cardiac Event,Recovered,False
+271,857,R111,2024-03-13,2024-03-17,4.0,Infection,Transferred,False
+272,472,R471,2024-07-22,2024-08-04,13.0,Observation,Recovered,False
+273,462,R419,2023-03-03,2023-03-06,3.0,Surgery,Deceased,False
+274,234,R341,2023-11-24,2023-11-27,3.0,Surgery,Recovered,False
+275,782,R319,2023-07-14,2023-07-17,3.0,Trauma,Improved,False
+276,732,R377,2023-04-14,2023-04-19,5.0,Maternity,Recovered,False
+277,288,R514,2023-07-02,2023-07-04,2.0,Maternity,Deceased,False
+278,721,R232,2023-01-04,2023-01-06,2.0,Emergency,Improved,False
+279,509,R260,2023-04-04,2023-04-07,3.0,Trauma,Recovered,False
+280,839,R549,2023-04-15,2023-04-16,1.0,Surgery,Improved,False
+281,474,R363,2024-01-10,2024-01-15,5.0,Emergency,Recovered,False
+282,506,R408,2023-08-07,2023-08-12,5.0,Surgery,Recovered,True
+283,523,R411,2023-11-11,2023-11-17,6.0,Infection,Recovered,False
+284,216,R358,2024-03-31,2024-04-07,7.0,Cardiac Event,Recovered,False
+285,211,R368,2024-12-13,2024-12-16,3.0,Surgery,Transferred,False
+286,702,R345,2024-07-12,2024-07-20,8.0,Infection,Recovered,False
+287,409,R448,2024-08-18,2024-08-26,8.0,Emergency,Recovered,False
+288,806,R441,2023-01-08,2023-01-10,2.0,Surgery,Improved,False
+289,91,R380,2023-03-27,2023-03-31,4.0,Emergency,Recovered,False
+290,809,R376,2024-01-14,2024-01-15,1.0,Infection,Improved,False
+291,101,R361,2023-10-31,2023-11-08,8.0,Observation,Improved,False
+292,848,R350,2023-06-08,2023-06-15,7.0,Surgery,Transferred,True
+293,779,R535,2023-03-25,2023-04-04,10.0,Surgery,Transferred,False
+294,601,R167,2024-08-07,2024-08-08,1.0,Treatment,Recovered,True
+295,569,R173,2024-04-15,2024-04-20,5.0,Infection,Recovered,False
+296,230,R240,2023-03-12,2023-03-15,3.0,Infection,Improved,False
+297,466,R571,2024-03-19,2024-03-20,1.0,Surgery,Recovered,False
+298,431,R351,2024-10-03,2024-10-10,7.0,Trauma,Recovered,False
+299,883,R365,2024-01-26,2024-01-28,2.0,Treatment,Deceased,False
+300,363,R453,2024-10-31,2024-11-05,5.0,Maternity,Recovered,False
+301,242,R478,2023-11-27,2023-11-30,3.0,Emergency,Improved,False
+302,674,R560,2023-07-09,2023-07-13,4.0,Treatment,Recovered,False
+303,648,R121,2023-12-29,2024-01-05,7.0,Trauma,Recovered,False
+304,367,R165,2024-06-13,2024-06-17,4.0,Emergency,Recovered,False
+305,692,R549,2024-05-21,2024-05-23,2.0,Treatment,Recovered,False
+306,287,R234,2023-01-14,2023-01-26,12.0,Surgery,Recovered,False
+307,551,R207,2024-10-12,2024-10-15,3.0,Emergency,Against Medical Advice,False
+308,316,R554,2024-02-12,2024-02-14,2.0,Maternity,Against Medical Advice,False
+309,719,R152,2023-10-09,2023-10-13,4.0,Observation,Against Medical Advice,False
+310,813,R265,2024-06-02,2024-06-03,1.0,Surgery,Recovered,False
+311,455,R158,2023-09-26,2023-09-28,2.0,Trauma,Improved,False
+312,957,R497,2023-06-25,2023-06-28,3.0,Emergency,Improved,False
+313,449,R549,2024-09-22,2024-09-27,5.0,Maternity,Improved,False
+314,895,R551,2023-10-29,2023-11-02,4.0,Observation,Recovered,False
+315,824,R498,2023-01-04,2023-01-09,5.0,Cardiac Event,Recovered,False
+316,270,R310,2023-11-23,2023-11-27,4.0,Maternity,Recovered,False
+317,937,R489,2024-09-04,2024-09-12,8.0,Treatment,Improved,False
+318,877,R318,2023-04-27,2023-05-03,6.0,Cardiac Event,Improved,False
+319,224,R580,2023-05-15,2023-05-20,5.0,Observation,Improved,True
+320,777,R355,2023-05-30,2023-06-07,8.0,Treatment,Transferred,False
+321,968,R355,2023-01-10,2023-01-18,8.0,Trauma,Recovered,False
+322,616,R565,2023-11-17,2023-11-21,4.0,Observation,Improved,False
+323,522,R301,2023-05-27,2023-05-30,3.0,Treatment,Improved,False
+324,850,R145,2023-09-28,2023-10-02,4.0,Trauma,Recovered,False
+325,678,R255,2023-11-21,2023-11-25,4.0,Observation,Deceased,False
+326,180,R253,2024-01-01,2024-01-04,3.0,Emergency,Recovered,False
+327,382,R135,2023-06-10,2023-06-14,4.0,Trauma,Improved,False
+328,254,R398,2024-05-13,2024-05-18,5.0,Infection,Improved,False
+329,478,R566,2024-07-26,2024-08-01,6.0,Treatment,Recovered,True
+330,867,R341,2023-10-02,2023-10-11,9.0,Cardiac Event,Recovered,False
+331,354,R480,2024-01-16,2024-01-21,5.0,Trauma,Recovered,False
+332,944,R421,2023-12-20,2023-12-24,4.0,Maternity,Recovered,False
+333,952,R412,2023-10-18,2023-10-25,7.0,Emergency,Recovered,False
+334,345,R106,2023-11-01,2023-11-03,2.0,Observation,Transferred,False
+335,681,R148,2024-04-26,2024-04-27,1.0,Infection,Recovered,True
+336,855,R582,2024-07-22,2024-07-27,5.0,Cardiac Event,Transferred,True
+337,807,R490,2023-08-13,2023-08-16,3.0,Cardiac Event,Improved,True
+338,396,R457,2023-05-10,2023-05-13,3.0,Surgery,Improved,False
+339,576,R204,2024-08-18,2024-08-20,2.0,Maternity,Improved,False
+340,754,R165,2024-04-17,2024-04-25,8.0,Observation,Recovered,False
+341,653,R223,2024-02-09,2024-02-10,1.0,Treatment,Improved,False
+342,156,R317,2023-08-29,2023-09-04,6.0,Trauma,Against Medical Advice,True
+343,589,R471,2024-09-13,2024-09-17,4.0,Infection,Improved,False
+344,572,R556,2023-02-20,2023-03-02,10.0,Treatment,Recovered,False
+345,127,R407,2023-01-02,2023-01-09,7.0,Infection,Deceased,False
+346,976,R139,2024-09-12,2024-09-14,2.0,Surgery,Recovered,False
+347,404,R568,2023-08-20,2023-08-26,6.0,Treatment,Recovered,False
+348,944,R116,2024-11-14,2024-11-19,5.0,Observation,Improved,False
+349,137,R448,2023-01-07,2023-01-11,4.0,Treatment,Recovered,False
+350,41,R137,2024-10-12,2024-10-18,6.0,Treatment,Improved,False
+351,568,R213,2024-07-05,2024-07-07,2.0,Infection,Recovered,False
+352,17,R148,2023-01-28,2023-02-01,4.0,Maternity,Transferred,False
+353,336,R176,2023-06-18,2023-06-22,4.0,Cardiac Event,Recovered,False
+354,281,R250,2024-10-26,2024-10-28,2.0,Surgery,Improved,False
+355,796,R539,2024-08-01,2024-08-04,3.0,Trauma,Recovered,False
+356,405,R564,2023-05-04,2023-05-07,3.0,Trauma,Recovered,False
+357,890,R514,2023-12-31,2024-01-05,5.0,Infection,Improved,False
+358,393,R226,2023-06-07,2023-06-15,8.0,Maternity,Improved,False
+359,69,R390,2023-01-15,2023-01-17,2.0,Trauma,Improved,False
+360,916,R413,2023-06-19,2023-06-24,5.0,Trauma,Recovered,False
+361,655,R193,2024-08-07,2024-08-10,3.0,Maternity,Improved,False
+362,902,R234,2023-04-10,2023-04-17,7.0,Emergency,Recovered,False
+363,222,R574,2023-08-28,2023-09-02,5.0,Trauma,Recovered,True
+364,821,R271,2024-08-18,2024-08-19,1.0,Trauma,Recovered,False
+365,214,R525,2024-02-11,2024-02-15,4.0,Cardiac Event,Improved,False
+366,262,R548,2023-05-16,2023-05-20,4.0,Infection,Recovered,False
+367,933,R374,2024-07-05,2024-07-07,2.0,Treatment,Recovered,False
+368,774,R223,2023-12-12,2023-12-15,3.0,Treatment,Recovered,False
+369,283,R293,2023-08-25,2023-08-29,4.0,Emergency,Recovered,False
+370,595,R524,2024-11-02,2024-11-05,3.0,Treatment,Recovered,False
+371,267,R456,2024-06-23,2024-06-30,7.0,Maternity,Recovered,True
+372,844,R262,2023-10-23,2023-10-27,4.0,Treatment,Recovered,False
+373,9,R248,2023-06-10,2023-06-13,3.0,Surgery,Recovered,False
+374,452,R353,2024-08-04,2024-08-08,4.0,Infection,Recovered,False
+375,54,R457,2024-09-08,2024-09-13,5.0,Trauma,Recovered,False
+376,741,R456,2023-09-10,2023-09-17,7.0,Maternity,Against Medical Advice,True
+377,212,R398,2023-04-09,2023-04-13,4.0,Emergency,Recovered,True
+378,257,R217,2024-06-14,2024-06-19,5.0,Infection,Recovered,False
+379,647,R153,2024-07-16,2024-07-22,6.0,Surgery,Recovered,False
+380,562,R333,2023-06-28,2023-06-30,2.0,Emergency,Recovered,False
+381,647,R368,2024-09-03,2024-09-10,7.0,Trauma,Recovered,False
+382,780,R332,2023-09-23,2023-09-25,2.0,Surgery,Recovered,False
+383,858,R101,2024-10-13,2024-10-17,4.0,Observation,Transferred,False
+384,673,R201,2023-11-17,2023-11-21,4.0,Treatment,Transferred,False
+385,382,R582,2023-03-04,2023-03-08,4.0,Cardiac Event,Recovered,False
+386,13,R306,2023-04-01,2023-04-03,2.0,Surgery,Recovered,False
+387,190,R590,2024-03-08,2024-03-09,1.0,Infection,Transferred,False
+388,708,R582,2024-02-04,2024-02-07,3.0,Trauma,Transferred,False
+389,335,R568,2024-06-20,2024-06-25,5.0,Observation,Recovered,True
+390,99,R248,2024-08-07,2024-08-16,9.0,Observation,Recovered,False
+391,38,R152,2023-04-28,2023-05-03,5.0,Trauma,Recovered,False
+392,603,R389,2023-01-10,2023-01-12,2.0,Observation,Recovered,False
+393,412,R317,2023-07-08,2023-07-11,3.0,Treatment,Recovered,False
+394,145,R165,2024-10-10,2024-10-13,3.0,Observation,Transferred,False
+395,33,R263,2024-02-24,2024-03-03,8.0,Treatment,Transferred,False
+396,189,R440,2023-01-03,2023-01-08,5.0,Observation,Recovered,False
+397,671,R114,2024-06-17,2024-06-19,2.0,Emergency,Against Medical Advice,False
+398,776,R123,2024-10-16,2024-10-19,3.0,Emergency,Recovered,False
+399,548,R257,2023-11-30,2023-12-06,6.0,Treatment,Recovered,False
+400,234,R428,2024-10-27,2024-10-31,4.0,Observation,Recovered,False
+401,979,R598,2024-10-02,2024-10-06,4.0,Emergency,Improved,False
+402,751,R406,2024-06-06,2024-06-09,3.0,Cardiac Event,Recovered,False
+403,696,R245,2024-06-30,2024-07-06,6.0,Trauma,Recovered,False
+404,513,R304,2024-07-13,2024-07-16,3.0,Cardiac Event,Improved,False
+405,454,R319,2024-03-28,2024-03-31,3.0,Surgery,Recovered,False
+406,441,R319,2023-09-13,2023-09-20,7.0,Treatment,Recovered,False
+407,748,R514,2024-01-28,2024-01-29,1.0,Trauma,Recovered,False
+408,652,R443,2024-06-01,2024-06-03,2.0,Maternity,Improved,False
+409,249,R241,2023-11-17,2023-11-19,2.0,Trauma,Recovered,False
+410,238,R282,2023-04-18,2023-04-25,7.0,Infection,Improved,False
+411,705,R190,2024-05-28,2024-06-01,4.0,Infection,Deceased,True
+412,834,R270,2023-02-22,2023-02-24,2.0,Emergency,Recovered,False
+413,400,R591,2024-03-12,2024-03-14,2.0,Observation,Recovered,False
+414,655,R361,2023-09-18,2023-09-25,7.0,Surgery,Improved,False
+415,308,R153,2023-06-05,2023-06-07,2.0,Cardiac Event,Recovered,False
+416,225,R227,2024-12-14,2024-12-16,2.0,Infection,Improved,False
+417,164,R247,2024-05-19,2024-05-22,3.0,Maternity,Improved,False
+418,946,R491,2024-05-31,2024-06-05,5.0,Infection,Recovered,False
+419,239,R273,2024-11-10,2024-11-13,3.0,Treatment,Recovered,False
+420,717,R574,2023-02-19,2023-02-20,1.0,Infection,Recovered,False
+421,785,R395,2024-07-05,2024-07-11,6.0,Trauma,Improved,False
+422,208,R549,2023-03-21,2023-03-27,6.0,Infection,Recovered,False
+423,305,R152,2023-03-14,2023-03-24,10.0,Trauma,Recovered,False
+424,469,R542,2024-05-24,2024-05-29,5.0,Infection,Against Medical Advice,False
+425,561,R576,2024-12-23,2024-12-25,2.0,Treatment,Recovered,False
+426,676,R246,2023-05-08,2023-05-17,9.0,Infection,Recovered,False
+427,440,R226,2024-01-26,2024-01-29,3.0,Surgery,Recovered,False
+428,749,R375,2024-08-14,2024-08-20,6.0,Observation,Recovered,False
+429,655,R221,2023-03-03,2023-03-12,9.0,Emergency,Recovered,False
+430,230,R444,2023-12-29,2024-01-02,4.0,Emergency,Recovered,False
+431,528,R435,2024-01-12,2024-01-16,4.0,Treatment,Improved,False
+432,251,R111,2024-09-09,2024-09-14,5.0,Maternity,Improved,True
+433,389,R130,2024-04-13,2024-04-18,5.0,Maternity,Improved,False
+434,792,R102,2023-01-24,2023-01-31,7.0,Emergency,Recovered,False
+435,835,R346,2024-09-20,2024-09-23,3.0,Surgery,Recovered,False
+436,750,R240,2024-12-30,,,Treatment,In Progress,False
+437,126,R246,2023-06-12,2023-06-15,3.0,Infection,Improved,False
+438,305,R500,2024-05-10,2024-05-13,3.0,Maternity,Recovered,False
+439,285,R529,2023-10-31,2023-11-02,2.0,Observation,Improved,False
+440,649,R184,2023-11-26,2023-11-29,3.0,Infection,Improved,False
+441,769,R307,2023-10-26,2023-10-28,2.0,Treatment,Transferred,False
+442,112,R335,2023-11-02,2023-11-09,7.0,Observation,Improved,False
+443,826,R401,2023-06-27,2023-07-03,6.0,Cardiac Event,Recovered,False
+444,587,R234,2023-11-01,2023-11-05,4.0,Emergency,Deceased,False
+445,658,R311,2024-05-20,2024-05-24,4.0,Infection,Improved,False
+446,91,R417,2024-07-13,2024-07-15,2.0,Infection,Recovered,False
+447,422,R449,2024-12-29,,,Treatment,In Progress,False
+448,226,R407,2024-04-23,2024-05-01,8.0,Emergency,Recovered,False
+449,111,R186,2023-08-24,2023-09-01,8.0,Trauma,Improved,False
+450,117,R305,2024-01-08,2024-01-18,10.0,Treatment,Recovered,False
+451,600,R117,2023-05-17,2023-05-24,7.0,Emergency,Recovered,False
+452,996,R239,2024-01-29,2024-02-03,5.0,Treatment,Recovered,False
+453,854,R346,2023-02-27,2023-03-05,6.0,Treatment,Against Medical Advice,False
+454,814,R151,2024-05-19,2024-05-21,2.0,Cardiac Event,Recovered,False
+455,817,R453,2023-07-11,2023-07-17,6.0,Cardiac Event,Recovered,False
+456,73,R542,2023-05-04,2023-05-11,7.0,Infection,Recovered,True
+457,76,R228,2023-11-18,2023-11-22,4.0,Emergency,Recovered,False
+458,290,R396,2024-10-21,2024-10-25,4.0,Emergency,Improved,True
+459,320,R435,2023-09-11,2023-09-14,3.0,Observation,Transferred,True
+460,543,R387,2024-03-27,2024-03-31,4.0,Infection,Transferred,True
+461,414,R568,2024-02-05,2024-02-09,4.0,Surgery,Improved,False
+462,636,R408,2023-08-06,2023-08-11,5.0,Surgery,Recovered,True
+463,978,R532,2023-09-19,2023-09-21,2.0,Treatment,Recovered,False
+464,957,R268,2023-01-08,2023-01-10,2.0,Cardiac Event,Recovered,False
+465,62,R207,2023-05-30,2023-06-05,6.0,Trauma,Recovered,False
+466,713,R344,2023-06-06,2023-06-11,5.0,Emergency,Recovered,False
+467,606,R151,2024-06-15,2024-06-17,2.0,Treatment,Transferred,False
+468,82,R265,2024-01-17,2024-01-21,4.0,Maternity,Recovered,False
+469,89,R504,2024-04-19,2024-04-30,11.0,Maternity,Recovered,False
+470,802,R461,2023-02-08,2023-02-09,1.0,Emergency,Recovered,False
+471,868,R518,2024-07-11,2024-07-12,1.0,Surgery,Deceased,False
+472,476,R442,2023-05-15,2023-05-16,1.0,Surgery,Recovered,False
+473,569,R511,2024-06-02,2024-06-15,13.0,Emergency,Recovered,False
+474,861,R373,2024-05-30,2024-06-01,2.0,Maternity,Transferred,False
+475,140,R565,2024-04-11,2024-04-14,3.0,Maternity,Against Medical Advice,False
+476,952,R411,2023-08-04,2023-08-09,5.0,Treatment,Against Medical Advice,True
+477,523,R288,2023-01-24,2023-01-29,5.0,Maternity,Recovered,False
+478,193,R409,2024-10-08,2024-10-11,3.0,Emergency,Recovered,False
+479,82,R119,2023-06-24,2023-07-03,9.0,Maternity,Recovered,False
+480,674,R294,2024-01-17,2024-01-23,6.0,Emergency,Improved,False
+481,174,R227,2023-10-08,2023-10-10,2.0,Observation,Recovered,False
+482,50,R138,2023-06-19,2023-06-21,2.0,Treatment,Recovered,False
+483,340,R126,2023-09-25,2023-09-29,4.0,Infection,Recovered,False
+484,678,R194,2024-05-06,2024-05-12,6.0,Infection,Recovered,False
+485,834,R276,2024-06-18,2024-06-29,11.0,Trauma,Recovered,False
+486,776,R435,2023-06-03,2023-06-08,5.0,Maternity,Improved,False
+487,3,R171,2024-06-01,2024-06-04,3.0,Trauma,Recovered,False
+488,67,R578,2024-07-30,2024-08-07,8.0,Maternity,Recovered,False
+489,629,R241,2023-03-25,2023-04-02,8.0,Trauma,Recovered,False
+490,519,R391,2024-05-27,2024-06-02,6.0,Treatment,Deceased,False
+491,109,R402,2023-06-06,2023-06-08,2.0,Trauma,Recovered,True
+492,680,R569,2023-05-01,2023-05-04,3.0,Infection,Recovered,False
+493,517,R251,2024-07-05,2024-07-08,3.0,Observation,Transferred,False
+494,654,R470,2023-07-14,2023-07-20,6.0,Emergency,Recovered,False
+495,137,R489,2024-07-28,2024-07-29,1.0,Trauma,Recovered,False
+496,392,R547,2023-09-24,2023-09-27,3.0,Surgery,Recovered,True
+497,85,R250,2023-04-08,2023-04-12,4.0,Cardiac Event,Recovered,False
+498,839,R293,2024-10-18,2024-10-21,3.0,Infection,Transferred,False
+499,807,R458,2024-06-19,2024-06-29,10.0,Maternity,Improved,False
+500,6,R101,2023-12-15,2023-12-22,7.0,Infection,Recovered,False
+501,689,R239,2024-06-18,2024-06-25,7.0,Emergency,Recovered,False
+502,8,R341,2023-09-14,2023-09-17,3.0,Infection,Recovered,False
+503,114,R162,2023-11-18,2023-11-22,4.0,Trauma,Transferred,False
+504,144,R217,2023-12-17,2023-12-19,2.0,Observation,Recovered,False
+505,570,R179,2024-10-07,2024-10-09,2.0,Cardiac Event,Recovered,False
+506,335,R543,2023-03-18,2023-03-25,7.0,Observation,Recovered,False
+507,621,R402,2024-03-28,2024-04-03,6.0,Cardiac Event,Recovered,False
+508,40,R471,2024-05-05,2024-05-07,2.0,Cardiac Event,Recovered,False
+509,234,R290,2023-09-23,2023-09-27,4.0,Emergency,Improved,False
+510,356,R441,2023-02-06,2023-02-07,1.0,Surgery,Improved,False
+511,322,R199,2024-09-23,2024-09-28,5.0,Trauma,Against Medical Advice,False
+512,950,R174,2024-09-18,2024-09-20,2.0,Observation,Improved,False
+513,135,R572,2024-10-05,2024-10-09,4.0,Surgery,Improved,False
+514,121,R427,2024-08-31,2024-09-11,11.0,Trauma,Against Medical Advice,False
+515,42,R406,2024-07-22,2024-07-24,2.0,Maternity,Recovered,False
+516,949,R376,2023-07-13,2023-07-18,5.0,Surgery,Transferred,True
+517,308,R152,2023-02-12,2023-02-16,4.0,Cardiac Event,Transferred,True
+518,338,R224,2023-10-14,2023-10-16,2.0,Cardiac Event,Recovered,False
+519,778,R164,2023-11-09,2023-11-11,2.0,Emergency,Transferred,False
+520,481,R384,2024-01-25,2024-01-30,5.0,Infection,Improved,False
+521,905,R421,2023-12-20,2023-12-23,3.0,Observation,Recovered,False
+522,657,R361,2024-03-07,2024-03-16,9.0,Treatment,Recovered,False
+523,353,R354,2023-02-17,2023-02-22,5.0,Surgery,Improved,False
+524,572,R399,2023-12-21,2023-12-23,2.0,Emergency,Improved,False
+525,844,R438,2024-09-05,2024-09-12,7.0,Maternity,Recovered,True
+526,246,R520,2023-02-22,2023-03-01,7.0,Infection,Recovered,False
+527,834,R269,2023-04-08,2023-04-13,5.0,Trauma,Against Medical Advice,True
+528,804,R290,2024-06-28,2024-07-04,6.0,Cardiac Event,Improved,False
+529,778,R242,2024-10-28,2024-11-02,5.0,Observation,Recovered,True
+530,855,R314,2024-08-23,2024-08-31,8.0,Infection,Recovered,False
+531,306,R283,2023-11-06,2023-11-14,8.0,Observation,Recovered,True
+532,440,R107,2023-09-14,2023-09-15,1.0,Infection,Recovered,False
+533,340,R315,2023-04-28,2023-04-29,1.0,Maternity,Recovered,True
+534,280,R290,2023-08-09,2023-08-12,3.0,Maternity,Transferred,False
+535,326,R173,2024-10-21,2024-10-27,6.0,Maternity,Recovered,True
+536,429,R439,2024-10-25,2024-11-02,8.0,Emergency,Recovered,False
+537,60,R171,2024-04-28,2024-05-01,3.0,Trauma,Recovered,False
+538,288,R199,2023-08-15,2023-08-18,3.0,Maternity,Improved,True
+539,165,R427,2024-09-09,2024-09-12,3.0,Infection,Recovered,False
+540,793,R528,2024-02-25,2024-02-29,4.0,Maternity,Transferred,False
+541,822,R548,2024-04-13,2024-04-17,4.0,Surgery,Recovered,False
+542,247,R480,2023-02-26,2023-03-01,3.0,Observation,Transferred,False
+543,309,R362,2024-01-24,2024-01-27,3.0,Surgery,Improved,False
+544,466,R463,2023-10-04,2023-10-09,5.0,Observation,Recovered,False
+545,351,R226,2023-05-05,2023-05-07,2.0,Infection,Improved,False
+546,347,R261,2024-09-12,2024-09-23,11.0,Maternity,Recovered,False
+547,951,R114,2024-07-15,2024-07-21,6.0,Infection,Recovered,False
+548,829,R293,2024-04-10,2024-04-19,9.0,Surgery,Recovered,False
+549,464,R131,2024-01-28,2024-01-30,2.0,Treatment,Deceased,False
+550,673,R173,2023-07-04,2023-07-07,3.0,Trauma,Improved,False
+551,186,R576,2024-01-30,2024-01-31,1.0,Treatment,Improved,False
+552,551,R571,2024-01-26,2024-01-30,4.0,Observation,Recovered,False
+553,287,R110,2024-11-29,2024-12-03,4.0,Observation,Improved,False
+554,927,R551,2023-05-12,2023-05-17,5.0,Emergency,Recovered,False
+555,303,R587,2024-12-07,2024-12-08,1.0,Observation,Improved,True
+556,28,R254,2023-01-04,2023-01-08,4.0,Emergency,Recovered,False
+557,788,R190,2024-12-05,2024-12-10,5.0,Emergency,Recovered,False
+558,181,R560,2024-07-07,2024-07-12,5.0,Infection,Recovered,False
+559,880,R527,2023-02-27,2023-03-02,3.0,Surgery,Recovered,False
+560,840,R281,2023-09-12,2023-09-24,12.0,Surgery,Against Medical Advice,False
+561,237,R400,2023-04-04,2023-04-07,3.0,Observation,Recovered,False
+562,799,R580,2023-08-03,2023-08-07,4.0,Trauma,Recovered,False
+563,429,R148,2024-04-01,2024-04-04,3.0,Surgery,Recovered,False
+564,250,R208,2023-12-29,2024-01-01,3.0,Trauma,Improved,False
+565,499,R143,2023-12-10,2023-12-16,6.0,Surgery,Recovered,False
+566,189,R462,2024-01-21,2024-01-22,1.0,Trauma,Recovered,False
+567,189,R530,2023-11-18,2023-11-24,6.0,Trauma,Recovered,False
+568,288,R458,2023-07-28,2023-08-01,4.0,Maternity,Recovered,False
+569,363,R596,2024-03-22,2024-03-25,3.0,Cardiac Event,Recovered,False
+570,637,R515,2023-03-11,2023-03-13,2.0,Observation,Recovered,False
+571,799,R276,2023-07-11,2023-07-15,4.0,Treatment,Recovered,False
+572,986,R297,2023-11-07,2023-11-13,6.0,Maternity,Recovered,False
+573,787,R138,2024-07-17,2024-07-21,4.0,Cardiac Event,Recovered,False
+574,752,R247,2023-03-07,2023-03-11,4.0,Treatment,Recovered,False
+575,122,R414,2023-11-14,2023-11-17,3.0,Cardiac Event,Against Medical Advice,False
+576,694,R414,2024-10-27,2024-10-30,3.0,Emergency,Transferred,False
+577,998,R355,2023-10-01,2023-10-03,2.0,Infection,Against Medical Advice,False
+578,349,R129,2023-12-09,2023-12-15,6.0,Trauma,Recovered,False
+579,918,R488,2023-11-18,2023-11-22,4.0,Infection,Recovered,False
+580,590,R181,2024-10-13,2024-10-19,6.0,Emergency,Improved,True
+581,489,R380,2023-09-27,2023-09-30,3.0,Surgery,Recovered,False
+582,739,R419,2023-04-17,2023-04-20,3.0,Surgery,Recovered,True
+583,692,R158,2024-01-30,2024-02-01,2.0,Infection,Recovered,False
+584,950,R326,2024-12-01,2024-12-02,1.0,Surgery,Recovered,False
+585,648,R318,2023-05-10,2023-05-14,4.0,Treatment,Recovered,False
+586,204,R450,2023-04-14,2023-04-15,1.0,Maternity,Recovered,False
+587,160,R136,2024-06-30,2024-07-05,5.0,Observation,Recovered,False
+588,738,R245,2024-09-17,2024-09-20,3.0,Trauma,Recovered,False
+589,86,R142,2024-08-06,2024-08-20,14.0,Cardiac Event,Improved,False
+590,198,R111,2023-10-28,2023-11-01,4.0,Surgery,Recovered,False
+591,465,R525,2023-03-26,2023-04-01,6.0,Trauma,Improved,False
+592,771,R375,2024-10-14,2024-10-16,2.0,Observation,Transferred,False
+593,75,R206,2024-03-16,2024-03-24,8.0,Observation,Recovered,False
+594,675,R420,2024-05-24,2024-06-01,8.0,Infection,Recovered,False
+595,995,R345,2023-09-12,2023-09-19,7.0,Cardiac Event,Recovered,False
+596,207,R510,2024-05-24,2024-06-05,12.0,Maternity,Recovered,False
+597,904,R274,2023-07-28,2023-07-30,2.0,Treatment,Transferred,False
+598,97,R150,2024-07-04,2024-07-10,6.0,Cardiac Event,Improved,False
+599,398,R511,2024-12-22,2024-12-24,2.0,Trauma,Recovered,True
+600,300,R194,2024-03-13,2024-03-15,2.0,Infection,Recovered,False
+601,226,R546,2024-06-01,2024-06-05,4.0,Trauma,Recovered,False
+602,188,R243,2024-09-24,2024-09-28,4.0,Trauma,Against Medical Advice,False
+603,828,R565,2023-01-19,2023-01-23,4.0,Treatment,Recovered,False
+604,689,R300,2024-11-21,2024-11-23,2.0,Trauma,Against Medical Advice,False
+605,481,R310,2024-10-27,2024-10-31,4.0,Cardiac Event,Recovered,False
+606,603,R318,2023-04-12,2023-04-16,4.0,Observation,Recovered,False
+607,592,R247,2024-03-13,2024-03-15,2.0,Trauma,Improved,False
+608,417,R420,2023-08-25,2023-09-03,9.0,Observation,Recovered,True
+609,593,R166,2024-03-12,2024-03-23,11.0,Infection,Recovered,False
+610,342,R539,2024-10-26,2024-10-30,4.0,Emergency,Recovered,False
+611,888,R315,2023-07-24,2023-07-25,1.0,Observation,Improved,False
+612,729,R352,2024-03-26,2024-03-30,4.0,Observation,Recovered,False
+613,328,R459,2024-08-27,2024-09-04,8.0,Surgery,Improved,False
+614,221,R231,2023-08-19,2023-08-23,4.0,Cardiac Event,Transferred,False
+615,590,R156,2023-05-28,2023-06-01,4.0,Cardiac Event,Recovered,True
+616,381,R561,2024-06-05,2024-06-11,6.0,Surgery,Recovered,False
+617,300,R557,2024-10-24,2024-11-07,14.0,Maternity,Recovered,False
+618,707,R578,2024-08-01,2024-08-06,5.0,Surgery,Recovered,False
+619,505,R470,2024-09-24,2024-09-28,4.0,Maternity,Transferred,False
+620,120,R542,2023-07-18,2023-07-27,9.0,Cardiac Event,Improved,False
+621,25,R204,2024-07-29,2024-08-03,5.0,Treatment,Improved,True
+622,96,R249,2024-10-28,2024-11-08,11.0,Maternity,Recovered,False
+623,967,R585,2023-09-06,2023-09-08,2.0,Observation,Improved,False
+624,661,R474,2023-12-22,2023-12-24,2.0,Observation,Improved,False
+625,716,R460,2024-01-09,2024-01-11,2.0,Cardiac Event,Recovered,False
+626,405,R349,2024-10-09,2024-10-16,7.0,Infection,Improved,False
+627,405,R200,2024-09-20,2024-09-25,5.0,Infection,Improved,False
+628,870,R541,2023-11-14,2023-11-17,3.0,Infection,Recovered,False
+629,142,R552,2024-11-01,2024-11-06,5.0,Observation,Recovered,False
+630,51,R556,2023-11-03,2023-11-10,7.0,Cardiac Event,Recovered,False
+631,398,R518,2023-03-01,2023-03-04,3.0,Cardiac Event,Improved,False
+632,209,R204,2024-07-14,2024-07-20,6.0,Treatment,Recovered,False
+633,591,R295,2024-11-15,2024-11-18,3.0,Surgery,Against Medical Advice,False
+634,962,R453,2023-07-04,2023-07-05,1.0,Infection,Recovered,False
+635,88,R457,2024-12-14,2024-12-18,4.0,Treatment,Recovered,False
+636,656,R446,2024-02-26,2024-02-27,1.0,Cardiac Event,Improved,False
+637,446,R548,2024-02-21,2024-02-24,3.0,Observation,Recovered,False
+638,940,R314,2024-10-17,2024-10-21,4.0,Cardiac Event,Recovered,False
+639,117,R543,2023-12-06,2023-12-08,2.0,Treatment,Recovered,False
+640,782,R543,2023-09-24,2023-09-30,6.0,Emergency,Transferred,False
+641,384,R125,2024-04-30,2024-05-03,3.0,Surgery,Recovered,False
+642,299,R300,2023-09-22,2023-09-28,6.0,Emergency,Recovered,False
+643,544,R466,2023-01-13,2023-01-17,4.0,Surgery,Recovered,False
+644,975,R368,2024-08-26,2024-08-29,3.0,Surgery,Recovered,True
+645,63,R244,2024-07-26,2024-07-28,2.0,Surgery,Recovered,False
+646,416,R297,2024-11-15,2024-11-19,4.0,Trauma,Recovered,True
+647,339,R197,2024-12-12,2024-12-16,4.0,Emergency,Recovered,False
+648,489,R258,2023-01-27,2023-02-01,5.0,Maternity,Recovered,False
+649,202,R121,2024-07-03,2024-07-08,5.0,Surgery,Recovered,False
+650,954,R262,2024-11-26,2024-11-27,1.0,Infection,Recovered,False
+651,861,R517,2024-03-28,2024-04-04,7.0,Maternity,Recovered,False
+652,986,R574,2024-10-22,2024-10-27,5.0,Surgery,Recovered,True
+653,934,R436,2023-03-12,2023-03-16,4.0,Emergency,Recovered,False
+654,711,R386,2024-06-25,2024-06-30,5.0,Treatment,Recovered,False
+655,96,R154,2023-10-13,2023-10-18,5.0,Trauma,Recovered,False
+656,819,R364,2024-04-06,2024-04-18,12.0,Infection,Recovered,False
+657,482,R523,2023-09-27,2023-09-30,3.0,Infection,Recovered,False
+658,730,R366,2024-07-13,2024-07-16,3.0,Treatment,Improved,False
+659,68,R343,2023-11-07,2023-11-09,2.0,Surgery,Improved,False
+660,341,R596,2024-08-01,2024-08-02,1.0,Treatment,Recovered,False
+661,660,R376,2023-12-11,2023-12-16,5.0,Emergency,Recovered,False
+662,451,R461,2024-02-05,2024-02-17,12.0,Observation,Recovered,False
+663,975,R222,2023-05-26,2023-05-29,3.0,Treatment,Recovered,False
+664,780,R360,2023-04-21,2023-04-29,8.0,Observation,Recovered,False
+665,676,R172,2023-06-11,2023-06-14,3.0,Emergency,Recovered,False
+666,494,R271,2024-03-14,2024-03-22,8.0,Surgery,Recovered,False
+667,834,R237,2024-06-25,2024-06-30,5.0,Infection,Recovered,False
+668,890,R206,2024-05-20,2024-05-24,4.0,Surgery,Improved,False
+669,7,R177,2024-07-29,2024-08-01,3.0,Trauma,Recovered,False
+670,474,R191,2024-09-01,2024-09-05,4.0,Maternity,Improved,False
+671,574,R515,2024-08-16,2024-08-23,7.0,Treatment,Recovered,False
+672,380,R515,2023-10-11,2023-10-13,2.0,Surgery,Recovered,True
+673,531,R289,2024-12-27,,,Cardiac Event,In Progress,False
+674,992,R222,2024-08-10,2024-08-14,4.0,Surgery,Improved,False
+675,196,R581,2024-04-04,2024-04-10,6.0,Surgery,Recovered,False
+676,484,R164,2024-08-10,2024-08-14,4.0,Surgery,Improved,False
+677,230,R384,2023-05-27,2023-05-30,3.0,Observation,Against Medical Advice,False
+678,481,R333,2023-10-25,2023-10-30,5.0,Emergency,Recovered,False
+679,300,R171,2024-09-18,2024-09-26,8.0,Trauma,Recovered,False
+680,669,R358,2023-01-12,2023-01-17,5.0,Infection,Recovered,False
+681,63,R104,2024-12-18,2024-12-22,4.0,Maternity,Transferred,False
+682,50,R523,2023-04-01,2023-04-05,4.0,Observation,Improved,False
+683,199,R251,2024-03-25,2024-03-27,2.0,Cardiac Event,Recovered,False
+684,988,R126,2024-08-28,2024-09-03,6.0,Trauma,Improved,False
+685,842,R454,2023-08-10,2023-08-12,2.0,Maternity,Deceased,False
+686,634,R527,2023-03-09,2023-03-12,3.0,Infection,Against Medical Advice,True
+687,597,R423,2023-04-30,2023-05-03,3.0,Maternity,Recovered,False
+688,625,R322,2024-05-09,2024-05-12,3.0,Trauma,Improved,False
+689,467,R308,2023-12-24,2023-12-26,2.0,Cardiac Event,Recovered,False
+690,698,R293,2023-01-24,2023-01-26,2.0,Treatment,Recovered,False
+691,17,R108,2023-11-19,2023-11-20,1.0,Trauma,Recovered,False
+692,860,R244,2023-10-25,2023-11-04,10.0,Observation,Deceased,False
+693,730,R286,2023-03-24,2023-03-27,3.0,Treatment,Improved,False
+694,981,R455,2024-03-12,2024-03-15,3.0,Observation,Recovered,False
+695,78,R489,2024-08-24,2024-09-05,12.0,Cardiac Event,Recovered,True
+696,14,R334,2023-09-12,2023-09-13,1.0,Surgery,Recovered,False
+697,688,R224,2024-06-05,2024-06-11,6.0,Infection,Recovered,False
+698,505,R503,2023-06-28,2023-07-02,4.0,Emergency,Recovered,False
+699,39,R481,2023-11-15,2023-11-17,2.0,Emergency,Recovered,False
+700,849,R565,2023-01-27,2023-01-31,4.0,Observation,Recovered,False
+701,34,R168,2024-07-01,2024-07-12,11.0,Infection,Recovered,True
+702,214,R442,2024-02-17,2024-02-23,6.0,Cardiac Event,Improved,False
+703,613,R333,2024-01-18,2024-01-23,5.0,Treatment,Recovered,False
+704,513,R465,2024-02-20,2024-02-22,2.0,Treatment,Recovered,False
+705,615,R195,2023-02-02,2023-02-04,2.0,Emergency,Recovered,False
+706,584,R146,2024-12-28,2024-12-29,1.0,Cardiac Event,Recovered,False
+707,728,R358,2023-12-07,2023-12-11,4.0,Infection,Deceased,False
+708,291,R447,2023-04-16,2023-04-20,4.0,Treatment,Improved,False
+709,213,R146,2023-01-01,2023-01-03,2.0,Maternity,Improved,True
+710,418,R316,2024-06-03,2024-06-10,7.0,Trauma,Recovered,False
+711,318,R301,2023-04-19,2023-04-21,2.0,Trauma,Recovered,False
+712,924,R185,2023-01-23,2023-01-25,2.0,Maternity,Improved,False
+713,41,R515,2024-12-01,2024-12-05,4.0,Surgery,Improved,False
+714,674,R172,2024-10-28,2024-10-30,2.0,Surgery,Recovered,False
+715,89,R255,2024-12-02,2024-12-05,3.0,Infection,Improved,False
+716,604,R112,2023-06-23,2023-06-25,2.0,Trauma,Recovered,False
+717,508,R549,2024-12-20,2024-12-25,5.0,Emergency,Recovered,False
+718,748,R129,2024-05-07,2024-05-08,1.0,Treatment,Deceased,False
+719,431,R532,2024-07-06,2024-07-07,1.0,Treatment,Recovered,False
+720,853,R559,2023-06-16,2023-06-18,2.0,Treatment,Improved,False
+721,60,R129,2024-03-03,2024-03-10,7.0,Surgery,Recovered,True
+722,610,R401,2024-12-30,,,Treatment,In Progress,False
+723,455,R366,2024-03-02,2024-03-04,2.0,Emergency,Improved,True
+724,318,R537,2023-03-19,2023-03-23,4.0,Surgery,Recovered,False
+725,972,R218,2023-02-21,2023-02-25,4.0,Trauma,Improved,False
+726,344,R378,2023-05-03,2023-05-04,1.0,Observation,Improved,False
+727,758,R217,2023-01-09,2023-01-11,2.0,Surgery,Transferred,True
+728,649,R327,2024-08-12,2024-08-15,3.0,Infection,Recovered,False
+729,428,R301,2024-12-10,2024-12-11,1.0,Observation,Recovered,False
+730,525,R503,2024-03-24,2024-03-28,4.0,Emergency,Recovered,False
+731,651,R319,2024-04-24,2024-04-29,5.0,Emergency,Recovered,False
+732,780,R392,2023-11-28,2023-12-02,4.0,Cardiac Event,Improved,False
+733,263,R493,2023-11-04,2023-11-10,6.0,Maternity,Improved,False
+734,934,R467,2024-10-24,2024-10-29,5.0,Treatment,Recovered,False
+735,91,R118,2024-01-06,2024-01-13,7.0,Trauma,Improved,False
+736,691,R499,2023-11-29,2023-11-30,1.0,Treatment,Recovered,False
+737,510,R576,2023-06-20,2023-06-23,3.0,Treatment,Improved,False
+738,298,R171,2023-12-10,2023-12-12,2.0,Emergency,Recovered,False
+739,765,R257,2023-05-08,2023-05-09,1.0,Observation,Improved,False
+740,486,R308,2023-01-14,2023-01-17,3.0,Trauma,Improved,False
+741,107,R307,2023-06-04,2023-06-11,7.0,Maternity,Recovered,False
+742,101,R360,2024-05-17,2024-05-20,3.0,Maternity,Recovered,False
+743,129,R436,2023-12-11,2023-12-16,5.0,Treatment,Recovered,False
+744,558,R369,2023-06-23,2023-07-01,8.0,Trauma,Recovered,False
+745,407,R550,2023-08-18,2023-08-21,3.0,Observation,Recovered,False
+746,607,R181,2024-08-24,2024-08-31,7.0,Observation,Recovered,False
+747,528,R525,2023-07-14,2023-07-21,7.0,Surgery,Recovered,False
+748,459,R429,2024-01-26,2024-01-31,5.0,Infection,Recovered,False
+749,837,R266,2023-06-23,2023-06-25,2.0,Observation,Recovered,False
+750,617,R446,2024-11-26,2024-11-27,1.0,Surgery,Recovered,False
+751,248,R513,2023-10-19,2023-10-21,2.0,Trauma,Recovered,False
+752,332,R274,2023-10-08,2023-10-11,3.0,Maternity,Recovered,False
+753,331,R598,2023-11-23,2023-11-26,3.0,Maternity,Recovered,False
+754,859,R196,2024-01-11,2024-01-17,6.0,Trauma,Against Medical Advice,True
+755,325,R115,2023-01-01,2023-01-03,2.0,Emergency,Transferred,False
+756,298,R163,2023-12-24,2023-12-30,6.0,Maternity,Recovered,False
+757,397,R268,2024-05-12,2024-05-22,10.0,Maternity,Recovered,False
+758,72,R588,2023-03-20,2023-03-23,3.0,Observation,Recovered,False
+759,361,R544,2024-03-25,2024-03-29,4.0,Infection,Recovered,False
+760,546,R325,2024-05-03,2024-05-13,10.0,Emergency,Improved,True
+761,316,R369,2024-06-25,2024-07-01,6.0,Infection,Recovered,False
+762,370,R496,2023-01-02,2023-01-04,2.0,Surgery,Recovered,False
+763,269,R238,2023-09-27,2023-10-08,11.0,Observation,Recovered,False
+764,856,R555,2023-11-12,2023-11-16,4.0,Maternity,Recovered,False
+765,51,R420,2024-05-27,2024-05-29,2.0,Treatment,Improved,False
+766,604,R200,2024-10-27,2024-10-28,1.0,Surgery,Recovered,False
+767,154,R274,2023-09-11,2023-09-13,2.0,Surgery,Recovered,False
+768,856,R420,2024-01-16,2024-01-20,4.0,Surgery,Recovered,False
+769,773,R596,2024-09-17,2024-09-19,2.0,Surgery,Recovered,False
+770,353,R176,2023-08-11,2023-08-13,2.0,Observation,Recovered,False
+771,418,R409,2024-10-13,2024-10-21,8.0,Treatment,Improved,False
+772,17,R296,2024-10-31,2024-11-04,4.0,Observation,Transferred,False
+773,976,R355,2024-10-19,2024-10-20,1.0,Treatment,Recovered,True
+774,268,R502,2023-05-31,2023-06-06,6.0,Observation,Transferred,False
+775,434,R171,2024-04-02,2024-04-03,1.0,Cardiac Event,Improved,False
+776,373,R222,2023-11-13,2023-11-17,4.0,Maternity,Against Medical Advice,False
+777,296,R112,2024-01-15,2024-01-19,4.0,Trauma,Recovered,False
+778,95,R513,2024-01-07,2024-01-21,14.0,Cardiac Event,Recovered,False
+779,985,R405,2023-01-27,2023-02-03,7.0,Trauma,Transferred,False
+780,931,R353,2023-09-04,2023-09-08,4.0,Cardiac Event,Recovered,False
+781,925,R352,2023-07-22,2023-07-28,6.0,Treatment,Recovered,False
+782,963,R290,2023-10-31,2023-11-01,1.0,Treatment,Recovered,False
+783,288,R294,2024-09-27,2024-10-01,4.0,Infection,Transferred,False
+784,679,R521,2023-12-16,2023-12-18,2.0,Infection,Recovered,False
+785,204,R441,2023-06-06,2023-06-10,4.0,Cardiac Event,Recovered,False
+786,576,R479,2024-04-11,2024-04-12,1.0,Treatment,Improved,False
+787,671,R380,2023-07-09,2023-07-15,6.0,Infection,Improved,False
+788,853,R353,2023-02-28,2023-03-05,5.0,Treatment,Recovered,False
+789,307,R365,2023-11-01,2023-11-08,7.0,Trauma,Recovered,False
+790,679,R515,2023-07-15,2023-07-18,3.0,Maternity,Recovered,True
+791,5,R573,2024-07-17,2024-07-23,6.0,Cardiac Event,Recovered,False
+792,667,R309,2024-04-08,2024-04-19,11.0,Treatment,Improved,False
+793,308,R224,2023-01-05,2023-01-08,3.0,Infection,Deceased,False
+794,888,R374,2024-04-03,2024-04-04,1.0,Surgery,Recovered,False
+795,810,R256,2024-07-30,2024-08-05,6.0,Trauma,Improved,False
+796,739,R116,2023-09-23,2023-09-26,3.0,Observation,Recovered,False
+797,170,R475,2023-07-30,2023-08-01,2.0,Surgery,Recovered,False
+798,177,R569,2023-11-27,2023-11-29,2.0,Treatment,Recovered,False
+799,458,R216,2024-11-25,2024-11-26,1.0,Maternity,Transferred,False
+800,605,R261,2024-03-03,2024-03-05,2.0,Cardiac Event,Improved,False
